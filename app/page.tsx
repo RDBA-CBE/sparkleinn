@@ -1,0 +1,25 @@
+import Header from "@/components/header"
+import HeroSlider from "@/components/hero-slider"
+import AboutSection from "@/components/about-section"
+import FeaturesGrid from "@/components/features-grid"
+import RoomBookingSection from "@/components/room-booking-section"
+import GallerySection from "@/components/gallery-section"
+import FacilitiesSection from "@/components/facilities-section"
+import TestimonialsSection from "@/components/testimonials-section"
+import Footer from "@/components/footer"
+
+export default function Home() {
+  return (
+    <main>
+      <Header />
+      <HeroSlider />
+      <AboutSection />
+      <FeaturesGrid />
+      <RoomBookingSection />
+      <GallerySection />
+      <FacilitiesSection />
+      <TestimonialsSection />
+      <Footer />
+    </main>
+  )
+}
