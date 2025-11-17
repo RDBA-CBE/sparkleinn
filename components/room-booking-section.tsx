@@ -128,9 +128,12 @@ export default function RoomBookingSection() {
                       className='w-full h-full object-cover transition-transform duration-300 group-hover:scale-105'
                     />
 
-                    <div className='absolute bottom-4 bg-custom-light backdrop-blur-sm px-4 py-2'>
-                      <p className='text-gray-900 text-sm'>
-                        from <span className='font-semibold'>{room.price}</span>
+                    <div className='absolute bottom-4 bg-[#F7F4EE] px-6 py-3 shadow-sm'>
+                      <p className='text-[#5A5A5A] font-light tracking-wide'>
+                        from{' '}
+                        <span className='font-serif font-[500] text-gray-900'>
+                          {room.price}
+                        </span>
                       </p>
                     </div>
                   </div>

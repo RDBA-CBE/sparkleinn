@@ -249,7 +249,7 @@ export default function GallerySection() {
             {/* Text Box Section - Positioned behind images */}
             <div className='absolute top-24 left-1/2 transform -translate-x-1/2 w-full max-w-4xl z-10'>
               <div
-                className={`bg-custom-beige rounded-lg p-6 pt-40 sm:p-8 transition-all duration-1000 delay-200 ${
+                className={`bg-custom-beige p-6 pt-40 sm:p-8 transition-all duration-1000 delay-200 ${
                   isVisible
                     ? 'animate-in fade-in slide-in-from-bottom-8'
                     : 'opacity-0'

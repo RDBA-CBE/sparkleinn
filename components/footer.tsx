@@ -51,7 +51,7 @@ export default function Footer() {
                   <li key={link}>
                     <a
                       href='#'
-                      className='text-sm text-gray-600 hover:text-white transition-colors'
+                      className='text-sm text-gray-600 hover:text-gray-600 transition-colors'
                     >
                       {link}
                     </a>
