@@ -1,7 +1,16 @@
-@import "tailwindcss";
-@import "tw-animate-css";
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+/* globals.css or your global stylesheet */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600&display=swap');
+/* globals.css or your global stylesheet */
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400&display=swap');
 
-@custom-variant dark (&:is(.dark *));
+
+/* Tailwind imports must come after external URLs */
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
 
 :root {
   /* Updated color palette for luxury hotel theme */
@@ -76,8 +85,7 @@
 }
 
 @theme inline {
-  --font-sans: "Geist", "Geist Fallback";
-  --font-mono: "Geist Mono", "Geist Mono Fallback";
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --color-card: var(--card);
@@ -137,7 +145,162 @@
   * {
     @apply border-border outline-ring/50;
   }
+
   body {
     @apply bg-background text-foreground;
   }
+}
+
+
+
+/* .font-serif {font-family: "Raleway", sans-serif !important;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;}
+
+h1,h2 {font-family: "Raleway", sans-serif !important;} */
+
+/* body {
+  font-family: "Josefin Sans", sans-serif;
+  font-optical-sizing: auto;
+} */
+
+p {
+  font-family: "Josefin Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.4761904762em 31px;
+}
+
+a {
+  font-family: "Josefin Sans", sans-serif;
+  font-optical-sizing: auto;
+  /* letter-spacing: 0.25em; */
+}
+
+.header a {
+  letter-spacing: 0.25em;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+
+h1 {
+  font-family: "Cormorant,serif";
+  font-optical-sizing: auto;
+  font-weight: 100;
+}
+
+h2 {
+  font-family: "Cormorant" !important;
+  color: #000;
+  font-size: 40px;
+  line-height: 1.0697674419em;
+  font-weight: 500;
+  margin: 25px 0;
+  -ms-word-wrap: break-word;
+  word-wrap: break-word;
+}
+
+h3 {
+  font-family: "Cormorant,serif";
+  color: #000;
+  font-size: 25px;
+  margin: 10px 0px !important;
+  /* line-height: 1.1428571429em; */
+  font-weight: 500;
+  margin: 25px 0;
+  -ms-word-wrap: break-word;
+  word-wrap: break-word;
+}
+
+h4 {
+  font-family: "Cormorant,serif";
+  font-optical-sizing: auto;
+}
+
+h5 {
+  font-family: "Cormorant,serif";
+  font-optical-sizing: auto;
+}
+
+h6 {
+  font-family: "Cormorant,serif";
+  font-optical-sizing: auto;
+}
+
+.footer h3 {
+  font-family: "Cormorant,serif";
+  color: #1a202c;
+  font-size: 25px;
+  margin: 10px 0px !important;
+  /* line-height: 1.1428571429em; */
+  font-weight: 500;
+  margin: 25px 0;
+  -ms-word-wrap: break-word;
+  word-wrap: break-word;
+  background-color: #faf9f5;
+}
+
+@layer utilities {
+  .bg-custom-beige {
+    background-color: #f6f3ea;
+  }
+}
+
+.bg-custom-light {
+  background-color: #fbfbf9;
+}
+
+.banner-title {
+  font-family: 'Playfair Display', serif !important;
+}
+
+.hero-thin {
+  font-family: 'Montserrat', sans-serif;
+  z-index: 5;
+  /* font-family: "Josefin Sans"; */
+  height: auto;
+  width: auto;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  white-space: nowrap;
+  min-height: 0px;
+  min-width: 0px;
+  max-height: none;
+  max-width: none;
+  text-align: left;
+  line-height: 150px;
+  letter-spacing: 0px;
+  font-weight: 100 !important;
+  font-size: 150px;
+  backdrop-filter: none;
+  filter: none;
+  transform-origin: 50% 50%;
+  opacity: 1;
+  transform: translate(0px, 0px);
+}
+
+.banner-subtitle {
+  z-index: 12;
+  font-family: Cormorant;
+  height: auto;
+  width: auto;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  white-space: nowrap;
+  min-height: 0px;
+  min-width: 0px;
+  max-height: none;
+  max-width: none;
+  text-align: center;
+  line-height: 60px;
+  letter-spacing: 0px;
+  font-weight: 500;
+  font-size: 75px;
+  backdrop-filter: none;
+  filter: none;
+  transform-origin: 50% 50%;
+  opacity: 1;
+  transform: translate(0px, 0px);
 }

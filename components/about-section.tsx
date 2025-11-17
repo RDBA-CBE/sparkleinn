@@ -8,13 +8,11 @@ export default function AboutSection() {
   return (
     <section
       ref={ref}
-      className={`w-full bg-cream-50 py-12 sm:py-16 md:py-20 px-4 transition-all duration-1000 ${
-        isVisible ? "animate-in fade-in slide-in-from-bottom-8" : "opacity-0"
-      }`}
+      className="w-full bg-white py-12 sm:py-16 md:py-20 px-4"
     >
       <div className="max-w-4xl mx-auto text-center">
         <h2
-          className={`font-serif text-3xl sm:text-4xl md:text-5xl text-gray-900 mb-6 md:mb-8 transition-all duration-1000 ${
+          className={`text-3xl sm:text-4xl md:text-5xl text-gray-900 mb-6 md:mb-8 transition-all duration-1000 ${
             isVisible ? "animate-in fade-in slide-in-from-bottom-8" : "opacity-0"
           }`}
         >

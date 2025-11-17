@@ -1,6 +1,7 @@
 import Header from "@/components/header"
 import HeroSlider from "@/components/hero-slider"
-import AboutSection from "@/components/about-section"
+import AboutImage from "@/components/about-image"
+import AboutWithFacilities from "@/components/aboutwithfacilities"
 import FeaturesGrid from "@/components/features-grid"
 import RoomBookingSection from "@/components/room-booking-section"
 import GallerySection from "@/components/gallery-section"
@@ -13,8 +14,9 @@ export default function Home() {
     <main>
       <Header />
       <HeroSlider />
-      <AboutSection />
-      <FeaturesGrid />
+      {/* <AboutSection />
+      <FeaturesGrid /> */}
+      <AboutWithFacilities />
       <RoomBookingSection />
       <GallerySection />
       <FacilitiesSection />

@@ -1,36 +1,36 @@
 "use client"
 
 import { useIntersectionObserver } from "@/hooks/use-intersection-observer"
-import { Zap, Lock, Phone, Utensils, Clock } from "lucide-react"
+import Image from 'next/image';
 
 const features = [
   {
-    icon: <Zap className="w-8 h-8" />,
-    title: "Room Amenities",
+    icon: (<Image src="/icons-04.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
+    title: "Air Conditioning",
     description: "Indulge in a suite of curated amenities designed for your comfort and convenience.",
   },
   {
-    icon: <Lock className="w-8 h-8" />,
-    title: "Room Accommodations",
+    icon:(<Image src="/icons-01.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
+    title: "Complimentary Wi-Fi",
     description: "Select from our collection of thoughtfully appointed rooms, each offering unique character.",
   },
   {
-    icon: <Utensils className="w-8 h-8" />,
+   icon: (<Image src="/icons-05.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
     title: "Mini Refrigerator",
     description: "Keep your favorite beverages and snacks chilled in your private in-room refrigerator.",
   },
   {
-    icon: <Lock className="w-8 h-8" />,
+    icon: (<Image src="/icons-02.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
     title: "In-Room Safe",
     description: "Secure your valuables with our complimentary in-room safety deposit boxes.",
   },
   {
-    icon: <Phone className="w-8 h-8" />,
+    icon: (<Image src="/icons-03.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
     title: "Telephone with Direct Dialing",
     description: "Stay connected with direct dial phone service available in every room.",
   },
   {
-    icon: <Clock className="w-8 h-8" />,
+    icon: (<Image src="/icons-06.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
     title: "24-hour Room Service",
     description: "Enjoy round-the-clock dining service to satisfy your cravings at any time.",
   },
@@ -40,9 +40,8 @@ export default function FeaturesGrid() {
   const { ref, isVisible } = useIntersectionObserver()
 
   return (
-    <section ref={ref} className="w-full bg-white py-12 sm:py-16 md:py-20 px-4">
-      <div className="max-w-6xl mx-auto">
-        {/* Feature Grid */}
+    <section ref={ref} className="w-full bg-custom-light backdrop-blur-sm pb-12 sm:pb-16 md:pb-20 px-4">
+      <div className="max-w-6xl mx-auto px-4">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
           {features.map((feature, index) => (
             <div

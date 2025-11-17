@@ -40,7 +40,7 @@ export default function TestimonialsSection() {
     <section ref={ref} className="w-full bg-white py-12 sm:py-16 md:py-20 px-4">
       {/* Section Header */}
       <h2
-        className={`font-serif text-3xl sm:text-4xl md:text-5xl text-gray-900 text-center mb-16 transition-all duration-1000 ${
+        className={` text-3xl sm:text-4xl md:text-5xl text-gray-900 text-center mb-16 transition-all duration-1000 ${
           isVisible ? "animate-in fade-in slide-in-from-bottom-8" : "opacity-0"
         }`}
       >
@@ -54,15 +54,15 @@ export default function TestimonialsSection() {
             onClick={handlePrev}
             className="p-2 text-gray-600 hover:text-gold-600 transition-colors flex-shrink-0"
           >
-            <ChevronLeft size={32} />
+            <ChevronLeft  className='text-grey-700 h-20 w-20 ' strokeWidth={0.5}  />
           </button>
 
           {/* Testimonial Content */}
           <div className={`flex-1 py-8 transition-all duration-500 ${isVisible ? "animate-in fade-in" : "opacity-0"}`}>
-            <p className="font-serif text-center text-lg sm:text-xl md:text-2xl text-gray-800 mb-6 leading-relaxed">
+            <p className=" text-center mb-6 leading-relaxed">
               {current.text}
             </p>
-            <p className="text-center font-serif text-lg text-gold-600">{current.author}</p>
+            <p className="text-center text-gold-600">{current.author}</p>
           </div>
 
           {/* Right Arrow */}
@@ -70,7 +70,7 @@ export default function TestimonialsSection() {
             onClick={handleNext}
             className="p-2 text-gray-600 hover:text-gold-600 transition-colors flex-shrink-0"
           >
-            <ChevronRight size={32} />
+            <ChevronRight  className='text-grey-700 h-20 w-20 ' strokeWidth={0.5} />
           </button>
         </div>
       </div>

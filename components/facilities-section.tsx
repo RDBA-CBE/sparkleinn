@@ -6,17 +6,17 @@ const facilities = [
   {
     title: "Spa Experience",
     description: "Rejuvenate your mind and body in our serene spa sanctuary.",
-    image: "/luxury-spa-facility.jpg",
+    image: "/image-1.png",
   },
   {
     title: "Restaurant",
     description: "Savor exquisite cuisine crafted by our acclaimed chefs.",
-    image: "/upscale-restaurant-interior.png",
+    image: "/image-2.png",
   },
   {
     title: "Explore",
     description: "Unwind in elegant surroundings with premium service and refreshments.",
-    image: "/luxury-hotel-lobby.png",
+    image: "/image-3.png",
   },
 ]
 
@@ -24,7 +24,7 @@ export default function FacilitiesSection() {
   const { ref, isVisible } = useIntersectionObserver()
 
   return (
-    <section ref={ref} className="w-full bg-cream-50 py-12 sm:py-16 md:py-20 px-4">
+    <section ref={ref} className="w-full bg-custom-light py-12 sm:py-16 md:py-20 px-4">
       <div className="max-w-6xl mx-auto">
         {/* Section Header */}
         <div
@@ -32,7 +32,7 @@ export default function FacilitiesSection() {
             isVisible ? "animate-in fade-in slide-in-from-bottom-8" : "opacity-0"
           }`}
         >
-          <h2 className="font-serif text-3xl sm:text-4xl md:text-5xl text-gray-900 mb-4">
+          <h2 className=" text-3xl sm:text-4xl md:text-5xl text-gray-900 mb-4">
             Exceptional Facilities, Extraordinary Stays
           </h2>
           <p className="text-sm sm:text-base text-gray-600 max-w-2xl mx-auto">
@@ -52,7 +52,7 @@ export default function FacilitiesSection() {
                 transitionDelay: isVisible ? `${index * 100}ms` : "0ms",
               }}
             >
-              <div className="relative h-72 overflow-hidden rounded-lg group">
+              <div className="relative h-72 overflow-hidden group">
                 <img
                   src={facility.image || "/placeholder.svg"}
                   alt={facility.title}
@@ -60,8 +60,8 @@ export default function FacilitiesSection() {
                 />
 
                 {/* White Box with Title - Positioned Middle-Left */}
-                <div className="absolute top-1/2 left-0 transform -translate-y-1/2 bg-white px-6 py-4 rounded-sm shadow-md max-w-xs">
-                  <h3 className="font-serif text-xl sm:text-2xl md:text-3xl text-gray-900">{facility.title}</h3>
+                <div className="absolute top-1/2 left-0 transform -translate-y-1/2 bg-custom-light px-6 py-4 shadow-md max-w-xs">
+                  <h3 className=" text-xl sm:text-2xl md:text-3xl text-gray-900">{facility.title}</h3>
                 </div>
               </div>
             </div>
@@ -70,4 +70,5 @@ export default function FacilitiesSection() {
       </div>
     </section>
   )
+
 }

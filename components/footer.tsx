@@ -1,75 +1,95 @@
-import { Mail, Phone, MapPin, Facebook, Instagram, Twitter } from "lucide-react"
+import {
+  Mail,
+  Phone,
+  MapPin,
+  Instagram,
+  Twitter,
+  FacebookIcon,
+} from 'lucide-react';
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-gray-900 text-white py-12 sm:py-16 md:py-20 px-4">
-      <div className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 mb-12">
-        {/* About */}
-        <div>
-          <h3 className="font-serif text-lg font-semibold mb-4">About Sparkle Inn</h3>
-          <p className="text-sm text-gray-300 leading-relaxed">
-            Sparkle Inn Hotel is dedicated to providing exceptional hospitality and unforgettable experiences.
-          </p>
-        </div>
+    <footer className='w-full text-white'>
+      <div className=' mx-auto'>
+        <div className='flex flex-wrap pt-20 pb-8'>
+          {/* About – 40% */}
+          <div className='w-full md:w-[40%] px-4 mb-10'>
+            <h3 className='text-lg font-semibold mb-4'>About Sparkle Inn</h3>
+            <p className='text-sm text-gray-600 leading-relaxed'>
+              Duis aute hure dolor in reprehenderit in voluptate velit esse
+              cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+              cupidatat non proident, isent in culpa qui officia deserunt mollit
+              anim id est laborum.
+            </p>
+          </div>
 
-        {/* Quick Links */}
-        <div>
-          <h3 className="font-serif text-lg font-semibold mb-4">Quick Links</h3>
-          <ul className="space-y-2">
-            {["Rooms", "Amenities", "Facilities", "Contact"].map((link) => (
-              <li key={link}>
-                <a href="#" className="text-sm text-gray-300 hover:text-gold-400 transition-colors">
-                  {link}
-                </a>
+          {/* Contact – 20% */}
+          <div className='w-full md:w-[20%] px-4 mb-10'>
+            <h3 className='text-lg font-semibold mb-4'>Contact</h3>
+            <ul className='space-y-3'>
+              <li className='flex items-start gap-3 text-sm text-gray-600'>
+                <MapPin size={16} className='mt-0.5 flex-shrink-0' />
+                <span>100, Thirinmetru Street, Satur Road, Sweden</span>
               </li>
-            ))}
-          </ul>
-        </div>
+              <li className='flex items-center gap-3 text-sm text-gray-600'>
+                <Phone size={16} />
+                <span>+91 4562 276233</span>
+              </li>
+              <li className='flex items-center gap-3 text-sm text-gray-600'>
+                <Mail size={16} />
+                <span>sparkleinn35@gmail.com</span>
+              </li>
+            </ul>
+          </div>
 
-        {/* Contact */}
-        <div>
-          <h3 className="font-serif text-lg font-semibold mb-4">Contact</h3>
-          <ul className="space-y-3">
-            <li className="flex items-start gap-3 text-sm text-gray-300">
-              <MapPin size={16} className="mt-0.5 flex-shrink-0" />
-              <span>123 Luxury Ave, Suite City, ST 12345</span>
-            </li>
-            <li className="flex items-center gap-3 text-sm text-gray-300">
-              <Phone size={16} />
-              <span>+1 (555) 123-4567</span>
-            </li>
-            <li className="flex items-center gap-3 text-sm text-gray-300">
-              <Mail size={16} />
-              <span>info@sparkleinn.com</span>
-            </li>
-          </ul>
-        </div>
+          {/* Quick Links – 20% */}
+          <div className='w-full md:w-[20%] px-4 mb-10'>
+            <h3 className='text-lg font-semibold mb-4'>Quick Links</h3>
+            <ul className='space-y-2'>
+              {['About Us', 'Accommodation', 'Features', 'Contact Us'].map(
+                (link) => (
+                  <li key={link}>
+                    <a
+                      href='#'
+                      className='text-sm text-gray-600 hover:text-white transition-colors'
+                    >
+                      {link}
+                    </a>
+                  </li>
+                )
+              )}
+            </ul>
+          </div>
 
-        {/* Social */}
-        <div>
-          <h3 className="font-serif text-lg font-semibold mb-4">Follow Us</h3>
-          <div className="flex gap-4">
-            {[
-              { icon: Facebook, label: "Facebook" },
-              { icon: Instagram, label: "Instagram" },
-              { icon: Twitter, label: "Twitter" },
-            ].map(({ icon: Icon, label }) => (
-              <a
-                key={label}
-                href="#"
-                className="w-10 h-10 rounded-full bg-gold-600 hover:bg-gold-700 transition-colors flex items-center justify-center"
-              >
-                <Icon size={18} />
-              </a>
-            ))}
+          {/* Social – 20% */}
+          <div className='w-full md:w-[20%] px-4 mb-10'>
+            <h3 className='text-lg font-semibold mb-4'>Get Social</h3>
+            <p className='text-sm text-gray-600 mb-4'>
+              Follow us on social media and keep in touch with Sparkle Inn.
+            </p>
+            <div className='flex gap-4'>
+              {[
+                { icon: FacebookIcon },
+                { icon: Instagram },
+                { icon: Twitter },
+              ].map(({ icon: Icon }, idx) => (
+                <a
+                  key={idx}
+                  href='#'
+                  className='w-10 h-10 rounded-full bg-gray-800 hover:bg-gray-700 transition-colors flex items-center justify-center'
+                >
+                  <Icon size={18} />
+                </a>
+              ))}
+            </div>
           </div>
         </div>
-      </div>
 
-      {/* Bottom Bar */}
-      <div className="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
-        <p>&copy; 2025 Sparkle Inn Hotel. All rights reserved.</p>
+        {/* Bottom Bar */}
+        <div className='bg-black text-center text-sm text-gray-400 py-3'>
+          <p>Copyright 2025 © Sparkle Inn. Concept by Repute.</p>
+        </div>
       </div>
     </footer>
-  )
+  );
 }
