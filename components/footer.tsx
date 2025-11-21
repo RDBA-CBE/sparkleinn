@@ -67,27 +67,48 @@ export default function Footer() {
             <p className='text-sm text-gray-600 mb-4'>
               Follow us on social media and keep in touch with Sparkle Inn.
             </p>
-            <div className='flex gap-4'>
-              {[
-                { icon: FacebookIcon },
-                { icon: Instagram },
-                { icon: Twitter },
-              ].map(({ icon: Icon }, idx) => (
-                <a
-                  key={idx}
-                  href='#'
-                  className='w-10 h-10 rounded-full bg-gray-800 hover:bg-gray-700 transition-colors flex items-center justify-center'
-                >
-                  <Icon size={18} />
-                </a>
-              ))}
+            <div className='flex items-center gap-6'>
+              <a
+                href='https://instagram.com'
+                target='_blank'
+                rel='noopener noreferrer'
+              >
+                <Instagram className='w-6 h-6 text-gray-700 hover:text-gold-600 cursor-pointer' />
+              </a>
+
+              <a
+                href='https://twitter.com'
+                target='_blank'
+                rel='noopener noreferrer'
+              >
+                <Twitter className='w-6 h-6 text-gray-700 hover:text-gold-600 cursor-pointer' />
+              </a>
+
+              <a
+                href='https://facebook.com'
+                target='_blank'
+                rel='noopener noreferrer'
+              >
+                <FacebookIcon className='w-6 h-6 text-gray-700 hover:text-gold-600 cursor-pointer' />
+              </a>
             </div>
           </div>
         </div>
 
         {/* Bottom Bar */}
         <div className='bg-black text-center text-sm text-gray-400 py-3'>
-          <p>Copyright 2025 © Sparkle Inn. Concept by Repute.</p>
+          <p>
+            Copyright 2025 © Sparkle Inn. Concept by{' '}
+            <a
+              href='https://irepute.in/'
+              target='_blank'
+              rel='noopener noreferrer'
+              className='text-gray-300 hover:text-white underline'
+            >
+              Repute
+            </a>
+            .
+          </p>
         </div>
       </div>
     </footer>
