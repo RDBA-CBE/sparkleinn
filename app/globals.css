@@ -148,6 +148,7 @@
 
   body {
     @apply bg-background text-foreground;
+    overflow-x: hidden;
   }
 }
 
@@ -303,4 +304,92 @@ h6 {
   transform-origin: 50% 50%;
   opacity: 1;
   transform: translate(0px, 0px);
+}
+
+
+.hero-thin {
+  font-family: 'Montserrat', sans-serif;
+  z-index: 5;
+  height: auto;
+  width: auto;
+  color: #fff;
+  white-space: nowrap;
+  text-align: left;
+  letter-spacing: 0;
+  font-weight: 100 !important;
+  backdrop-filter: none;
+  filter: none;
+  opacity: 1;
+  transform-origin: 50% 50%;
+  transform: translate(0, 0);
+}
+
+
+/* 🔽 BELOW 680px */
+@media (max-width: 680px) {
+  .hero-thin {
+    font-size: 130px;
+  }
+  .banner-subtitle{
+    font-size: 30px;
+  }
+}
+
+/* 🔼 ABOVE 680px */
+@media (min-width: 681px) {
+  .hero-thin {
+    font-size: 200px;
+  }
+  .banner-subtitle{
+    font-size: 65px;
+  }
+}
+
+
+/* 🔽 MOBILE — BELOW 680px */
+@media (max-width: 680px) {
+  .hero-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 4px;
+    z-index: 20;
+  }
+
+  .hero-arrow-left {
+    left: 8px !important; /* Move more to the left edge */
+  }
+
+  .hero-arrow-right {
+    right: 8px !important; /* Move more to the right edge */
+  }
+
+  .hero-icon {
+    width: 22px !important;
+    height: 22px !important;
+  }
+}
+
+/* 🔼 ABOVE 680px — DESKTOP */
+@media (min-width: 681px) {
+  .hero-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 8px;
+    z-index: 20;
+  }
+
+  .hero-arrow-left {
+    left: 20px;
+  }
+
+  .hero-arrow-right {
+    right: 20px;
+  }
+
+  .hero-icon {
+    width: 40px !important;
+    height: 40px !important;
+  }
 }

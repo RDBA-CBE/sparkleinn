@@ -89,6 +89,7 @@ export default function RoomBookingSection() {
 
         <div className='flex flex-wrap'>
           {/* Left Sidebar - Location Map */}
+          {/* Left Sidebar - Location Map */}
           <div
             className={`w-full md:w-[33%] flex flex-col items-center justify-start transition-all duration-1000 ${
               isVisible
@@ -96,11 +97,12 @@ export default function RoomBookingSection() {
                 : 'opacity-0'
             }`}
           >
-            <div className='w-120 h-120 sm:w-60 sm:h-60 flex items-center justify-center relative mb-6'>
+            {/* FIXED IMAGE CONTAINER */}
+            <div className='w-48 h-48 sm:w-60 sm:h-60 md:w-72 md:h-72 lg:w-80 lg:h-80 flex items-center justify-center relative mb-6'>
               <img
                 src='/vector-image.png'
                 alt='Icon Description'
-                className='w-120 h-120 object-cover opacity-70'
+                className='w-full h-full object-contain opacity-70'
               />
             </div>
           </div>
@@ -121,14 +123,14 @@ export default function RoomBookingSection() {
                   }}
                 >
                   {/* Image */}
-                  <div className='relative w-full h-64 overflow-hidden mb-4 group'>
+                  <div className='relative w-full h-64 mb-4 group'>
                     <img
                       src={room.image || '/placeholder.svg'}
                       alt={room.name}
                       className='w-full h-full object-cover transition-transform duration-300 group-hover:scale-105'
                     />
 
-                    <div className='absolute bottom-4 bg-[#F7F4EE] px-6 py-3 shadow-sm'>
+                    <div className='absolute bottom-4 bg-[#F7F4EE] px-6 py-3 shadow-sm ' style={{left:'-10px'}}>
                       <p className='text-[#5A5A5A] font-light tracking-wide'>
                         from{' '}
                         <span className='font-serif font-[500] text-gray-900'>

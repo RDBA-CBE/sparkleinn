@@ -188,7 +188,7 @@ export default function GallerySection() {
   }, []);
 
   return (
-    <section ref={ref} className='w-full bg-white'>
+    <section ref={ref} className='w-full bg-white overflow-x-hidden'>
       {/* Header */}
       <div className='px-4 pt-0 pb-12 sm:pb-16 md:pb-20'>
         <div className='max-w-7xl mx-auto'>
@@ -210,10 +210,10 @@ export default function GallerySection() {
         </div>
       </div>
 
-      <div className='relative'>
+      <div className='overflow-x-hidden'>
         <div className='relative'>
           {/* Desktop Text Box #1 (GRAY) — HIDE ON MOBILE */}
-          <div className='absolute top-24 left-1/2 transform -translate-x-1/2 w-full max-w-4xl px-4 z-10 hidden md:block'>
+          <div className='absolute top-24 left-1/2 -translate-x-1/2 max-w-4xl w-[90%] z-10 hidden md:block'>
             <div
               className={`bg-gray-100 rounded-lg p-6 pt-40 sm:p-8 transition-all duration-1000 delay-200 hidden md:block ${
                 isVisible
@@ -249,7 +249,7 @@ export default function GallerySection() {
           </div>
 
           {/* Desktop Text Box #2 (BEIGE) — HIDE ON MOBILE */}
-          <div className='absolute top-24 left-1/2 transform -translate-x-1/2 w-full max-w-4xl px-4 z-10 hidden md:block'>
+          <div className='absolute top-24 left-1/2 -translate-x-1/2 max-w-4xl w-[90%] z-10 hidden md:block'>
             <div
               className={`bg-custom-beige p-6 pt-40 sm:p-8 transition-all duration-1000 delay-200 hidden md:block ${
                 isVisible
@@ -285,7 +285,7 @@ export default function GallerySection() {
           </div>
 
           {/* MAIN IMAGE GRID */}
-          <div className='relative pb-40 sm:pb-40 md:pb-40'>
+          <div className='relative pb-10 sm:pb-20 md:pb-56'>
             <div
               className={`w-full transition-all duration-1000 relative z-20 ${
                 isVisible
@@ -297,7 +297,7 @@ export default function GallerySection() {
               <div className='hidden md:block'>
                 <motion.div
                   key={`desktop-${currentIndex}`}
-                  initial={{ x: 50 }} // slide in from RIGHT
+                  initial={{ x: '5%' }} // slide in from RIGHT
                   animate={{ x: 0 }} // settle in center
                   transition={{
                     duration: 1.3,
@@ -308,8 +308,8 @@ export default function GallerySection() {
                   {current.images.map((image, index) => (
                     <motion.div
                       key={`desk-img-${index}-${currentIndex}`}
-                      initial={{ x: 50 }} 
-                      animate={{ x: 0 }} 
+                      initial={{ x: '5%' }}
+                      animate={{ x: 0 }}
                       transition={{
                         duration: 1.3,
                         ease: [0.25, 0.1, 0.085, 1],
@@ -323,21 +323,25 @@ export default function GallerySection() {
               </div>
 
               {/* MOBILE LAYOUT */}
+              {/* MOBILE SLIDER — USING motion.div ONLY */}
               <motion.div
                 key={`mobile-${currentIndex}`}
-                initial={{ x: 50 }} // 👈 slide in from RIGHT only
-                animate={{ x: 0 }}
+                initial={{ x: 150 }} // enter from right
+                animate={{ x: 0 }} // settle in place
                 transition={{
-                  duration: 1.2,
-                  ease: [0.25, 0.1, 0.085, 1],
+                  duration: 0.9,
+                  ease: [0.25, 0.1, 0.25, 1],
                 }}
                 className='md:hidden w-full'
               >
+                {/* Only one image */}
                 <img
-                  src={current.images[1]}
-                  className='w-full h-64 object-cover'
+                  src={current.images[0]}
+                  alt={current.title}
+                  className='w-full h-64 sm:h-72 object-cover'
                 />
 
+                {/* Text box */}
                 <div className='bg-custom-beige p-6'>
                   <h3 className='text-xl text-center text-gray-900 mb-2'>
                     {current.title}

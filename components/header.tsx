@@ -14,7 +14,6 @@ const navItems = [
 const navItemsRight = [
   { label: 'FEATURES', href: '/facilities' },
   { label: 'CONTACT', href: '/contact' },
-  // {label: '', href: '' },
 ];
 
 export default function Header() {
@@ -23,13 +22,10 @@ export default function Header() {
   return (
     <header className='sticky top-0 z-50 bg-white border-b border-gold-200'>
       {/* Desktop Navigation */}
-      <div className='hidden md:flex items-center mx-auto px-4 sm:px-6 lg:px-8 py-4'>
-        {/* Empty div to balance the layout */}
+      <div className='hidden min-[851px]:flex items-center mx-auto px-4 sm:px-6 lg:px-8 py-4'>
         <div className='flex-1'></div>
 
-        {/* Logo + All Navigation Items - Centered together */}
         <div className='flex items-center gap-6 -translate-x-12 header'>
-          {/* Left Navigation */}
           {navItems.map((item) => (
             <Link
               key={item.label}
@@ -40,7 +36,6 @@ export default function Header() {
             </Link>
           ))}
 
-          {/* Logo */}
           <Link href='/' className='relative w-24 h-15 flex-shrink-0'>
             <Image
               src='/header-logo.png'
@@ -51,7 +46,6 @@ export default function Header() {
             />
           </Link>
 
-          {/* Right Navigation */}
           {navItemsRight.map((item) => (
             <Link
               key={item.label}
@@ -63,8 +57,7 @@ export default function Header() {
           ))}
         </div>
 
-        {/* Email at far right */}
-        <div className='flex-1 flex justify-end '>
+        <div className='flex-1 flex justify-end'>
           <Link
             href='mailto:sparkleinn33@gmail.com'
             className='text-xs text-gray-600 hover:text-amber-600 transition-colors duration-300'
@@ -74,37 +67,33 @@ export default function Header() {
         </div>
       </div>
 
-      {/* Mobile Header */}
-      <div className='md:hidden flex items-center justify-between px-4 sm:px-6 py-4'>
-        <Link
-          href='/'
-          className='text-2xl font-serif font-bold text-gold-700 flex-1 text-center'
-        >
+      {/* Mobile Header (below 768px) */}
+      <div className='max-[850px]:flex hidden items-center justify-between px-4 sm:px-6 py-4'>
+        {/* Left side name */}
+        <Link href='/' className='text-2xl font-serif font-bold text-gold-700'>
           Sparkle Inn
         </Link>
 
-        {/* Mobile Menu Button */}
-        <button
-          onClick={() => setIsOpen(!isOpen)}
-          className='text-gray-700 ml-auto flex-shrink-0'
-        >
-          {isOpen ? <X size={24} /> : <Menu size={24} />}
+        {/* Right side hamburger */}
+        <button onClick={() => setIsOpen(!isOpen)} className='text-gray-700'>
+          {isOpen ? <X size={26} /> : <Menu size={26} />}
         </button>
       </div>
 
-      {/* Mobile Navigation */}
       {isOpen && (
-        <div className='md:hidden bg-white border-t border-gold-200 px-4 py-4'>
+        <div className='max-[850px]:block hidden bg-white border-t border-gold-200 px-6 py-4'>
           <div className='flex flex-col gap-4'>
             {[...navItems, ...navItemsRight].map((item) => (
               <Link
                 key={item.label}
                 href={item.href}
                 className='text-sm font-medium text-gray-700 hover:text-gold-600'
+                onClick={() => setIsOpen(false)}
               >
                 {item.label}
               </Link>
             ))}
+
             <p className='text-xs text-gray-600 mt-4'>contact@sparkle.com</p>
           </div>
         </div>
