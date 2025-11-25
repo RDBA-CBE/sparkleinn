@@ -14,7 +14,7 @@
 
 :root {
   /* Updated color palette for luxury hotel theme */
-  --background: oklch(0.98 0.01 70);
+  --background: #faf9f5;
   --foreground: oklch(0.25 0 0);
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.25 0 0);
@@ -240,18 +240,27 @@ h6 {
   margin: 25px 0;
   -ms-word-wrap: break-word;
   word-wrap: break-word;
-  background-color: #faf9f5;
+  /* background-color: #faf9f5; */
 }
 
-@layer utilities {
-  .bg-custom-beige {
-    background-color: #f6f3ea;
-  }
+
+
+.bg-custom-beige {
+  background-color: #f6f3ea;
+}
+
+.bg-cream {
+  background-color: #faf9f5;
 }
 
 .bg-custom-light {
   background-color: #fbfbf9;
 }
+
+
+
+
+
 
 .banner-title {
   font-family: 'Playfair Display', serif !important;
@@ -330,7 +339,8 @@ h6 {
   .hero-thin {
     font-size: 130px;
   }
-  .banner-subtitle{
+
+  .banner-subtitle {
     font-size: 30px;
   }
 }
@@ -340,7 +350,8 @@ h6 {
   .hero-thin {
     font-size: 200px;
   }
-  .banner-subtitle{
+
+  .banner-subtitle {
     font-size: 65px;
   }
 }
@@ -357,11 +368,13 @@ h6 {
   }
 
   .hero-arrow-left {
-    left: 8px !important; /* Move more to the left edge */
+    left: 8px !important;
+    /* Move more to the left edge */
   }
 
   .hero-arrow-right {
-    right: 8px !important; /* Move more to the right edge */
+    right: 8px !important;
+    /* Move more to the right edge */
   }
 
   .hero-icon {

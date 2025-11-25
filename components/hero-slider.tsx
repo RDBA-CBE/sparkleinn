@@ -97,7 +97,7 @@ export default function HeroSlider() {
         className='absolute left-4 top-1/2 -translate-y-1/2 z-20 p-2 transition-colors hero-arrow hero-arrow-left hidden sm:block'
         aria-label='Previous slide'
       >
-        <ChevronLeft className='text-white h-25 w-25' strokeWidth={0.5} />
+        <ChevronLeft className='text-white h-25 w-25 cursor-pointer' strokeWidth={0.5} />
       </button>
 
       <button
@@ -105,7 +105,7 @@ export default function HeroSlider() {
         className='absolute right-4 top-1/2 -translate-y-1/2 z-20 p-2 transition-colors hero-arrow hero-arrow-right hidden sm:block'
         aria-label='Next slide'
       >
-        <ChevronRight className='text-white h-25 w-25' strokeWidth={0.5} />
+        <ChevronRight className='text-white h-25 w-25 cursor-pointer' strokeWidth={0.5} />
       </button>
 
       {/* Dot Indicators */}

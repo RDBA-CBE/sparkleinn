@@ -11,9 +11,9 @@ export default function Footer() {
   return (
     <footer className='w-full text-white'>
       <div className=' mx-auto'>
-        <div className='flex flex-wrap pt-20 pb-8'>
+        <div className='flex flex-wrap pt-20 pb-8 px-4'>
           {/* About – 40% */}
-          <div className='w-full md:w-[40%] px-4 mb-10'>
+          <div className='w-full md:w-1/2 lg:w-[37%] px-4 mb-10'>
             <h3 className='text-lg font-semibold mb-4'>About Sparkle Inn</h3>
             <p className='text-sm text-gray-600 leading-relaxed'>
               Duis aute hure dolor in reprehenderit in voluptate velit esse
@@ -24,7 +24,7 @@ export default function Footer() {
           </div>
 
           {/* Contact – 20% */}
-          <div className='w-full md:w-[20%] px-4 mb-10'>
+          <div className='w-full md:w-1/2 lg:w-[21%] px-4 mb-10'>
             <h3 className='text-lg font-semibold mb-4'>Contact</h3>
             <ul className='space-y-3'>
               <li className='flex items-start gap-3 text-sm text-gray-600'>
@@ -43,7 +43,7 @@ export default function Footer() {
           </div>
 
           {/* Quick Links – 20% */}
-          <div className='w-full md:w-[20%] px-4 mb-10'>
+          <div className='w-full md:w-1/2 lg:w-[21%] px-4 mb-10'>
             <h3 className='text-lg font-semibold mb-4'>Quick Links</h3>
             <ul className='space-y-2'>
               {['About Us', 'Accommodation', 'Features', 'Contact Us'].map(
@@ -62,7 +62,7 @@ export default function Footer() {
           </div>
 
           {/* Social – 20% */}
-          <div className='w-full md:w-[20%] px-4 mb-10'>
+          <div className='w-full md:w-1/2 lg:w-[21%] pl-3 pr-1 mb-10'>
             <h3 className='text-lg font-semibold mb-4'>Get Social</h3>
             <p className='text-sm text-gray-600 mb-4'>
               Follow us on social media and keep in touch with Sparkle Inn.

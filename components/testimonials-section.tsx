@@ -48,13 +48,13 @@ export default function TestimonialsSection() {
       </h2>
 
       <div className="max-w-3xl mx-auto">
-        <div className="flex items-center justify-center gap-8 md:gap-12">
+        <div className="flex items-center justify-center md:gap-12">
           {/* Left Arrow */}
           <button
             onClick={handlePrev}
             className="p-2 text-gray-600 hover:text-gold-600 transition-colors flex-shrink-0"
           >
-            <ChevronLeft  className='text-grey-700 h-20 w-20 ' strokeWidth={0.5}  />
+            <ChevronLeft  className='text-gray-700 h-10 w-10 sm:h-14 sm:w-14 md:h-20 md:w-20 cursor-pointer' strokeWidth={0.5}  />
           </button>
 
           {/* Testimonial Content */}
@@ -70,7 +70,7 @@ export default function TestimonialsSection() {
             onClick={handleNext}
             className="p-2 text-gray-600 hover:text-gold-600 transition-colors flex-shrink-0"
           >
-            <ChevronRight  className='text-grey-700 h-20 w-20 ' strokeWidth={0.5} />
+            <ChevronRight  className='text-gray-700 h-10 w-10 sm:h-14 sm:w-14 md:h-20 md:w-20 cursor-pointer' strokeWidth={0.5} />
           </button>
         </div>
       </div>

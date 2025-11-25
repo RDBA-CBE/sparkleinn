@@ -226,7 +226,7 @@ export default function GallerySection() {
                   onClick={handlePrev}
                   className='p-2 text-gray-600 hover:text-gold-600 transition-colors'
                 >
-                  <ChevronLeft size={40} />
+                  <ChevronLeft className='cursor-pointer' size={40} />
                 </button>
 
                 <div className='flex-1 text-center'>
@@ -242,7 +242,7 @@ export default function GallerySection() {
                   onClick={handleNext}
                   className='p-2 text-gray-600 hover:text-gold-600 transition-colors'
                 >
-                  <ChevronRight size={40} />
+                  <ChevronRight className='cursor-pointer' size={40} />
                 </button>
               </div>
             </div>
@@ -262,7 +262,7 @@ export default function GallerySection() {
                   onClick={handlePrev}
                   className='p-2 text-gray-600 hover:text-gold-600 transition-colors'
                 >
-                  <ChevronLeft className='h-20 w-20' strokeWidth={0.5} />
+                  <ChevronLeft className='h-20 w-20 cursor-pointer' strokeWidth={0.5} />
                 </button>
 
                 <div className='flex-1 text-center'>
@@ -278,7 +278,7 @@ export default function GallerySection() {
                   onClick={handleNext}
                   className='p-2 text-gray-600 hover:text-gold-600 transition-colors'
                 >
-                  <ChevronRight className='h-20 w-20' strokeWidth={0.5} />
+                  <ChevronRight className='h-20 w-20 cursor-pointer' strokeWidth={0.5} />
                 </button>
               </div>
             </div>
