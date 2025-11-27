@@ -425,3 +425,7 @@ h6 {
 .text-gold-600 {
   color: lab(52.6563% 38.2178 56.1301);
 }
+
+.header-link a{
+  font-size: 16px;
+}

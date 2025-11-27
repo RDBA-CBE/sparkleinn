@@ -56,7 +56,7 @@ export default function HeroSlider() {
   };
 
   return (
-    <section className='relative w-full h-96 sm:h-[450px] md:h-[550px] overflow-hidden bg-gray-900'>
+    <section className='relative h-[450px] sm:h-[550px] md:h-[700px] overflow-hidden bg-gray-900'>
       {/* Slides */}
       {slides.map((slide, index) => (
         <div
@@ -67,12 +67,12 @@ export default function HeroSlider() {
         >
           {/* Background Image */}
           <div
-            className='absolute inset-0 bg-cover bg-center '
-            style={{
-              backgroundImage: `url(${slide.image})`,
-              backgroundPosition: 'center',
-            }}
-          >
+  className="absolute inset-0 bg-cover bg-center"
+  style={{
+    backgroundImage: `url(${slide.image})`,
+  }}
+>
+
             {/* Overlay */}
             <div className='absolute inset-0 bg-black/10'></div>
           </div>

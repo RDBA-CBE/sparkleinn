@@ -29,7 +29,7 @@ export default function Header() {
         <div className='flex-1'></div>
 
         {/* Left nav items */}
-        <div className='flex items-center gap-6 header'>
+        <div className='flex items-center gap-8 header'>
           {navItems.map((item) => (
             <Link
               key={item.label}
@@ -45,7 +45,7 @@ export default function Header() {
           ))}
 
           {/* Logo center */}
-          <Link href='/' className='relative w-26 h-17 flex-shrink-0'>
+          <Link href='/' className='relative w-26 h-25 flex-shrink-0'>
             <Image
               src='/header-logo.png'
               alt='Sparkle Inn Logo'
@@ -74,7 +74,7 @@ export default function Header() {
         <div className='flex-1 flex justify-end'>
           <Link
             href='mailto:sparkleinn33@gmail.com'
-            className='text-xs text-gray-600 hover:text-amber-600 transition-colors duration-300'
+            className='text-gray-600 hover:text-amber-600 transition-colors duration-300 header-link'
           >
             sparkleinn33@gmail.com
           </Link>

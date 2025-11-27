@@ -98,13 +98,15 @@ export default function RoomBookingSection() {
             }`}
           >
             {/* FIXED IMAGE CONTAINER */}
-            <div className='w-48 h-48 sm:w-60 sm:h-60 md:w-72 md:h-72 lg:w-80 lg:h-80 flex items-center justify-center relative mb-6'>
-              <img
-                src='/vector-image.png'
-                alt='Icon Description'
-                className='w-full h-full object-contain opacity-70'
-              />
-            </div>
+            <div className='w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 lg:w-96 lg:h-96 flex items-center justify-center relative mb-6'>
+  <img
+    src='/vector-image.png'
+    alt='Icon Description'
+    className='w-full h-full object-cover opacity-70'
+  />
+</div>
+
+
           </div>
 
           {/* Right Content - Room Grid */}
