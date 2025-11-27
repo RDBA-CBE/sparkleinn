@@ -127,9 +127,9 @@ const galleryItems = [
   {
     id: 1,
     images: [
-      '/luxury-spa-lounge.jpg',
-      '/upscale-restaurant-dining.jpg',
-      '/elegant-hotel-lobby.png',
+      '/lobby.jpg', // 1
+      '/diningandspa.jpg', // 2
+      '/dining.jpg', // 3
     ],
     title: 'Exquisite Spa & Relaxation',
     description: 'Experience luxury and comfort in our world-class facilities',
@@ -137,20 +137,16 @@ const galleryItems = [
   {
     id: 2,
     images: [
-      '/elegant-hotel-lobby.png',
-      '/luxury-spa-lounge.jpg',
-      '/upscale-restaurant-dining.jpg',
+      '/diningandspa.jpg', // shifted forward
+      '/dining.jpg',
+      '/lobby.jpg',
     ],
     title: 'Fine Dining Experience',
     description: 'Exceptional culinary artistry in an elegant setting',
   },
   {
     id: 3,
-    images: [
-      '/upscale-restaurant-dining.jpg',
-      '/elegant-hotel-lobby.png',
-      '/luxury-spa-lounge.jpg',
-    ],
+    images: ['/dining.jpg', '/lobby.jpg', '/diningandspa.jpg'],
     title: 'Lobby Elegance',
     description: 'Welcome to sophistication and refined hospitality',
   },
@@ -212,44 +208,14 @@ export default function GallerySection() {
 
       <div className='overflow-x-hidden'>
         <div className='relative'>
-          {/* Desktop Text Box #1 (GRAY) — HIDE ON MOBILE */}
-          <div className='absolute top-24 left-1/2 -translate-x-1/2 max-w-4xl w-[90%] z-10 hidden md:block'>
-            <div
-              className={`bg-gray-100 rounded-lg p-6 pt-40 sm:p-8 transition-all duration-1000 delay-200 hidden md:block ${
-                isVisible
-                  ? 'animate-in fade-in slide-in-from-bottom-8'
-                  : 'opacity-0'
-              }`}
-            >
-              <div className='flex items-center justify-between gap-4 sm:gap-6'>
-                <button
-                  onClick={handlePrev}
-                  className='p-2 text-gray-600 hover:text-gold-600 transition-colors'
-                >
-                  <ChevronLeft className='cursor-pointer' size={40} />
-                </button>
-
-                <div className='flex-1 text-center'>
-                  <h3 className='text-xl sm:text-2xl md:text-3xl text-gray-900 mb-2'>
-                    {current.title}
-                  </h3>
-                  <p className='text-xs sm:text-sm text-gray-600'>
-                    {current.description}
-                  </p>
-                </div>
-
-                <button
-                  onClick={handleNext}
-                  className='p-2 text-gray-600 hover:text-gold-600 transition-colors'
-                >
-                  <ChevronRight className='cursor-pointer' size={40} />
-                </button>
-              </div>
-            </div>
-          </div>
-
           {/* Desktop Text Box #2 (BEIGE) — HIDE ON MOBILE */}
-          <div className='absolute top-24 left-1/2 -translate-x-1/2 max-w-4xl w-[90%] z-10 hidden md:block'>
+          <div
+            className='absolute max-w-4xl w-[90%] z-10 hidden md:block'
+            style={{
+              bottom: '45px',
+              right: 'calc(50% - 450px)',
+            }}
+          >
             <div
               className={`bg-custom-beige p-6 pt-40 sm:p-8 transition-all duration-1000 delay-200 hidden md:block ${
                 isVisible
@@ -262,7 +228,10 @@ export default function GallerySection() {
                   onClick={handlePrev}
                   className='p-2 text-gray-600 hover:text-gold-600 transition-colors'
                 >
-                  <ChevronLeft className='h-20 w-20 cursor-pointer' strokeWidth={0.5} />
+                  <ChevronLeft
+                    className='h-20 w-20 cursor-pointer'
+                    strokeWidth={0.5}
+                  />
                 </button>
 
                 <div className='flex-1 text-center'>
@@ -278,7 +247,10 @@ export default function GallerySection() {
                   onClick={handleNext}
                   className='p-2 text-gray-600 hover:text-gold-600 transition-colors'
                 >
-                  <ChevronRight className='h-20 w-20 cursor-pointer' strokeWidth={0.5} />
+                  <ChevronRight
+                    className='h-20 w-20 cursor-pointer'
+                    strokeWidth={0.5}
+                  />
                 </button>
               </div>
             </div>
@@ -314,7 +286,7 @@ export default function GallerySection() {
                         duration: 1.3,
                         ease: [0.25, 0.1, 0.085, 1],
                       }}
-                      className='w-full h-64 sm:h-72 md:h-80 overflow-hidden shadow-lg'
+                      className='w-full h-64 sm:h-72 md:h-100 overflow-hidden shadow-lg'
                     >
                       <img src={image} className='w-full h-full object-cover' />
                     </motion.div>

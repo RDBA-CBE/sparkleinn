@@ -40,40 +40,67 @@ export default function TestimonialsSection() {
     <section ref={ref} className="w-full bg-white py-12 sm:py-16 md:py-20 px-4">
       {/* Section Header */}
       <h2
-        className={` text-3xl sm:text-4xl md:text-5xl text-gray-900 text-center mb-16 transition-all duration-1000 ${
+        className={` text-3xl sm:text-4xl md:text-5xl text-gray-900 text-center mb-4 transition-all duration-1000 ${
           isVisible ? "animate-in fade-in slide-in-from-bottom-8" : "opacity-0"
         }`}
       >
         Stories from Our Guests
       </h2>
 
-      <div className="max-w-3xl mx-auto">
-        <div className="flex items-center justify-center md:gap-12">
-          {/* Left Arrow */}
-          <button
-            onClick={handlePrev}
-            className="p-2 text-gray-600 hover:text-gold-600 transition-colors flex-shrink-0"
-          >
-            <ChevronLeft  className='text-gray-700 h-10 w-10 sm:h-14 sm:w-14 md:h-20 md:w-20 cursor-pointer' strokeWidth={0.5}  />
-          </button>
+      <div className="max-w-6xl mx-auto py-[60px] text-center relative">
 
-          {/* Testimonial Content */}
-          <div className={`flex-1 py-8 transition-all duration-500 ${isVisible ? "animate-in fade-in" : "opacity-0"}`}>
-            <p className=" text-center mb-6 leading-relaxed">
-              {current.text}
-            </p>
-            <p className="text-center text-gold-600">{current.author}</p>
-          </div>
+  {/* Left Arrow */}
+  <button 
+    onClick={handlePrev}
+    className="absolute left-0 top-1/2 -translate-y-1/2"
+  >
+    <ChevronLeft 
+      strokeWidth={0.6}
+      className="w-12 h-12 md:w-20 md:h-20 text-gray-700 opacity-70 hover:opacity-100 transition"
+      style={{ transform: "scale(0.8)" }}
+    />
+  </button>
 
-          {/* Right Arrow */}
-          <button
-            onClick={handleNext}
-            className="p-2 text-gray-600 hover:text-gold-600 transition-colors flex-shrink-0"
-          >
-            <ChevronRight  className='text-gray-700 h-10 w-10 sm:h-14 sm:w-14 md:h-20 md:w-20 cursor-pointer' strokeWidth={0.5} />
-          </button>
-        </div>
-      </div>
+  {/* Testimonial Content */}
+  <div className={`max-w-3xl mx-auto ${isVisible ? "animate-in fade-in" : "opacity-0"}`}>
+
+    {/* Title */}
+    {/* <h2 className="text-3xl md:text-4xl font-light mb-6 italic">
+      "{current.title}"
+    </h2> */}
+
+    {/* Quote with SVG Icon */}
+    <p className="relative text-gray-600 leading-relaxed max-w-4xl mx-auto text-[18px] px-6">
+      <span className="absolute left-1/2 -top-7 -translate-x-1/2 opacity-10 w-20 h-20">
+        {/* QUOTE SVG BEHIND TEXT */}
+        {/* <svg viewBox="0 0 75.3 63.9" fill="currentColor">
+          <path d="M34.8,40.5c0,12.6-10.3,22.9-22.9,22.9H9.1c-1.6,0-2.9-1.3-2.9-2.9v-5.7c0-1.6,1.3-2.9,2.9-2.9h2.9c6.3,0,11.4-5.1,11.4-11.4v-1.4c0-2.4-1.9-4.3-4.3-4.3h-10c-4.7,0-8.6-3.8-8.6-8.6V9.1c0-4.7,3.8-8.6,8.6-8.6h17.1c4.7,0,8.6,3.8,8.6,8.6V40.5z M74.8,40.5c0,12.6-10.3,22.9-22.9,22.9h-2.9c-1.6,0-2.9-1.3-2.9-2.9v-5.7c0-1.6,1.3-2.9,2.9-2.9h2.9c6.3,0,11.4-5.1,11.4-11.4v-1.4c0-2.4-1.9-4.3-4.3-4.3h-10c-4.7,0-8.6-3.8-8.6-8.6V9.1c0-4.7,3.8-8.6,8.6-8.6h17.1c4.7,0,8.6,3.8,8.6,8.6V40.5z"/>
+        </svg> */}
+      </span>
+      {current.text}
+    </p>
+
+    {/* Author */}
+    <p className="text-gold-600 text-[17px] font-medium mt-6">
+      {current.author}
+    </p>
+
+  </div>
+
+  {/* Right Arrow */}
+  <button 
+    onClick={handleNext}
+    className="absolute right-0 top-1/2 -translate-y-1/2"
+  >
+    <ChevronRight 
+      strokeWidth={0.6}
+      className="w-12 h-12 md:w-20 md:h-20 text-gray-700 opacity-70 hover:opacity-100 transition"
+      style={{ transform: "scale(0.8)" }}
+    />
+  </button>
+
+</div>
+
     </section>
   )
 }

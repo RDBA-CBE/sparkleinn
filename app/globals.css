@@ -5,6 +5,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;500;600&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400&display=swap');
+
 
 
 /* Tailwind imports must come after external URLs */
@@ -168,9 +170,10 @@ h1,h2 {font-family: "Raleway", sans-serif !important;} */
 
 p {
   font-family: "Josefin Sans", sans-serif;
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 1.4761904762em 31px;
+  font-size: 21px;
+  font-weight :300 !important;
+  color: #4D4D4D;
+  line-height:31px;
 }
 
 a {
@@ -181,7 +184,7 @@ a {
 
 .header a {
   letter-spacing: 0.25em;
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 700;
 }
 
@@ -193,12 +196,12 @@ h1 {
 }
 
 h2 {
-  font-family: "Cormorant" !important;
+  font-family: "Cormorant",serif;
   color: #000;
-  font-size: 40px;
+  font-size: 43px;
   line-height: 1.0697674419em;
   font-weight: 500;
-  margin: 25px 0;
+  /* margin: 25px 0; */
   -ms-word-wrap: break-word;
   word-wrap: break-word;
 }
@@ -206,7 +209,7 @@ h2 {
 h3 {
   font-family: "Cormorant,serif";
   color: #000;
-  font-size: 25px;
+  font-size: 35px;
   margin: 10px 0px !important;
   /* line-height: 1.1428571429em; */
   font-weight: 500;
@@ -218,6 +221,10 @@ h3 {
 h4 {
   font-family: "Cormorant,serif";
   font-optical-sizing: auto;
+  color: #1a202c;
+  font-size: 25px;
+   font-weight: 500;
+
 }
 
 h5 {
@@ -230,7 +237,7 @@ h6 {
   font-optical-sizing: auto;
 }
 
-.footer h3 {
+.footer h4 {
   font-family: "Cormorant,serif";
   color: #1a202c;
   font-size: 25px;
@@ -240,7 +247,7 @@ h6 {
   margin: 25px 0;
   -ms-word-wrap: break-word;
   word-wrap: break-word;
-  /* background-color: #faf9f5; */
+  /* background-color: #f6f3ea; */
 }
 
 
@@ -257,9 +264,18 @@ h6 {
   background-color: #fbfbf9;
 }
 
-
-
-
+.footer li span {
+  font-size: 21px;
+  color: #6b6b6b;         /* softer gray */
+  
+ 
+  font-weight: 300;
+}
+.footer li a {
+  font-size: 21px;
+  color: #6b6b6b;
+  font-weight: 300;
+}
 
 
 .banner-title {
@@ -405,4 +421,7 @@ h6 {
     width: 40px !important;
     height: 40px !important;
   }
+}
+.text-gold-600 {
+  color: lab(52.6563% 38.2178 56.1301);
 }
