@@ -25,11 +25,11 @@ export default function Header() {
   return (
     <header className='sticky top-0 z-50 bg-white border-b border-gold-200'>
       {/* Desktop Header */}
-      <div className='hidden min-[851px]:flex items-center mx-auto px-4 sm:px-6 lg:px-8 py-4'>
-        <div className='flex-1'></div>
+      <div className='hidden min-[851px]:flex justify-center items-center mx-auto px-4 sm:px-6 lg:px-8 py-4 relative' >
+
 
         {/* Left nav items */}
-        <div className='flex items-center gap-8 header'>
+        <div className='flex items-center gap-6 header'>
           {navItems.map((item) => (
             <Link
               key={item.label}
@@ -71,10 +71,10 @@ export default function Header() {
           ))}
         </div>
 
-        <div className='flex-1 flex justify-end'>
+        <div className='absolute flex justify-end hide-below-1440 pr-10 w-[100%]'>
           <Link
             href='mailto:sparkleinn33@gmail.com'
-            className='text-gray-600 hover:text-amber-600 transition-colors duration-300 header-link'
+            className='text-gray-600 hover:text-amber-600 transition-colors duration-300 header'
           >
             sparkleinn33@gmail.com
           </Link>
@@ -83,7 +83,7 @@ export default function Header() {
 
       {/* Mobile Header */}
       <div className='max-[850px]:flex hidden items-center justify-between px-4 sm:px-6 py-4'>
-        <Link href='/' className='relative w-24 h-15 flex-shrink-0'>
+        <Link href='/' className='relative w-24 h-20 flex-shrink-0'>
           <Image
             src='/header-logo.png'
             alt='Sparkle Inn Logo'
@@ -117,7 +117,12 @@ export default function Header() {
               </Link>
             ))}
 
-            <p className='text-xs text-gray-600 mt-4'>contact@sparkle.com</p>
+            <Link
+            href='mailto:sparkleinn33@gmail.com'
+            className='text-gray-600 hover:text-amber-600 transition-colors duration-300 header'
+          >
+            sparkleinn33@gmail.com
+          </Link>
           </div>
         </div>
       )}

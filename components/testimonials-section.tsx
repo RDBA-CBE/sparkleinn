@@ -1,106 +1,107 @@
-"use client"
+'use client';
 
-import { useState } from "react"
-import { useIntersectionObserver } from "@/hooks/use-intersection-observer"
-import { ChevronLeft, ChevronRight } from "lucide-react"
+import { useState } from 'react';
+import { useIntersectionObserver } from '@/hooks/use-intersection-observer';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 const testimonials = [
   {
     id: 1,
-    text: "Our stay at Sparkle Inn was absolutely exceptional. The attention to detail and warm hospitality made us feel like royalty. We cannot wait to return!",
-    author: "Sarah Johnson",
+    text: 'Our stay at Sparkle Inn was absolutely exceptional. The attention to detail and warm hospitality made us feel like royalty. We cannot wait to return!',
+    author: 'Sarah Johnson',
   },
   {
     id: 2,
-    text: "From the moment we arrived, we were impressed by the impeccable service and luxurious accommodations. Every staff member went above and beyond to ensure our comfort.",
-    author: "Michael Chen",
+    text: 'From the moment we arrived, we were impressed by the impeccable service and luxurious accommodations. Every staff member went above and beyond to ensure our comfort.',
+    author: 'Michael Chen',
   },
   {
     id: 3,
-    text: "Sparkle Inn exceeded all our expectations. The rooms are stunning, the amenities are top-notch, and the restaurant serves incredible food. Highly recommended!",
-    author: "Emma Williams",
+    text: 'Sparkle Inn exceeded all our expectations. The rooms are stunning, the amenities are top-notch, and the restaurant serves incredible food. Highly recommended!',
+    author: 'Emma Williams',
   },
-]
+];
 
 export default function TestimonialsSection() {
-  const [currentIndex, setCurrentIndex] = useState(0)
-  const { ref, isVisible } = useIntersectionObserver()
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const { ref, isVisible } = useIntersectionObserver();
 
   const handlePrev = () => {
-    setCurrentIndex((prev) => (prev - 1 + testimonials.length) % testimonials.length)
-  }
+    setCurrentIndex(
+      (prev) => (prev - 1 + testimonials.length) % testimonials.length
+    );
+  };
 
   const handleNext = () => {
-    setCurrentIndex((prev) => (prev + 1) % testimonials.length)
-  }
+    setCurrentIndex((prev) => (prev + 1) % testimonials.length);
+  };
 
-  const current = testimonials[currentIndex]
+  const current = testimonials[currentIndex];
 
   return (
-    <section ref={ref} className="w-full bg-white py-12 sm:py-16 md:py-20 px-4">
+    <section ref={ref} className='w-full bg-white py-12 sm:py-16 md:py-20 px-4'>
       {/* Section Header */}
       <h2
         className={` text-3xl sm:text-4xl md:text-5xl text-gray-900 text-center mb-4 transition-all duration-1000 ${
-          isVisible ? "animate-in fade-in slide-in-from-bottom-8" : "opacity-0"
+          isVisible ? 'animate-in fade-in slide-in-from-bottom-8' : 'opacity-0'
         }`}
       >
         Stories from Our Guests
       </h2>
 
-      <div className="max-w-6xl mx-auto py-[60px] text-center relative">
+      <div className='max-w-7xl mx-auto py-[30px] sm:py-[45px] md:py-[60px] text-center relative'>
+        {/* Left Arrow */}
+        <button
+          onClick={handlePrev}
+          className='absolute left-0 top-1/2 -translate-y-1/2'
+        >
+          <ChevronLeft
+            strokeWidth={0.6}
+             className='w-10 h-10 sm:w-12 sm:h-12 md:w-16 md:h-16 lg:w-24 lg:h-24 
+             text-gray-700 opacity-70 hover:opacity-100 transition'
+          />
+        </button>
 
-  {/* Left Arrow */}
-  <button 
-    onClick={handlePrev}
-    className="absolute left-0 top-1/2 -translate-y-1/2"
-  >
-    <ChevronLeft 
-      strokeWidth={0.6}
-      className="w-12 h-12 md:w-20 md:h-20 text-gray-700 opacity-70 hover:opacity-100 transition"
-      style={{ transform: "scale(0.8)" }}
-    />
-  </button>
-
-  {/* Testimonial Content */}
-  <div className={`max-w-3xl mx-auto ${isVisible ? "animate-in fade-in" : "opacity-0"}`}>
-
-    {/* Title */}
-    {/* <h2 className="text-3xl md:text-4xl font-light mb-6 italic">
+        {/* Testimonial Content */}
+        <div
+          className={`max-w-3xl mx-auto ${
+            isVisible ? 'animate-in fade-in' : 'opacity-0'
+          }`}
+        >
+          {/* Title */}
+          {/* <h2 className="text-3xl md:text-4xl font-light mb-6 italic">
       "{current.title}"
     </h2> */}
 
-    {/* Quote with SVG Icon */}
-    <p className="relative text-gray-600 leading-relaxed max-w-4xl mx-auto text-[18px] px-6">
-      <span className="absolute left-1/2 -top-7 -translate-x-1/2 opacity-10 w-20 h-20">
-        {/* QUOTE SVG BEHIND TEXT */}
-        {/* <svg viewBox="0 0 75.3 63.9" fill="currentColor">
+          {/* Quote with SVG Icon */}
+          <p className='relative text-gray-600 leading-relaxed max-w-4xl mx-auto text-[18px] px-6'>
+            <span className='absolute left-1/2 -top-7 -translate-x-1/2 opacity-10 w-20 h-20'>
+              {/* QUOTE SVG BEHIND TEXT */}
+              {/* <svg viewBox="0 0 75.3 63.9" fill="currentColor">
           <path d="M34.8,40.5c0,12.6-10.3,22.9-22.9,22.9H9.1c-1.6,0-2.9-1.3-2.9-2.9v-5.7c0-1.6,1.3-2.9,2.9-2.9h2.9c6.3,0,11.4-5.1,11.4-11.4v-1.4c0-2.4-1.9-4.3-4.3-4.3h-10c-4.7,0-8.6-3.8-8.6-8.6V9.1c0-4.7,3.8-8.6,8.6-8.6h17.1c4.7,0,8.6,3.8,8.6,8.6V40.5z M74.8,40.5c0,12.6-10.3,22.9-22.9,22.9h-2.9c-1.6,0-2.9-1.3-2.9-2.9v-5.7c0-1.6,1.3-2.9,2.9-2.9h2.9c6.3,0,11.4-5.1,11.4-11.4v-1.4c0-2.4-1.9-4.3-4.3-4.3h-10c-4.7,0-8.6-3.8-8.6-8.6V9.1c0-4.7,3.8-8.6,8.6-8.6h17.1c4.7,0,8.6,3.8,8.6,8.6V40.5z"/>
         </svg> */}
-      </span>
-      {current.text}
-    </p>
+            </span>
+            {current.text}
+          </p>
 
-    {/* Author */}
-    <p className="text-gold-600 text-[17px] font-medium mt-6">
-      {current.author}
-    </p>
+          {/* Author */}
+          <p className='text-gold-600 text-[17px] font-medium mt-6'>
+            {current.author}
+          </p>
+        </div>
 
-  </div>
-
-  {/* Right Arrow */}
-  <button 
-    onClick={handleNext}
-    className="absolute right-0 top-1/2 -translate-y-1/2"
-  >
-    <ChevronRight 
-      strokeWidth={0.6}
-      className="w-12 h-12 md:w-20 md:h-20 text-gray-700 opacity-70 hover:opacity-100 transition"
-      style={{ transform: "scale(0.8)" }}
-    />
-  </button>
-
-</div>
-
+        {/* Right Arrow */}
+        <button
+          onClick={handleNext}
+          className='absolute right-0 top-1/2 -translate-y-1/2'
+        >
+          <ChevronRight
+            strokeWidth={0.6}
+            className='w-10 h-10 sm:w-12 sm:h-12 md:w-16 md:h-16 lg:w-24 lg:h-24 
+             text-gray-700 opacity-70 hover:opacity-100 transition'
+          />
+        </button>
+      </div>
     </section>
-  )
+  );
 }

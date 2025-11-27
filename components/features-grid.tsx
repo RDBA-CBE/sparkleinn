@@ -41,7 +41,7 @@ export default function FeaturesGrid() {
 
   return (
     <section ref={ref} className="w-full bg-custom-light backdrop-blur-sm pb-12 sm:pb-16 md:pb-20 px-4">
-      <div className="max-w-6xl mx-auto px-4">
+      <div className="max-w-7xl mx-auto px-4">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
           {features.map((feature, index) => (
             <div

@@ -20,7 +20,13 @@
     "plugins": [
       {
         "name": "next"
-      }
+      },
+      {
+        "name": "typescript-plugin-css-modules"
+      }, // ⭐ Enables Tailwind/CSS IntelliSense
+      {
+        "name": "@tailwindcss/language-service"
+      } // ⭐ Better Tailwind autocomplete
     ],
     "paths": {
       "@/*": [
@@ -33,9 +39,9 @@
     "**/*.ts",
     "**/*.tsx",
     ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
     ".next\\dev/types/**/*.ts",
-    ".next\\dev/types/**/*.ts",
-    ".next/dev/types/**/*.ts"
+    ".next\\dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules"

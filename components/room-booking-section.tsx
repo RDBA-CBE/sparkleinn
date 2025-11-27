@@ -51,10 +51,11 @@ export default function RoomBookingSection() {
   return (
     <section ref={ref} className='w-full bg-white py-12 sm:py-16 md:py-24 px-4'>
       <div className='max-w-7xl mx-auto'>
-        <div className='flex flex-wrap gap-6 md:gap-10 mb-16'>
-          {/* Left Column – 33% */}
+        {/* TOP HEADING + TEXT */}
+        <div className='flex flex-col lg:flex-row gap-12 items-start'>
+          {/* LEFT heading / text (auto responsive width) */}
           <div
-            className={`w-full md:w-[30%] flex flex-col justify-start transition-all duration-1000 ${
+            className={`flex-1 lg:flex-[0.35] flex justify-center transition-all duration-1000  ${
               isVisible
                 ? 'animate-in fade-in slide-in-from-left-8'
                 : 'opacity-0'
@@ -65,19 +66,19 @@ export default function RoomBookingSection() {
             </h2>
           </div>
 
-          {/* Right Column – 66% */}
+          {/* RIGHT text column */}
           <div
-            className={`w-full md:w-[66%] flex flex-col justify-start gap-4 transition-all duration-1000 ${
+            className={`flex-1 md:flex-[0.65] flex flex-col gap-4 transition-all duration-1000 mb-15 ${
               isVisible
                 ? 'animate-in fade-in slide-in-from-right-8'
                 : 'opacity-0'
             }`}
           >
-            <p className='text-gray-600 leading-relaxed text-base'>
+            <p className='text-gray-600 leading-relaxed'>
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eius modinis tempor incididunt ut labore et dolore magna aliqua.
             </p>
-            <p className='text-gray-600 leading-relaxed text-base'>
+            <p className='text-gray-600 leading-relaxed'>
               Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
               nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
               reprehenderit in voluptate velit esse cillum dolore eu fugiat
@@ -87,31 +88,31 @@ export default function RoomBookingSection() {
           </div>
         </div>
 
-        <div className='flex flex-wrap'>
-          {/* Left Sidebar - Location Map */}
-          {/* Left Sidebar - Location Map */}
+        {/* MAIN LAYOUT (MAP + ROOM GRID) */}
+        <div className='flex flex-col lg:flex-row gap-12 items-start'>
+          {' '}
+          {/* ⬅ key fix */}
+          {/* LEFT MAP */}
           <div
-            className={`w-full md:w-[33%] flex flex-col items-center justify-start transition-all duration-1000 ${
-              isVisible
-                ? 'animate-in fade-in slide-in-from-left-8'
-                : 'opacity-0'
-            }`}
+            className={`flex-1 lg:flex-[0.35] flex items-start justify-center
+  transition-all duration-1000 
+  ${isVisible ? 'animate-in fade-in slide-in-from-left-8' : 'opacity-0'}
+  `}
           >
-            {/* FIXED IMAGE CONTAINER */}
-            <div className='w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 lg:w-96 lg:h-96 flex items-center justify-center relative mb-6'>
-  <img
-    src='/vector-image.png'
-    alt='Icon Description'
-    className='w-full h-full object-cover opacity-70'
-  />
-</div>
-
-
+            {/* MAP IMAGE */}
+            <div className='w-64 h-96 md:w-72 md:h-[450px] lg:w-80 lg:h-[520px]'>
+              <img
+                src='/vector-image.png'
+                alt='Location'
+                className='w-full h-full object-contain opacity-70'
+              />
+            </div>
           </div>
-
-          {/* Right Content - Room Grid */}
-          <div className='w-full md:w-[66%]'>
-            <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-8'>
+          {/* RIGHT ROOM GRID */}
+          <div className='flex-1 lg:flex-[0.65]'>
+            {' '}
+            {/* same proportion, aligned top now */}
+            <div className='grid grid-cols-1 sm:grid-cols-2 gap-8'>
               {rooms.map((room, index) => (
                 <div
                   key={room.id}
@@ -121,35 +122,31 @@ export default function RoomBookingSection() {
                       : 'opacity-0 scale-95'
                   }`}
                   style={{
-                    transitionDelay: isVisible ? `${index * 100}ms` : '0ms',
+                    transitionDelay: isVisible ? `${index * 120}ms` : '0ms',
                   }}
                 >
-                  {/* Image */}
+                  {/* IMAGE */}
                   <div className='relative w-full h-64 mb-4 group'>
                     <img
-                      src={room.image || '/placeholder.svg'}
-                      alt={room.name}
-                      className='w-full h-full object-cover transition-transform duration-300 group-hover:scale-105'
+                      src={room.image}
+                      className='w-full h-full object-cover group-hover:scale-105 transition duration-300'
                     />
 
-                    <div className='absolute bottom-4 bg-[#F7F4EE] px-6 py-3 shadow-sm ' style={{left:'-10px'}}>
-                      <p className='text-[#5A5A5A] font-light tracking-wide'>
+                    <div className='absolute bottom-4 left-0 bg-[#F7F4EE] px-6 py-2 shadow-sm'>
+                      <p className='text-[#5A5A5A] text-sm'>
                         from{' '}
-                        <span className='font-serif font-[500] text-gray-900'>
-                          {room.price}
+                        <span className='font-serif text-xl text-gray-900'>
+                          ₹{room.price}
                         </span>
                       </p>
                     </div>
                   </div>
 
-                  {/* Content */}
-                  <h3 className='text-2xl text-gray-900 mb-2'>{room.name}</h3>
-                  <p className='text-sm text-gray-600 mb-3'>
+                  <h3 className='text-2xl text-gray-900'>{room.name}</h3>
+                  <p className='text-sm text-gray-600 mb-2'>
                     {room.area} / {room.persons}
                   </p>
-                  <p className='text-gray-600 text-sm leading-relaxed'>
-                    {room.description}
-                  </p>
+                  <p className='text-gray-600 text-sm'>{room.description}</p>
                 </div>
               ))}
             </div>

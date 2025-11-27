@@ -23,7 +23,7 @@ export default function AboutImage() {
       }}
     >
       <div
-        className={`max-w-6xl mx-auto transition-all duration-1000 ${
+        className={`max-w-7xl mx-auto transition-all duration-1000 ${
           isVisible ? 'animate-in fade-in slide-in-from-bottom-8' : 'opacity-0'
         }`}
       >
