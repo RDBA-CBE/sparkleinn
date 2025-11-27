@@ -29,13 +29,13 @@ export default function Header() {
 
 
         {/* Left nav items */}
-        <div className='flex items-center gap-6 header'>
+        <div className='flex items-center gap-6 header z-10'>
           {navItems.map((item) => (
             <Link
               key={item.label}
               href={item.href}
               className={`text-xs font-medium transition-colors ${
-                pathname === item.href
+                pathname == item.href
                   ? 'text-gold-600 font-semibold'
                   : 'text-gray-700 hover:text-gold-600'
               }`}
