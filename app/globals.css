@@ -496,3 +496,8 @@ h6 {
 .gallery-slider .swiper-button-next {
   display: none !important;
 }
+
+/* .hero-scale {
+  transform: scale(clamp(0.7, 1vw, 1));
+  transform-origin: center;
+} */

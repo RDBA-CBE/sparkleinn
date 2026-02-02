@@ -5,43 +5,53 @@ import { useIntersectionObserver } from '@/hooks/use-intersection-observer';
 const rooms = [
   {
     id: 1,
-    name: 'Double Room',
-    price: '₹4500',
+    name: 'Standard Single',
+    price: '4500',
     area: '200m2',
     persons: '1-3 person',
     image: '/doubleroom.png',
     description:
-      'Ut et rhoncus odio. Quisque pellentesque nisl leo, eget ultricies nibh ullamcorper ut.',
+      'Comfortable room with warm decor suitable for solo travelers who seek simplicity and convenience',
   },
   {
     id: 2,
-    name: 'King Suite Room',
-    price: '₹6000',
+    name: 'Standard Double',
+    price: '6000',
     area: '70m2',
     persons: '1-2 person',
     image: '/king-room.png',
     description:
-      'Ut et rhoncus odio. Quisque pellentesque nisl leo, eget ultricies nibh ullamcorper ut.',
+      'Spacious room offering comfort, privacy and modern amenities, perfect for couples and guests.',
   },
   {
     id: 3,
-    name: 'Queen Suite Room',
-    price: '₹5500',
+    name: 'Deluxe Room',
+    price: '5500',
     area: '150m2',
     persons: '1-3 person',
     image: '/queen-room.png',
     description:
-      'Ut et rhoncus odio. Quisque pellentesque nisl leo, eget ultricies nibh ullamcorper ut.',
+      'Enhanced space, elegant interiors and premium comforts for relaxation, perfect for 1 - 3 guests.',
   },
   {
     id: 4,
-    name: 'Suite Room',
-    price: '₹7000',
+    name: 'Junior Suite Room',
+    price: '7000',
     area: '250m2',
     persons: '2-4 person',
     image: '/suite-room.png',
     description:
-      'Ut et rhoncus odio. Quisque pellentesque nisl leo, eget ultricies nibh ullamcorper ut.',
+      'Accommodates up to four guests, ideal for small families or couples seeking luxury and functionality.',
+  },
+  {
+    id: 5,
+    name: 'Suite Room',
+    price: '7000',
+    area: '250m2',
+    persons: '2-4 person',
+    image: '/suite-room.png',
+    description:
+      'Spacious room with refined decor, premium amenities and exceptional comfort for 1 - 3 guests.',
   },
 ];
 
@@ -62,7 +72,7 @@ export default function RoomBookingSection() {
             }`}
           >
             <h2 className='text-4xl sm:text-5xl md:text-6xl text-gray-900 leading-tight text-pretty'>
-              Book your room & enjoy the comfort
+              Experience ultimate comfort in the heart of the city
             </h2>
           </div>
 
@@ -75,15 +85,16 @@ export default function RoomBookingSection() {
             }`}
           >
             <p className='text-gray-600 leading-relaxed'>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eius modinis tempor incididunt ut labore et dolore magna aliqua.
+              After arriving in Sivakasi, you can relax in one of our
+              well-appointed rooms or suites. Each room features modern
+              furnishings, cozy bedding and large windows that fill the space
+              with natural light.
             </p>
             <p className='text-gray-600 leading-relaxed'>
-              Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
-              nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
-              reprehenderit in voluptate velit esse cillum dolore eu fugiat
-              nulla pariatur. Excepteur sint occaecat cupidatat non proident,
-              sunt in culpa qui.
+              Guests can stay connected with complimentary high-speed Wi-Fi,
+              catch their favorite shows on the TV or keep refreshments handy in
+              the mini refrigerator. Families and business travellers alike can
+              enjoy ultimate comfort in the heart of Sivakasi.
             </p>
           </div>
         </div>

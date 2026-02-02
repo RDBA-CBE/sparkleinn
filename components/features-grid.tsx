@@ -7,32 +7,32 @@ const features = [
   {
     icon: (<Image src="/icons-04.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
     title: "Air Conditioning",
-    description: "Indulge in a suite of curated amenities designed for your comfort and convenience.",
+    description: "Beat the heat and unwind in cool comfort after a busy day in Sivakasi",
   },
   {
     icon:(<Image src="/icons-01.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
     title: "Complimentary Wi-Fi",
-    description: "Select from our collection of thoughtfully appointed rooms, each offering unique character.",
+    description: "Remain effortlessly connected for work, leisure or communication from check-in to check-out.",
   },
-  {
-   icon: (<Image src="/icons-05.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
-    title: "Mini Refrigerator",
-    description: "Keep your favorite beverages and snacks chilled in your private in-room refrigerator.",
-  },
+  // {
+  //  icon: (<Image src="/icons-05.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
+  //   title: "Mini Refrigerator",
+  //   description: "Protect valuables securely in-room, ensuring peace of mind throughout your stay",
+  // },
   {
     icon: (<Image src="/icons-02.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
     title: "In-Room Safe",
-    description: "Secure your valuables with our complimentary in-room safety deposit boxes.",
+    description: "Protect valuables securely in-room, ensuring peace of mind throughout your stay",
   },
   {
     icon: (<Image src="/icons-03.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
     title: "Telephone with Direct Dialing",
-    description: "Stay connected with direct dial phone service available in every room.",
+    description: "Stay effortlessly connected with direct-dial telephones for quick assistance anytime",
   },
   {
     icon: (<Image src="/icons-06.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
     title: "24-hour Room Service",
-    description: "Enjoy round-the-clock dining service to satisfy your cravings at any time.",
+    description: "Enjoy 24-hour room service, delivering comforting and delicious meals to you.",
   },
 ]
 

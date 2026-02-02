@@ -39,11 +39,10 @@ export default function FacilitiesSection() {
           }`}
         >
           <h2 className=' text-3xl sm:text-4xl md:text-5xl text-gray-900 mb-4'>
-            Exceptional Facilities, Extraordinary Stays
+            Smooth stress-free stays for all travelers
           </h2>
           <p className='text-sm sm:text-base text-gray-600 max-w-2xl mx-auto'>
-            From world-class amenities to personalized services, we ensure every
-            moment of your stay is unforgettable.
+            Explore spacious rooms and thoughtfully designed interiors
           </p>
         </div>
 

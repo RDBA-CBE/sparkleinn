@@ -46,7 +46,7 @@ export default function TestimonialsSection() {
           isVisible ? 'animate-in fade-in slide-in-from-bottom-8' : 'opacity-0'
         }`}
       >
-        Stories from Our Guests
+        See What Our Guests Say
       </h2>
 
       <div className='max-w-7xl mx-auto py-[30px] sm:py-[45px] md:py-[60px] text-center relative'>

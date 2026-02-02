@@ -7,7 +7,7 @@ const slides = [
   {
     image: '/banner.png',
     title: 'LIVE',
-    subtitle: 'The Suite Life in Every Stay',
+    subtitle: 'Experience unique stay and sophisticated comfort',
   },
   // {
   //   image: '/modern-luxury-bedroom-with-king-bed-panoramic-view.jpg',
@@ -83,7 +83,7 @@ export default function HeroSlider() {
             <h1 className='text-center text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-light text-white drop-shadow-lg text-pretty hero-thin'>
               {slide.title}
             </h1>
-            <p className='mt-4 text-center  text-sm sm:text-base md:text-lg text-gray-100 drop-shadow-md banner-subtitle'>
+            <p className='mt-4 text-center text-sm sm:text-base md:text-lg text-gray-100 drop-shadow-md banner-subtitle'>
               {slide.subtitle}
             </p>
           </div>

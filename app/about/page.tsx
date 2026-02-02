@@ -13,7 +13,7 @@ export default function AboutPage() {
       <section className='bg-white w-full'>
         <div className='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16'>
           <h1 className='text-4xl font-serif font-bold text-gray-900 text-center mb-12'>
-            About Sparkle Inn
+            Explore Sparkle Inn: The trusted business hotel in Sivakasi
           </h1>
           <div className='grid grid-cols-1 md:grid-cols-2 gap-12 items-center'>
             <div>

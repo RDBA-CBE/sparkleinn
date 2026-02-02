@@ -61,7 +61,7 @@ export default function GallerySection() {
   const [currentIndex, setCurrentIndex] = useState(0);
   const { ref, isVisible } = useIntersectionObserver();
 
-  const swiperRef : any = useRef(null);
+  const swiperRef: any = useRef(null);
 
   // const handlePrev = () => {
   //   setCurrentIndex(
@@ -74,12 +74,12 @@ export default function GallerySection() {
   // };
 
   const handlePrev = () => {
-  swiperRef.current?.slidePrev();
-};
+    swiperRef.current?.slidePrev();
+  };
 
-const handleNext = () => {
-  swiperRef.current?.slideNext();
-};
+  const handleNext = () => {
+    swiperRef.current?.slideNext();
+  };
 
   const current = galleryItems[currentIndex];
 
@@ -96,11 +96,16 @@ const handleNext = () => {
             }`}
           >
             <h2 className='text-3xl sm:text-4xl md:text-5xl text-gray-900 mb-4 !mt-0'>
-              A Glimpse Into Our World
+              Stay that boosts productivity
             </h2>
-            <p className='max-w-2xl mx-auto text-sm sm:text-base text-gray-600 leading-relaxed'>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            <p className='mx-auto text-sm sm:text-base text-gray-600 leading-relaxed'>
+              A productive stay begins with comfort at Sparkle Inn, Sivakasi.
+              Spacious rooms, modern decor, high-speed Wi-Fi and practical
+              workspaces ensure seamless work and rest. Guests enjoy attentive
+              24/7 service, smooth check-in/out and thoughtful amenities.
+              Whether visiting for business or leisure, Sparkle Inn provides a
+              comfortable, convenient and memorable experience in the heart of
+              Sivakasi.
             </p>
           </div>
         </div>
@@ -217,11 +222,13 @@ const handleNext = () => {
                     }}
                   >
                     {galleryItems?.map((item, index) => (
-                      <SwiperSlide key={`desktop-${index - currentIndex}`}>
-                        <img
-                          src={item?.images}
-                          className='w-full h-full object-cover'
-                        />
+                      <SwiperSlide key={`desktop-${index}`}>
+                        <div className='px-4'>
+                          <img
+                            src={item?.images}
+                            className='w-full h-full object-cover'
+                          />
+                        </div>
                       </SwiperSlide>
                     ))}
                   </Swiper>
