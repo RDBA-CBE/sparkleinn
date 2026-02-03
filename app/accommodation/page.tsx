@@ -57,8 +57,11 @@ export default function AccommodationPage() {
                 Booking Information
               </h2>
               <p className='text-gray-700 mb-4 leading-relaxed text-lg'>
-                Whether you're planning a short getaway or an extended stay, our
-                rooms are designed to provide unmatched comfort and convenience.
+                Each room at Sparkle Inn features soothing interiors, ergonomic
+                layouts and modern amenities to support both short stays and
+                extended visits. Whether travelling solo, as a couple or with
+                family, our rooms offer the right balance of comfort and
+                convenience.
               </p>
               <p className='text-gray-700 leading-relaxed text-lg'>
                 For special requests or group bookings, please contact our
@@ -73,7 +76,6 @@ export default function AccommodationPage() {
           </div>
         </div>
       </section>
-
       <Footer />
     </main>
   );

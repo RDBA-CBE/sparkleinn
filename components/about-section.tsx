@@ -7,7 +7,7 @@ export default function AboutSection() {
 
   return (
     <section ref={ref} className='w-full bg-white py-12 sm:py-16 md:py-20 px-4'>
-      <div className='max-w-4xl mx-auto text-center'>
+      <div className='max-w-7xl mx-auto text-center'>
         <h2
           className={`text-3xl sm:text-4xl md:text-5xl text-gray-900 mb-6 md:mb-8 transition-all duration-1000 ${
             isVisible
@@ -15,7 +15,8 @@ export default function AboutSection() {
               : 'opacity-0'
           }`}
         >
-          Explore Sparkle Inn:<br /> The trusted business hotel in Sivakasi
+          Explore Sparkle Inn:
+          <br /> The trusted business hotel in Sivakasi
         </h2>
         <p
           className={`text-sm sm:text-base text-gray-700 leading-relaxed text-pretty transition-all duration-1000 delay-200 ${

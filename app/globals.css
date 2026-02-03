@@ -170,7 +170,7 @@ h1,h2 {font-family: "Raleway", sans-serif !important;} */
 
 p {
   font-family: "Josefin Sans", sans-serif;
-  font-size: 21px;
+  font-size: 18px;
   font-weight: 300 !important;
   color: #4D4D4D;
   line-height: 31px;
@@ -319,7 +319,7 @@ h6 {
 }
 
 .footer li span {
-  font-size: 21px;
+  font-size: 18px;
   color: #6b6b6b;
   /* softer gray */
 
@@ -328,7 +328,7 @@ h6 {
 }
 
 .footer li a {
-  font-size: 21px;
+  font-size: 18px;
   color: #6b6b6b;
   font-weight: 300;
 }
@@ -501,3 +501,39 @@ h6 {
   transform: scale(clamp(0.7, 1vw, 1));
   transform-origin: center;
 } */
+.list-text {
+  color: #4d4d4d;
+  font-family: 'Josefin Sans', sans-serif;
+  font-size: 18px;
+  line-height: 31px;
+  font-weight: 400 !important;
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .list-text {
+    font-size: 15px;
+    line-height: 24px;
+  }
+}
+
+.accordion-title {
+  font-optical-sizing: auto;
+  font-family: 'Cormorant', serif;
+  font-weight: 700;
+  font-size: 26px;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .accordion-title {
+    font-size: 24px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 640px) {
+  .accordion-title {
+    font-size: 20px;
+  }
+}

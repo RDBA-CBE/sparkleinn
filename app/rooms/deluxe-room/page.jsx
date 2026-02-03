@@ -1,0 +1,146 @@
+'use client';
+
+import { useState } from 'react';
+import Header from '@/components/header';
+import Footer from '@/components/footer';
+
+export default function StandardSingleRoom() {
+  const images = ['/doubleroom.png', '/about-image.jpg', '/doubleroom.png'];
+
+  const [activeImage, setActiveImage] = useState(images[0]);
+  const [open, setOpen] = useState(null);
+  const roomFacilities = [
+    'Comfortable bed with premium mattress',
+    'Fresh linens & pillows',
+    'Bedside table',
+    'Wardrobe / closet with hangers',
+    'Writing desk & chair',
+    'Luggage rack',
+    'LED / Smart TV with satellite channels',
+    'Complimentary breakfast',
+    'Complimentary bottled water',
+    'Room service menu',
+    '24/7 power supply',
+  ];
+
+  const bathroomFacilities = [
+    'Hot & cold running water',
+    'Shower',
+    'Bath towels & hand towels',
+    'Toiletries (soap, shampoo, conditioner)',
+    'Shaving mirror',
+  ];
+
+  return (
+    <main>
+      <Header />
+
+      <section className='bg-white w-full'>
+        <div className='max-w-7xl mx-auto px-4 py-16'>
+          <p className='text-sm text-gray-500 mb-4'>
+            Home / Rooms / Deluxe Room
+          </p>
+
+          <div className='grid grid-cols-1 md:grid-cols-2 gap-12'>
+            {/* LEFT */}
+            <div>
+              {/* Main Image */}
+              <div className='bg-gray-50 rounded-lg p-4 mb-4'>
+                <img
+                  src={activeImage}
+                  className='w-full h-[420px] rounded-lg object-cover cursor-pointer'
+                />
+              </div>
+
+              {/* Thumbnails */}
+              <div className='flex gap-4'>
+                {images.map((img, i) => (
+                  <button
+                    key={i}
+                    type='button'
+                    onClick={() => setActiveImage(img)}
+                    className={`border rounded-lg p-1 transition cursor-pointer ${
+                      activeImage === img
+                        ? 'border-yellow-600'
+                        : 'border-gray-200'
+                    }`}
+                  >
+                    <img src={img} className='w-24 h-24 object-cover rounded' />
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {/* RIGHT */}
+            <div className='space-y-6 md:sticky md:top-24'>
+              <h1 className='text-4xl font-serif font-bold'>Deluxe Room</h1>
+
+              <p className='text-gold-600 text-[17px] font-[600]'>
+                Tariff: ₹2999 + Taxes | Complimentary breakfast
+              </p>
+
+              <p className='text-gray-700'>
+                The Deluxe Room features elegant interiors, additional space and
+                premium comforts. Designed for relaxation, it comfortably
+                accommodates 1 to 3 guests, making it ideal for families or
+                longer stays.
+              </p>
+
+              {/* <button className='bg-yellow-600 hover:bg-yellow-700 text-white px-8 py-3 rounded-md font-semibold'>
+                BOOK NOW
+              </button> */}
+
+              <div className='border-t pt-6 space-y-4'>
+                {/* Room Facilities */}
+                <div className='border rounded-lg'>
+                  <button
+                    onClick={() => setOpen(open === 'room' ? null : 'room')}
+                    className='w-full flex justify-between items-center px-4 py-3 font-bold accordion-title cursor-pointer'
+                  >
+                    Room Facilities
+                    <span>{open === 'room' ? '−' : '+'}</span>
+                  </button>
+
+                  {open === 'room' && (
+                    <ul className="grid grid-cols-1 lg:grid-cols-1 gap-1 px-4 pb-4">
+                      {roomFacilities.map((item) => (
+                        <li key={item} className='flex items-center list-text'>
+                          <span className='text-gold-600 text-xl mr-3'>✓</span>
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+
+                {/* Bathroom Facilities */}
+                <div className='border rounded-lg'>
+                  <button
+                    onClick={() => setOpen(open === 'bath' ? null : 'bath')}
+                    className='w-full flex justify-between items-center px-4 py-3 font-bold accordion-title cursor-pointer'
+                  >
+                    Bathroom Facilities
+                    <span>{open === 'bath' ? '−' : '+'}</span>
+                  </button>
+
+                  {open === 'bath' && (
+                    <ul className='grid grid-cols-1 lg:grid-cols-1 gap-1 px-4 pb-4'>
+                      {bathroomFacilities.map((item) => (
+                        <li key={item} className='flex items-center list-text'>
+                          <span className='text-gold-600 text-xl mr-3'>✓</span>
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <Footer />
+    </main>
+  );
+}

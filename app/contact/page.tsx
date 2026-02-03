@@ -19,11 +19,13 @@ export default function ContactPage() {
             <div className='space-y-8'>
               <div className='bg-white rounded-lg shadow-lg p-8'>
                 <h3 className='text-xl font-serif font-bold text-gray-900 mb-4'>
-                  Get In Touch
+                  We’d love to hear from you.
                 </h3>
                 <p className='text-gray-700 mb-6 leading-relaxed'>
-                  We'd love to hear from you. Whether you have questions about
-                  our rooms, facilities, or services, our team is here to help.
+                  At Sparkle Inn, we focus on delivering a smooth, comfortable
+                  and memorable experience. For directions, reservations or
+                  special requests, simply get in touch, we’re here to ensure
+                  your stay is comfortable, convenient and unforgettable.
                 </p>
                 <div className='space-y-4'>
                   <div>
