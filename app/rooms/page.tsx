@@ -7,19 +7,20 @@ export default function RoomsPage() {
     <main>
       <Header />
 
-      <section className='bg-white w-full'>
-        <div className='max-w-7xl mx-auto px-4 py-16'>
-          <h1 className='text-4xl font-serif font-bold text-center mb-4'>
+      <section className='w-full py-20'>
+        <div className='max-w-6xl mx-auto mb-20 px-4'>
+          <h1 className='text-4xl md:text-5xl font-serif font-bold text-center mb-10'>
             Our Rooms
           </h1>
 
-          <p className='text-center text-gray-500 max-w-2xl mx-auto mb-12'>
+          <p className='text-center text-gray-500 max-w-3xl mx-auto mb-12'>
             Experience luxury and comfort in our carefully curated room
             selections. Each room is designed to provide the perfect blend of
             elegance and functionality.
           </p>
-
-          <div className='grid grid-cols-1 md:grid-cols-3 gap-8'>
+        </div>
+        <div className="bg-white my-8 py-20">
+          <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Card 1 */}
             <Link href='/rooms/standard-single-room'>
               <div className='bg-[#faf7f2] rounded-xl shadow-md overflow-hidden hover:shadow-xl transition cursor-pointer'>
@@ -31,9 +32,10 @@ export default function RoomsPage() {
                   <h3 className='text-2xl font-serif font-bold mb-2'>
                     Standard Single
                   </h3>
-                  <p className='text-sm text-gold-600 mb-3'>
-                    Tariff: ₹1999 + Taxes
+                  <p className="text-sm text-gold-600 font-bold mb-3">
+                    <strong>Tariff: ₹1999 + Taxes</strong>
                   </p>
+
                   <p className='text-gray-600 text-sm leading-relaxed'>
                     Comfortable room with warm decor suitable for solo travelers
                     who seek simplicity and convenience
@@ -53,8 +55,8 @@ export default function RoomsPage() {
                   <h3 className='text-2xl font-serif font-bold mb-2'>
                     Standard Double
                   </h3>
-                  <p className='text-sm text-gold-600 mb-3'>
-                    Tariff: ₹2599 + Taxes
+                  <p className="text-sm text-gold-600 font-bold mb-3">
+                    <strong>Tariff: ₹2599 + Taxes</strong>
                   </p>
                   <p className='text-gray-600 text-sm leading-relaxed'>
                     Spacious room offering comfort, privacy and modern
@@ -75,8 +77,8 @@ export default function RoomsPage() {
                   <h3 className='text-2xl font-serif font-bold mb-2'>
                     Deluxe Room
                   </h3>
-                  <p className='text-sm text-gold-600 mb-3'>
-                    Tariff: ₹2999 + Taxes
+                  <p className="text-sm text-gold-600 font-bold mb-3">
+                    <strong>Tariff: ₹2999 + Taxes</strong>
                   </p>
                   <p className='text-gray-600 text-sm leading-relaxed'>
                     Enhanced space, elegant interiors and premium comforts for
@@ -97,8 +99,8 @@ export default function RoomsPage() {
                   <h3 className='text-2xl font-serif font-bold mb-2'>
                     Junior Suite Room
                   </h3>
-                  <p className='text-sm text-gold-600 mb-3'>
-                    Tariff: ₹3299 + Taxes
+                  <p className="text-sm text-gold-600 font-bold mb-3">
+                    <strong>Tariff: ₹3299 + Taxes</strong>
                   </p>
                   <p className='text-gray-600 text-sm leading-relaxed'>
                     Accommodates up to four guests, ideal for small families or
@@ -119,8 +121,8 @@ export default function RoomsPage() {
                   <h3 className='text-2xl font-serif font-bold mb-2'>
                     Suite Room
                   </h3>
-                  <p className='text-sm text-gold-600 mb-3'>
-                    Tariff: ₹3699 + Taxes
+                  <p className="text-sm text-gold-600 font-bold mb-3">
+                    <strong>Tariff: ₹3699 + Taxes</strong>
                   </p>
                   <p className='text-gray-600 text-sm leading-relaxed'>
                     Spacious room with refined decor, premium amenities and
@@ -131,6 +133,8 @@ export default function RoomsPage() {
             </Link>
           </div>
         </div>
+
+
       </section>
 
       <Footer />
