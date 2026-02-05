@@ -36,7 +36,7 @@ export default function AccommodationPage() {
 
 
           <div className="relative max-w-6xl mx-auto px-4">
-            <h2 className="amenities-title text-3xl md:text-4xl font-serif font-bold text-center text-white mb-16">
+            <h2 className="amenities-title text-3xl md:text-4xl text-center text-white mb-16">
               Room Features & Amenities
             </h2>
 
@@ -58,7 +58,7 @@ export default function AccommodationPage() {
                   {/* Icon */}
                   <div className="flex items-center gap-5">
                     {/* Icon */}
-                    <div className="w-14 h-14 rounded-full bg-gold-600 flex items-center justify-center">
+                    <div className="w-14 h-14 rounded-full bg-gold-600 flex items-center justify-center flex-shrink-0">
                       <img
                         src={item.icon}
                         alt=""
