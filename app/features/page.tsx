@@ -8,7 +8,7 @@ export default function FacilitiesPage() {
 
       <section className="pt-10 pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12">
         <div className="max-w-6xl mx-auto mb-12 px-4">
-          <h1 className="text-4xl md:text-5xl font-serif font-bold text-center mb-8">
+          <h1 className="text-4xl md:text-5xl font-heading font-bold text-center mb-8">
             Features
           </h1>
           <p className="text-gray-700 text-center max-w-3xl mx-auto leading-relaxed font-bold">
@@ -28,7 +28,7 @@ export default function FacilitiesPage() {
           <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/70 to-black/30"></div>
 
           <div className="relative max-w-6xl mx-auto px-4">
-            <h2 className="amenities-title-1 text-3xl md:text-4xl font-serif font-bold text-center text-white mb-6">
+            <h2 className="amenities-title-1 text-3xl md:text-4xl font-heading font-bold text-center text-white mb-6">
               Key Features
             </h2>
             <p className="amenity-text text-white opacity-80 text-base leading-relaxed text-center mb-10">
@@ -84,7 +84,7 @@ export default function FacilitiesPage() {
                 </div>
 
                 <div className="flex flex-col justify-center">
-                  <h2 className="text-2xl md:text-3xl font-serif font-bold mb-4">
+                  <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">
                     Banquet Hall & Ambience
                   </h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
@@ -126,7 +126,7 @@ export default function FacilitiesPage() {
             <div className="bg-custom-light p-6 md:p-10 rounded-2xl shadow-lg mb-16">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16">
                 <div className="flex flex-col justify-center">
-                  <h2 className="text-2xl md:text-3xl font-serif font-bold mb-4">
+                  <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">
                     Audio-Visual Technology
                   </h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
@@ -176,7 +176,7 @@ export default function FacilitiesPage() {
                 </div>
 
                 <div className="flex flex-col justify-center">
-                  <h2 className="text-2xl md:text-3xl font-serif font-bold mb-4">
+                  <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">
                     Food & Beverage Services
                   </h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
@@ -220,7 +220,7 @@ export default function FacilitiesPage() {
             <div className="bg-custom-light p-6 md:p-10 rounded-2xl shadow-lg mb-16">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 ">
                 <div className="flex flex-col justify-center">
-                  <h2 className="text-2xl md:text-3xl font-serif font-bold mb-4">
+                  <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">
                     Wedding & Event Support
                   </h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
@@ -271,7 +271,7 @@ export default function FacilitiesPage() {
                 </div>
 
                 <div className="flex flex-col justify-center">
-                  <h2 className="text-2xl md:text-3xl font-serif font-bold mb-4">
+                  <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">
                     Restaurant
                   </h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
@@ -315,7 +315,7 @@ export default function FacilitiesPage() {
             <div className="bg-custom-light p-6 md:p-10 rounded-2xl shadow-lg mb-16">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16">
                 <div className="flex flex-col justify-center">
-                  <h2 className="text-2xl md:text-3xl font-serif font-bold mb-4">
+                  <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">
                     Cuisines Offered
                   </h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
@@ -377,7 +377,7 @@ export default function FacilitiesPage() {
                 </div>
 
                 <div className="flex flex-col justify-center">
-                  <h2 className="text-2xl md:text-3xl font-serif font-bold mb-4">
+                  <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">
                     Restaurant Timings
                   </h2>
                   <p className="text-gray-700 leading-relaxed mb-4">
@@ -409,7 +409,7 @@ export default function FacilitiesPage() {
             <div className="bg-custom-light p-6 md:p-10 rounded-2xl shadow-lg">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16">
                 <div className="flex flex-col justify-center">
-                  <h2 className="text-2xl md:text-3xl font-serif font-bold mb-4">
+                  <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">
                     Additional Services
                   </h2>
                   <p className="text-gray-700 leading-relaxed mb-4">

@@ -9,7 +9,7 @@ export default function RoomsPage() {
 
       <section className="w-full pt-10 pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12">
         <div className='max-w-6xl mx-auto mb-20 px-4'>
-          <h1 className='text-4xl md:text-5xl font-serif font-bold text-center mb-10'>
+          <h1 className='text-4xl md:text-5xl font-heading font-bold text-center mb-10'>
             Our Rooms
           </h1>
 
@@ -29,7 +29,7 @@ export default function RoomsPage() {
                   className='w-full h-[220px] object-cover'
                 />
                 <div className='p-6'>
-                  <h3 className='text-2xl font-serif font-bold mb-2'>
+                  <h3 className='text-2xl font-heading font-bold mb-2'>
                     Standard Single
                   </h3>
                   <p className="text-sm text-gold-600 font-bold mb-3">
@@ -52,7 +52,7 @@ export default function RoomsPage() {
                   className='w-full h-[220px] object-cover'
                 />
                 <div className='p-6'>
-                  <h3 className='text-2xl font-serif font-bold mb-2'>
+                  <h3 className='text-2xl font-heading font-bold mb-2'>
                     Standard Double
                   </h3>
                   <p className="text-sm text-gold-600 font-bold mb-3">
@@ -74,7 +74,7 @@ export default function RoomsPage() {
                   className='w-full h-[220px] object-cover'
                 />
                 <div className='p-6'>
-                  <h3 className='text-2xl font-serif font-bold mb-2'>
+                  <h3 className='text-2xl font-heading font-bold mb-2'>
                     Deluxe Room
                   </h3>
                   <p className="text-sm text-gold-600 font-bold mb-3">
@@ -96,7 +96,7 @@ export default function RoomsPage() {
                   className='w-full h-[220px] object-cover'
                 />
                 <div className='p-6'>
-                  <h3 className='text-2xl font-serif font-bold mb-2'>
+                  <h3 className='text-2xl font-heading font-bold mb-2'>
                     Junior Suite Room
                   </h3>
                   <p className="text-sm text-gold-600 font-bold mb-3">
@@ -118,7 +118,7 @@ export default function RoomsPage() {
                   className='w-full h-[220px] object-cover'
                 />
                 <div className='p-6'>
-                  <h3 className='text-2xl font-serif font-bold mb-2'>
+                  <h3 className='text-2xl font-heading font-bold mb-2'>
                     Suite Room
                   </h3>
                   <p className="text-sm text-gold-600 font-bold mb-3">
