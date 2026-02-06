@@ -2,10 +2,8 @@
 /* globals.css or your global stylesheet */
 @import url('https://fonts.googleapis.com/css2?family=Cormorant:wght@400;500;600&display=swap');
 /* globals.css or your global stylesheet */
-@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;500;600&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@300;400&display=swap');
 
 
 
@@ -151,7 +149,19 @@
   body {
     @apply bg-background text-foreground;
     overflow-x: hidden;
+     font-family: var(--font-josefin), sans-serif;
   }
+  p {
+  font-family: "Josefin Sans", sans-serif;
+
+  }
+
+  a {
+  font-family: "Josefin Sans", sans-serif;
+    /* letter-spacing: 0.25em; */
+}
+
+
 }
 
 
@@ -164,12 +174,10 @@
 h1,h2 {font-family: "Raleway", sans-serif !important;} */
 
 /* body {
-  font-family: "Josefin Sans", sans-serif;
-  font-optical-sizing: auto;
+   font-family: "Josefin Sans", sans-serif;
 } */
 
 p {
-  font-family: "Josefin Sans", sans-serif;
   font-size: 18px;
   font-weight: 300 !important;
   color: #4D4D4D;
@@ -212,9 +220,8 @@ p {
 
 
 a {
-  font-family: "Josefin Sans", sans-serif;
-  font-optical-sizing: auto;
-  /* letter-spacing: 0.25em; */
+  /* font-family: "Josefin Sans", sans-serif; */
+    /* letter-spacing: 0.25em; */
 }
 
 .header a {
@@ -516,7 +523,7 @@ h6 {
 } */
 .list-text {
   color: #4d4d4d;
-  font-family: 'Josefin Sans', sans-serif;
+  font-family:  var(--font-josefin), sans-serif;
   font-size: 18px;
   line-height: 31px;
   font-weight: 400 !important;

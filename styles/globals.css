@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
 
+
 /* Tailwind imports must come after external URLs */
 @import 'tailwindcss';
 @import 'tw-animate-css';
@@ -135,14 +136,14 @@
 h1,h2 {font-family: "Raleway", sans-serif !important;} */
 
 body {
-  font-family: "Josefin Sans", sans-serif;
-  font-optical-sizing: auto;
+  font-family: var(--font-josefin), sans-serif;
+  /* font-optical-sizing: auto; */
 }
 
 p {
-  font-family: "Josefin Sans", sans-serif;
+  font-family:  var(--font-josefin), sans-serif;
 
-  line-height: 1.4761904762em 31px;
+  /* line-height: 1.4761904762em 31px; */
 }
 
 .header a{
@@ -153,8 +154,8 @@ p {
 
 
 a {
-  font-family: "Josefin Sans", sans-serif;
-  font-optical-sizing: auto;
+  font-family:  var(--font-josefin), sans-serif;
+  /* font-optical-sizing: auto; */
   /* letter-spacing: 0.25em; */
 }
 

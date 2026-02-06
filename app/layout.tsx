@@ -1,35 +1,38 @@
 import type { Metadata } from 'next'
-import { Geist, Geist_Mono } from 'next/font/google'
+import { Josefin_Sans } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
-const _geist = Geist({ subsets: ["latin"] });
-const _geistMono = Geist_Mono({ subsets: ["latin"] });
+const josefin = Josefin_Sans({
+  subsets: ['latin'],
+  weight: ['100', '300', '400', '500', '600', '700'],
+  variable: '--font-josefin',
+  display: 'swap',
+})
+
+// const cormorant = Cormorant({
+//   subsets: ['latin'],
+//   weight: ['300', '400', '500', '600', '700'],
+//   variable: '--font-cormorant',
+//   display: 'swap',
+// })
 
 export const metadata: Metadata = {
   title: 'Sparkle Inn Hotel',
   description: 'Created with v0',
-  generator: 'v0.app',
-  icons: {
-    icon: [
-  {
-    url: '/favicon.svg',
-    type: 'image/svg+xml',
-  },
-],
-
-    apple: '/apple-icon.png',
-  },
 }
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode
-}>) {
+}) {
   return (
-    <html lang="en">
-      <body className={` antialiased`}>
+    <html
+      lang="en"
+      className={`${josefin.variable}`}
+    >
+      <body className="antialiased">
         {children}
         <Analytics />
       </body>
