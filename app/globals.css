@@ -252,13 +252,13 @@ p {
 
 
 h1 {
-  font-family: "Cormorant,serif";
+  font-family:   "Cormorant", serif;
   font-optical-sizing: auto;
-  font-weight: 100;
+  font-weight: 500;
 }
 
 h2 {
-  font-family: "Cormorant", serif;
+  font-family: "Cormorant", serif !important;
   color: #000;
   font-size: 43px;
   line-height: 60px;
@@ -269,19 +269,19 @@ h2 {
 }
 
 h3 {
-  font-family: "Cormorant,serif";
+  font-family: "Cormorant", serif !important;
   color: #000;
   font-size: 35px;
   margin: 10px 0px !important;
   /* line-height: 1.1428571429em; */
-  font-weight: 100;
+  font-weight: 500;
   margin: 25px 0;
   -ms-word-wrap: break-word;
   word-wrap: break-word;
 }
 
 h4 {
-  font-family: "Cormorant,serif";
+  font-family: "Cormorant", serif !important;
   font-optical-sizing: auto;
   color: #1a202c;
   font-size: 25px;
@@ -290,17 +290,17 @@ h4 {
 }
 
 h5 {
-  font-family: "Cormorant,serif";
+  font-family:"Cormorant", serif ;
   font-optical-sizing: auto;
 }
 
 h6 {
-  font-family: "Cormorant,serif";
+  font-family:"Cormorant", serif ;
   font-optical-sizing: auto;
 }
 
 .footer h4 {
-  font-family: "Cormorant,serif";
+  font-family:"Cormorant", serif ;
   color: #1a202c;
   font-size: 25px;
   margin: 10px 0px !important;
@@ -328,7 +328,7 @@ h6 {
 
 .footer li span {
   font-size: 18px;
-  color: #6b6b6b;
+  color: #343333;
   /* softer gray */
 
 
@@ -337,7 +337,7 @@ h6 {
 
 .footer li a {
   font-size: 18px;
-  color: #6b6b6b;
+  color: #343333;
   font-weight: 300;
 }
 
@@ -574,7 +574,7 @@ h6 {
   font-size: 2.25rem;
   /* font-weight: 700; */
   margin-bottom: 4rem;
-  font-family: "Cormorant,serif";
+  font-family:"Cormorant", serif !important; ;
 }
 
 .amenities-title-1 {
@@ -582,7 +582,7 @@ h6 {
   text-align: center;
   font-size: 2.25rem;
   font-weight: 100;
-  font-family: "Cormorant,serif";
+  font-family:"Cormorant", serif  !important; ;
 }
 
 @keyframes cardReveal {
@@ -598,4 +598,8 @@ h6 {
 
 .animate-card {
   animation: cardReveal 0.6s ease-out both;
+}
+
+.footer-text-copy{
+  color: #fff;
 }

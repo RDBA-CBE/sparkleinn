@@ -12,7 +12,7 @@ export default function ContactPage() {
       <Header />
       <section className="w-full pt-10 pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12">
         <div className='max-w-6xl mx-auto mb-20 px-4'>
-          <h1 className='text-4xl md:text-5xl font-heading font-bold text-center mb-5'>
+          <h1 className='text-4xl md:text-5xl  font-bold text-center mb-5'>
             Contact Us
           </h1>
           
@@ -20,7 +20,7 @@ export default function ContactPage() {
         <div className="bg-white my-8 py-20"> <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
           <div className='space-y-8'>
             <div className='bg-white rounded-lg shadow-lg p-8'>
-              <h3 className='text-xl font-heading font-bold text-gray-900 mb-4'>
+              <h3 className='text-xl  font-bold text-gray-900 mb-4'>
                 We’d love to hear from you.
               </h3>
               <p className='text-gray-700 mb-6 leading-relaxed'>
@@ -58,7 +58,7 @@ export default function ContactPage() {
             </div>
           </div>
           <div className='bg-white rounded-lg shadow-lg p-8'>
-            <h3 className='text-xl font-heading font-bold text-gray-900 mb-6'>
+            <h3 className='text-xl  font-bold text-gray-900 mb-6'>
               Contact Form
             </h3>
             <form className='space-y-4'>

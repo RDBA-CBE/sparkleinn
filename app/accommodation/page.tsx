@@ -14,7 +14,7 @@ export default function AccommodationPage() {
       {/* Hero */}
       <section className="pt-10 pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12">
         <div className='max-w-6xl mx-auto mb-12 px-4'>
-          <h1 className='text-4xl md:text-5xl font-heading font-bold text-center mb-10'>
+          <h1 className='text-4xl md:text-5xl  font-bold text-center mb-10'>
             Accommodation
           </h1>
 
@@ -77,7 +77,7 @@ export default function AccommodationPage() {
         </div>
         {/* Booking Information Panel */}
         <div className='bg-white mx-auto px-4 sm:px-6 lg:px-8 py-20'>
-          <div className='max-w-6xl mx-auto bg-cream rounded-2xl shadow-xl p-10 border-l-4 border-gold-600'><h2 className='text-3xl font-heading font-bold text-gray-900 mb-6'> Booking Information </h2>
+          <div className='max-w-6xl mx-auto bg-cream rounded-2xl shadow-xl p-10 border-l-4 border-gold-600'><h2 className='text-3xl  font-bold text-gray-900 mb-6'> Booking Information </h2>
             <p className='text-gray-700 mb-4 leading-relaxed text-lg'> Each room at Sparkle Inn features soothing interiors, ergonomic layouts and modern amenities to support both short stays and extended visits. Whether travelling solo, as a couple or with family, our rooms offer the right balance of comfort and convenience. </p>
             <p className='text-gray-700 leading-relaxed text-lg'> For special requests or group bookings, please contact our reservation team at
               <span className='text-gold-600 font-semibold'> {' '} contact@sparkle.com{' '} </span>

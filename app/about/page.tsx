@@ -8,7 +8,7 @@
 
 //       <section className='py-20'>
 //         <div className='max-w-6xl mx-auto mb-12 px-4'>
-//           <h1 className='text-4xl md:text-5xl font-heading font-bold text-center mb-10'>
+//           <h1 className='text-4xl md:text-5xl  font-bold text-center mb-10'>
 //             About
 //           </h1>
 
@@ -28,7 +28,7 @@
 //             <div className='bg-custom-light p-10 rounded-2xl shadow-lg mb-16'>
 //               <div className='grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 mb-16'>
 //               <div className='flex flex-col justify-center'>
-//                 <h2 className='text-2xl md:text-3xl font-heading font-bold mb-4'>
+//                 <h2 className='text-2xl md:text-3xl  font-bold mb-4'>
 //                   Dedicated to warm and reliable hospitality
 //                 </h2>
 //                 <p className='text-gray-700 leading-relaxed'>
@@ -61,7 +61,7 @@
 //               </div>
 
 //               <div className='flex flex-col justify-center'>
-//                 <h2 className='text-2xl md:text-3xl font-heading font-bold mb-4'>
+//                 <h2 className='text-2xl md:text-3xl  font-bold mb-4'>
 //                   A convenient stay in the heart of Sivakasi
 //                 </h2>
 //                 <p className='text-gray-700 leading-relaxed'>
@@ -82,7 +82,7 @@
 //             <div className='bg-custom-light p-10 rounded-2xl shadow-lg mb-16'>
 //               <div className='grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 mb-16'>
 //               <div className='flex flex-col justify-center'>
-//                 <h2 className='text-2xl md:text-3xl font-heading font-bold mb-4'>
+//                 <h2 className='text-2xl md:text-3xl  font-bold mb-4'>
 //                   Comfort meets functionality
 //                 </h2>
 //                 <p className='text-gray-700 leading-relaxed'>
@@ -123,7 +123,7 @@ export default function AboutPage() {
      <section className="w-full pt-10 pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12">
         {/* Page Intro */}
         <div className="max-w-6xl mx-auto px-4 text-center mb-12 md:mb-20">
-          <h1 className="text-3xl md:text-5xl font-heading font-bold mb-6 md:mb-10">
+          <h1 className="text-3xl md:text-5xl  font-bold mb-6 md:mb-10">
             About
           </h1>
 
@@ -143,7 +143,7 @@ export default function AboutPage() {
             <div className="bg-custom-light p-6 md:p-10 rounded-2xl shadow-lg">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-center">
                 <div>
-                  <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">
+                  <h2 className="text-2xl md:text-3xl  font-bold mb-4">
                     Dedicated to warm and reliable hospitality
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -177,7 +177,7 @@ export default function AboutPage() {
                 </div>
 
                 <div className="md:order-2 order-1">
-                  <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">
+                  <h2 className="text-2xl md:text-3xl  font-bold mb-4">
                     A convenient stay in the heart of Sivakasi
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
@@ -194,7 +194,7 @@ export default function AboutPage() {
             <div className="bg-custom-light p-6 md:p-10 rounded-2xl shadow-lg">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-center">
                 <div>
-                  <h2 className="text-2xl md:text-3xl font-heading font-bold mb-4">
+                  <h2 className="text-2xl md:text-3xl  font-bold mb-4">
                     Comfort meets functionality
                   </h2>
                   <p className="text-gray-700 leading-relaxed">

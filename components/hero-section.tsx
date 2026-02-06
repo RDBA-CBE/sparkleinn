@@ -15,7 +15,7 @@ export default function HeroSection() {
 
       {/* Content */}
       <div className="relative h-full flex flex-col items-center justify-center px-4">
-        <h1 className="text-center font-heading text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-light text-white drop-shadow-lg text-pretty animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-300">
+        <h1 className="text-center  text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-light text-white drop-shadow-lg text-pretty animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-300">
           The Suite Life in Every Stay
         </h1>
       </div>
