@@ -56,7 +56,7 @@ export default function FeaturesGrid() {
               <div className="text-gold-600 transform transition-transform duration-500 hover:scale-110">
                 {feature.icon}
               </div>
-              <h3 className="font-serif text-lg sm:text-xl text-gray-900">{feature.title}</h3>
+              <h3 className="font-heading text-lg sm:text-xl text-gray-900">{feature.title}</h3>
               <p className="text-sm sm:text-base text-gray-600 leading-relaxed">{feature.description}</p>
             </div>
           ))}

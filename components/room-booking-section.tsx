@@ -146,7 +146,7 @@ export default function RoomBookingSection() {
                     <div className='absolute bottom-4 left-0 bg-[#F7F4EE] px-6 py-2 shadow-sm'>
                       <p className='text-[#5A5A5A] text-sm'>
                         from{' '}
-                        <span className='font-serif text-xl text-gray-900'>
+                        <span className='font-heading text-xl text-gray-900'>
                           ₹{room.price}
                         </span>
                       </p>
