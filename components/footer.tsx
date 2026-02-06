@@ -10,8 +10,9 @@ import {
 export default function Footer() {
   return (
     <footer className='w-full text-white'>
-      <div className='mx-auto px-[70px]'>
-        <div className='flex flex-wrap pt-20 pb-8'>
+      <div className='mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[70px]'>
+        <div className="flex flex-wrap pt-8 pb-6 lg:pt-20">
+
           {/* About – 34% */}
           <div className='w-full md:w-1/2 lg:w-[42%] mb-10 '>
             <h4 className='text-lg font-semibold mb-4'>About Sparkle Inn</h4>
@@ -74,19 +75,21 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className='bg-black text-center text-sm text-gray-400 py-3 -mx-[70px]'>
-          <p>
-            Copyright 2025 © Sparkle Inn. Concept by{' '}
-            <a
-              href='https://irepute.in/'
-              target='_blank'
-              className='text-gray-300 hover:text-white underline'
-            >
-              Repute
-            </a>
-            .
-          </p>
-        </div>
+        <div className="bg-black py-3">
+  <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-[70px] text-center text-sm text-gray-400">
+    <p>
+      Copyright 2025 © Sparkle Inn. Concept by{' '}
+      <a
+        href="https://irepute.in/"
+        target="_blank"
+        className="text-gray-300 hover:text-white underline"
+      >
+        Repute
+      </a>.
+    </p>
+  </div>
+</div>
+
       </div>
     </footer>
   );

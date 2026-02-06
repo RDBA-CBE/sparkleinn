@@ -10,7 +10,7 @@ export default function ContactPage() {
   return (
     <main>
       <Header />
-      <section className='w-full py-20'>
+      <section className="w-full pt-10 pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12">
         <div className='max-w-6xl mx-auto mb-20 px-4'>
           <h1 className='text-4xl md:text-5xl font-serif font-bold text-center mb-5'>
             Contact Us

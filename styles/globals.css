@@ -160,13 +160,13 @@ a {
 }
 
 h1 {
-  font-family: "Cormorant,serif";
+  font-family: var(--font-cormorant), serif;
   font-optical-sizing: auto;
-  font-weight: 100;
+  font-weight: 500;
 }
 
 h2 {
-  font-family: "Cormorant,serif";
+  font-family: var(--font-cormorant), serif;
   color: #000;
   font-size: 43px;
   line-height: 1.0697674419em;
@@ -177,21 +177,21 @@ h2 {
 }
 
 h3 {
-  font-family: "Cormorant,serif";
+  font-family: var(--font-cormorant), serif;
   font-optical-sizing: auto;
 }
 
 h4 {
-  font-family: "Cormorant,serif";
+  font-family: var(--font-cormorant), serif;
   font-optical-sizing: auto;
 }
 
 h5 {
-  font-family: "Cormorant,serif";
+  font-family: var(--font-cormorant), serif;
   font-optical-sizing: auto;
 }
 
 h6 {
-  font-family: "Cormorant,serif";
+  font-family: var(--font-cormorant), serif;
   font-optical-sizing: auto;
 }
