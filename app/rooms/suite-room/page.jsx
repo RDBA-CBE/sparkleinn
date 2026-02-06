@@ -76,7 +76,7 @@ export default function StandardSingleRoom() {
               <h1 className='text-4xl font-serif font-bold'>Suite Room</h1>
 
               <p className='text-gold-600 text-[17px] font-[600]'>
-                Tariff: ₹3699 + Taxes | Complimentary breakfast
+                <strong>Tariff: ₹3699 + Taxes | Complimentary breakfast</strong>
               </p>
 
               <p className='text-gray-700'>

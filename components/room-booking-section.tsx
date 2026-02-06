@@ -6,19 +6,19 @@ const rooms = [
   {
     id: 1,
     name: 'Standard Single',
-    price: '4500',
-    area: '200m2',
-    persons: '1-3 person',
+    price: '1999 + Taxes',
+    area: '',
+    persons: '',
     image: '/doubleroom.png',
     description:
-      'Comfortable room with warm decor suitable for solo travelers who seek simplicity and convenience',
+      'Comfortable room with warm decor suitable for solo travelers who seek simplicity and convenience.',
   },
   {
     id: 2,
     name: 'Standard Double',
-    price: '6000',
-    area: '70m2',
-    persons: '1-2 person',
+    price: '2599 + Taxes',
+    area: '7m2',
+    persons: '',
     image: '/king-room.png',
     description:
       'Spacious room offering comfort, privacy and modern amenities, perfect for couples and guests.',
@@ -26,9 +26,9 @@ const rooms = [
   {
     id: 3,
     name: 'Deluxe Room',
-    price: '5500',
-    area: '150m2',
-    persons: '1-3 person',
+    price: '2999 + Taxes',
+    area: '',
+    persons: '',
     image: '/queen-room.png',
     description:
       'Enhanced space, elegant interiors and premium comforts for relaxation, perfect for 1 - 3 guests.',
@@ -36,9 +36,9 @@ const rooms = [
   {
     id: 4,
     name: 'Junior Suite Room',
-    price: '7000',
-    area: '250m2',
-    persons: '2-4 person',
+    price: '3299 + Taxes',
+    area: '',
+    persons: '',
     image: '/suite-room.png',
     description:
       'Accommodates up to four guests, ideal for small families or couples seeking luxury and functionality.',
@@ -46,9 +46,9 @@ const rooms = [
   {
     id: 5,
     name: 'Suite Room',
-    price: '7000',
-    area: '250m2',
-    persons: '2-4 person',
+    price: '3699 + Taxes',
+    area: '',
+    persons: '',
     image: '/suite-room.png',
     description:
       'Spacious room with refined decor, premium amenities and exceptional comfort for 1 - 3 guests.',
@@ -155,7 +155,7 @@ export default function RoomBookingSection() {
 
                   <h3 className='text-2xl text-gray-900'>{room.name}</h3>
                   <p className='text-sm text-gray-600 mb-2'>
-                    {room.area} / {room.persons}
+                    {room.area}  {room.persons}
                   </p>
                   <p className='text-gray-600 text-sm'>{room.description}</p>
                 </div>

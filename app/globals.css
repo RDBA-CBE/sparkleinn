@@ -225,8 +225,8 @@ p {
 } */
 
 .header a {
-    font-size: 12px;
-    font-weight: 500;
+    font-size: 14px;
+    font-weight: 700;
     letter-spacing: .25em;
     text-transform: uppercase;
 }
@@ -235,12 +235,12 @@ p {
 /* ↓ When screen width is 1024px or smaller */
 @media (max-width: 1024px) {
   .header a {
-    font-size: 12px;
+    font-size: 14px;
     /* change to your desired size */
   }
 
   .header-link a {
-    font-size: 16px;
+    font-size: 14px;
   }
 }
 
@@ -261,7 +261,7 @@ h2 {
   font-family: "Cormorant", serif;
   color: #000;
   font-size: 43px;
-  line-height: 1.0697674419em;
+  line-height: 60px;
   font-weight: 500;
   /* margin: 25px 0; */
   -ms-word-wrap: break-word;
@@ -315,7 +315,7 @@ h6 {
 
 
 .bg-custom-beige {
-  background-color: #f6f3ea;
+  background-color: #fbfbf9;
 }
 
 .bg-cream {
@@ -505,7 +505,7 @@ h6 {
 }
 
 .header-link a {
-  font-size: 16px;
+  font-size: 14px;
 }
 
 
@@ -583,4 +583,19 @@ h6 {
   font-size: 2.25rem;
   font-weight: 100;
   font-family: "Cormorant,serif";
+}
+
+@keyframes cardReveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-card {
+  animation: cardReveal 0.6s ease-out both;
 }

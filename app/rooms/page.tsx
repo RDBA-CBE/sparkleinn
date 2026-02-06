@@ -20,7 +20,7 @@ export default function RoomsPage() {
           </p>
         </div>
         <div className="bg-white my-8 py-20">
-          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 sm:gap-8 lg:gap-10">
             {/* Card 1 */}
             <Link href='/rooms/standard-single-room'>
               <div className='bg-[#faf7f2] rounded-xl shadow-md overflow-hidden hover:shadow-xl transition cursor-pointer'>
