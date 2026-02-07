@@ -12,41 +12,36 @@ import 'swiper/css';
 const galleryItems = [
   {
     id: 1,
-    images: '/diningandspa.jpg',
+    images: '/homepage/img1.webp',
     title: 'Exquisite Spa & Relaxation',
     description: 'Experience luxury and comfort in our world-class facilities',
   },
   {
     id: 2,
-    images: '/dining.jpg', // shifted forward
+    images: '/homepage/img2.webp', // shifted forward
     title: 'Fine Dining Experience',
     description: 'Exceptional culinary artistry in an elegant setting',
   },
   {
     id: 3,
-    images: '/lobby.jpg',
+    images: '/homepage/img3.webp',
     title: 'Lobby Elegance',
     description: 'Welcome to sophistication and refined hospitality',
   },
   {
     id: 4,
-    images: '/diningandspa.jpg',
+    images: '/homepage/img4.webp',
     title: 'Exquisite Spa & Relaxation',
     description: 'Experience luxury and comfort in our world-class facilities',
   },
   {
     id: 5,
-    images: '/Dining.jpg', // shifted forward
+    images: '/homepage/img5.webp', // shifted forward
 
     title: 'Fine Dining Experience',
     description: 'Exceptional culinary artistry in an elegant setting',
   },
-  {
-    id: 6,
-    images: '/lobby.jpg',
-    title: 'Lobby Elegance',
-    description: 'Welcome to sophistication and refined hospitality',
-  },
+  
 ];
 
 function useIsDesktop() {

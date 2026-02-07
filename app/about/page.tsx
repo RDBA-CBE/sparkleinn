@@ -157,7 +157,7 @@ export default function AboutPage() {
 
                 <div className="relative aspect-[4/3] w-full">
                   <img
-                    src="/five-star-hotel-lobby-grand-chandelier-marble-floo.jpg"
+                    src="/about/img1.webp"
                     className="absolute inset-0 w-full h-full object-cover rounded-2xl"
                     alt=""
                   />
@@ -171,7 +171,7 @@ export default function AboutPage() {
                 {/* Image first on desktop */}
                 <div className="relative aspect-[4/3] w-full md:order-1 order-2">
                   <img
-                    src="/five-star-hotel-lobby-grand-chandelier-marble-floo.jpg"
+                    src="/about/img2.webp"
                     className="absolute inset-0 w-full h-full object-cover rounded-2xl"
                     alt=""
                   />
@@ -207,7 +207,7 @@ export default function AboutPage() {
 
                 <div className="relative aspect-[4/3] w-full">
                   <img
-                    src="/five-star-hotel-lobby-grand-chandelier-marble-floo.jpg"
+                    src="/about/img3.webp"
                     className="absolute inset-0 w-full h-full object-cover rounded-2xl"
                     alt=""
                   />

@@ -5,12 +5,12 @@ import Image from 'next/image';
 
 const features = [
   {
-    icon: (<Image src="/icons-04.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
+    icon: (<Image src="/homepage/1.svg" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
     title: "Air Conditioning",
     description: "Beat the heat and unwind in cool comfort after a busy day in Sivakasi",
   },
   {
-    icon:(<Image src="/icons-01.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
+    icon:(<Image src="/homepage/2.svg" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
     title: "Complimentary Wi-Fi",
     description: "Remain effortlessly connected for work, leisure or communication from check-in to check-out.",
   },
@@ -20,17 +20,17 @@ const features = [
   //   description: "Protect valuables securely in-room, ensuring peace of mind throughout your stay",
   // },
   {
-    icon: (<Image src="/icons-02.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
+    icon: (<Image src="/homepage/3.svg" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
     title: "In-Room Safe",
     description: "Protect valuables securely in-room, ensuring peace of mind throughout your stay",
   },
   {
-    icon: (<Image src="/icons-03.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
+    icon: (<Image src="/homepage/4.svg" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
     title: "Telephone with Direct Dialing",
     description: "Stay effortlessly connected with direct-dial telephones for quick assistance anytime",
   },
   {
-    icon: (<Image src="/icons-06.png" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
+    icon: (<Image src="/homepage/5.svg" alt="Utensils Icon" width={40} height={40} className="object-contain"/>),
     title: "24-hour Room Service",
     description: "Enjoy 24-hour room service, delivering comforting and delicious meals to you.",
   },

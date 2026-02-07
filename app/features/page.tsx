@@ -38,17 +38,17 @@ export default function FacilitiesPage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-x-15 gap-y-10">
               {[
-                { icon: "/icons/parked-car.png", text: "Ample car parking" },
+                { icon: "/features/car-parking.svg", text: "Ample car parking" },
                 {
-                  icon: "/icons/wifi.png",
+                  icon: "/features/wifi.svg",
                   text: "Complimentary high-speed Wi-Fi",
                 },
                 {
-                  icon: "/icons/dinner-table.png",
+                  icon: "/features/resturant.svg",
                   text: "Fine dining restaurant serving South Indian, North Indian, Chinese and Continental cuisine",
                 },
                 {
-                  icon: "/icons/event.png",
+                  icon: "/features/hall.svg",
                   text: "Spacious banquet hall for weddings, conferences and events",
                 },
               ].map((item, index) => (
@@ -78,7 +78,7 @@ export default function FacilitiesPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 ">
                 <div className="relative w-full aspect-[4/3]">
                   <img
-                    src="/elegant-hotel-lobby.png"
+                    src="/features/banquet-hall.webp"
                     className="absolute inset-0 w-full h-full object-cover rounded-2xl"
                   />
                 </div>
@@ -158,7 +158,7 @@ export default function FacilitiesPage() {
 
                 <div className="relative w-full aspect-[4/3]">
                   <img
-                    src="/elegant-hotel-lobby.png"
+                    src="/features/Audio-Visual Technology.webp"
                     className="absolute inset-0 w-full h-full object-cover rounded-2xl"
                   />
                 </div>
@@ -170,7 +170,7 @@ export default function FacilitiesPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 ">
                 <div className="relative w-full aspect-[4/3]">
                   <img
-                    src="/elegant-hotel-lobby.png"
+                    src="/features/Food & Beverage Services.webp"
                     className="absolute inset-0 w-full h-full object-cover rounded-2xl"
                   />
                 </div>
@@ -253,7 +253,7 @@ export default function FacilitiesPage() {
 
                 <div className="relative w-full aspect-[4/3]">
                   <img
-                    src="/elegant-hotel-lobby.png"
+                    src="/features/Wedding & Event Support.webp"
                     className="absolute inset-0 w-full h-full object-cover rounded-2xl"
                   />
                 </div>
@@ -265,7 +265,7 @@ export default function FacilitiesPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 ">
                 <div className="relative w-full aspect-[4/3]">
                   <img
-                    src="/elegant-hotel-lobby.png"
+                    src="/features/restaurant.webp"
                     className="absolute inset-0 w-full h-full object-cover rounded-2xl"
                   />
                 </div>
@@ -359,7 +359,7 @@ export default function FacilitiesPage() {
 
                 <div className="relative w-full aspect-[4/3]">
                   <img
-                    src="/elegant-hotel-lobby.png"
+                    src="/features/Cuisines Offered.webp"
                     className="absolute inset-0 w-full h-full object-cover rounded-2xl"
                   />
                 </div>
@@ -371,7 +371,7 @@ export default function FacilitiesPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16">
                 <div className="relative w-full aspect-[4/3]">
                   <img
-                    src="/elegant-hotel-lobby.png"
+                    src="/features/Restaurant Timings.webp"
                     className="absolute inset-0 w-full h-full object-cover rounded-2xl"
                   />
                 </div>
@@ -441,7 +441,7 @@ export default function FacilitiesPage() {
 
                 <div className="relative w-full aspect-[4/3]">
                   <img
-                    src="/elegant-hotel-lobby.png"
+                    src="/features/Additional Services.webp"
                     className="absolute inset-0 w-full h-full object-cover rounded-2xl"
                   />
                 </div>

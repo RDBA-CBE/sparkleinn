@@ -42,17 +42,17 @@ export default function AccommodationPage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-16 gap-y-14">
               {[
-                { icon: '/icons/wifi.png', text: 'High-speed wireless internet access' },
-                { icon: '/icons/television.png', text: 'Large LED television in all rooms' },
-                { icon: '/icons/movie.png', text: 'International TV & movie channels' },
-                { icon: '/icons/coffee-cup.png', text: 'Complimentary tea & coffee' },
-                { icon: '/icons/shield.png', text: 'In-room safe' },
-                { icon: '/icons/encrypted.png', text: '24-hour security' },
-                { icon: '/icons/concierge.png', text: 'Concierge service' },
-                { icon: '/icons/washing-machine.png', text: 'Laundry & dry cleaning service' },
-                { icon: '/icons/pool.png', text: 'Temperature-controlled pool' },
-                { icon: '/icons/no-smoking.png', text: 'Non-smoking rooms & suites' },
-                { icon: '/icons/parked-car.png', text: 'Car parking space available' },
+                { icon: '/accommodation/wifi.svg', text: 'High-speed wireless internet access' },
+                { icon: '/accommodation/led-television.svg', text: 'Large LED television in all rooms' },
+                { icon: '/accommodation/international-tv.svg', text: 'International TV & movie channels' },
+                { icon: '/accommodation/tea-coffee.svg', text: 'Complimentary tea & coffee' },
+                { icon: '/accommodation/room-safe.svg', text: 'In-room safe' },
+                { icon: '/accommodation/24hr-security.svg', text: '24-hour security' },
+                { icon: '/accommodation/concierge-service.svg', text: 'Concierge service' },
+                { icon: '/accommodation/laundry.svg', text: 'Laundry & dry cleaning service' },
+                { icon: '/accommodation/pool.svg', text: 'Temperature-controlled pool' },
+                { icon: '/accommodation/non-smoking-rooms.svg', text: 'Non-smoking rooms & suites' },
+                { icon: '/accommodation/car-parking.svg', text: 'Car parking space available' },
               ].map((item, index) => (
                 <div key={index} className="flex items-start gap-5">
                   {/* Icon */}
