@@ -113,7 +113,7 @@ export default function RoomBookingSection() {
             {/* MAP IMAGE */}
             <div className='w-64 h-96 md:w-72 md:h-[450px] lg:w-80 lg:h-[520px]'>
               <img
-                src='/vector-image.png'
+                src='/homepage/map.svg'
                 alt='Location'
                 className='w-full h-full object-contain opacity-70'
               />
