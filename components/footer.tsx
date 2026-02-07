@@ -6,12 +6,20 @@ import {
   Twitter,
   FacebookIcon,
 } from "lucide-react";
+import Link from "next/link";
+
+const footerLinks = [
+  { label: "About Us", href: "/about" },
+  { label: "Accommodation", href: "/accommodation" },
+  { label: "Features", href: "/features" },
+  { label: "Contact Us", href: "/contact" },
+];
 
 export default function Footer() {
   return (
     <footer className="w-full text-white">
       <div className="mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[70px]">
-        <div className="flex flex-wrap pt-8 pb-6 lg:pt-20">
+        <div className="flex flex-wrap pb-6">
           {/* About – 34% */}
           <div className="w-full md:w-1/2 lg:w-[42%] mb-10 ">
             <h4 className="text-lg font-semibold mb-4">About Sparkle Inn</h4>
@@ -28,16 +36,30 @@ export default function Footer() {
             <h4 className="text-lg font-semibold mb-4">Contact</h4>
             <ul className="space-y-3 footer pr-4">
               <li className="flex items-start gap-3 text-sm text-gray-600">
-                <MapPin size={16} />
-                <span>100, Thirinmetru Street, Satur Road, Sweden</span>
+                <MapPin size={36} />
+                <span>
+                  100, Sattur Rd, near Bus Stand, Kaliappa Nagar, Sivakasi,
+                  Tamil Nadu 626123
+                </span>
               </li>
               <li className="flex items-center gap-3 text-sm text-gray-600">
                 <Phone size={16} />
-                <span>+91 4562 276233</span>
+                <a
+                  href="tel:+914562274233"
+                  className="hover:text-gray-900 transition"
+                >
+                  04562 274 233
+                </a>
               </li>
+
               <li className="flex items-center gap-3 text-sm text-gray-600">
                 <Mail size={16} />
-                <span>sparkleinn35@gmail.com</span>
+                <a
+                  href="mailto:sparkleinn35@gmail.com"
+                  className="hover:text-gray-900 transition"
+                >
+                  sparkleinn35@gmail.com
+                </a>
               </li>
             </ul>
           </div>
@@ -46,15 +68,16 @@ export default function Footer() {
           <div className="w-full md:w-1/2 lg:w-[16%] mb-10">
             <h4 className="text-lg font-semibold mb-4">Quick Links</h4>
             <ul className="space-y-2 footer">
-              {["About Us", "Accommodation", "Features", "Contact Us"].map(
-                (link) => (
-                  <li key={link}>
-                    <a href="#" className="hover:text-gold-600 transition">
-                      {link}
-                    </a>
-                  </li>
-                ),
-              )}
+              {footerLinks.map((item) => (
+                <li key={item.label}>
+                  <Link
+                    href={item.href}
+                    className="hover:text-gold-600 transition"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 
@@ -74,23 +97,22 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        
       </div>
       <div className="bg-black py-3">
-          <div className="bg-black mx-auto px-4 sm:px-6 lg:px-[70px] text-center text-sm footer-text-copy">
-            <p className="footer-text-copy">
-              Copyright 2026 © Sparkle Inn. Concept by{" "}
-              <a
-                href="https://irepute.in/"
-                target="_blank"
-                className="text-gray-300 hover:text-white underline"
-              >
-                Repute
-              </a>
-              .
-            </p>
-          </div>
+        <div className="bg-black mx-auto px-4 sm:px-6 lg:px-[70px] text-center text-sm footer-text-copy">
+          <p className="footer-text-copy">
+            Copyright 2026 © Sparkle Inn. Concept by{" "}
+            <a
+              href="https://irepute.in/"
+              target="_blank"
+              className="text-gray-300 hover:text-white underline"
+            >
+              Repute
+            </a>
+            .
+          </p>
         </div>
+      </div>
     </footer>
   );
 }

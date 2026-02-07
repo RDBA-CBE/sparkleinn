@@ -19,7 +19,6 @@ const galleryItems = [
   {
     id: 2,
     images: '/dining.jpg', // shifted forward
-
     title: 'Fine Dining Experience',
     description: 'Exceptional culinary artistry in an elegant setting',
   },
@@ -37,7 +36,7 @@ const galleryItems = [
   },
   {
     id: 5,
-    images: '/dining.jpg', // shifted forward
+    images: '/Dining.jpg', // shifted forward
 
     title: 'Fine Dining Experience',
     description: 'Exceptional culinary artistry in an elegant setting',

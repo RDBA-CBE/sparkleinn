@@ -85,10 +85,10 @@ export default function Header() {
   {/* FULL-WIDTH RIGHT EMAIL */}
 <div className="absolute inset-y-0 right-6 hidden xl:flex items-center">
   <Link
-    href="mailto:sparkleinn33@gmail.com"
+    href="mailto:sparkleinn35@gmail.com"
     className="text-gray-600 hover:text-amber-600 transition-colors header"
   >
-    sparkleinn33@gmail.com
+    sparkleinn35@gmail.com
   </Link>
 </div>
 
@@ -133,10 +133,10 @@ export default function Header() {
             ))}
 
             <Link
-              href="mailto:sparkleinn33@gmail.com"
+              href="mailto:sparkleinn35@gmail.com"
               className="text-gray-600 hover:text-amber-600 transition-colors duration-300 header"
             >
-              sparkleinn33@gmail.com
+              sparkleinn35@gmail.com
             </Link>
           </div>
         </div>
