@@ -7,8 +7,8 @@ export default function RoomsPage() {
     <main>
       <Header />
 
-      <section className="w-full pt-10 pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12">
-        <div className='max-w-6xl mx-auto mb-20 px-4'>
+      <section className="w-full mt-12pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12">
+        <div className='max-w-6xl mx-auto mb-10 px-4'>
           <h1 className='text-4xl md:text-5xl  font-bold text-center mb-10'>
             Our Rooms
           </h1>

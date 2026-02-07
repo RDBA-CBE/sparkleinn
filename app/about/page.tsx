@@ -121,7 +121,7 @@ export default function AboutPage() {
     <main>
       <Header />
 
-     <section className="w-full pt-10 pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12">
+     <section className="w-full mt-12pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12">
         {/* Page Intro */}
         <div className="max-w-6xl mx-auto px-4 text-center mb-12 md:mb-20">
           <h1 className="text-3xl md:text-5xl  font-bold mb-6 md:mb-10">
@@ -145,7 +145,7 @@ export default function AboutPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-center">
                 <div>
                   <h2 className="text-2xl md:text-3xl  font-bold mb-4">
-                    Dedicated to warm and reliable hospitality
+                    Dedicated to Warm and Reliable Hospitality
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
                     At Sparkle Inn, guest comfort is our priority. With a strong
@@ -179,7 +179,7 @@ export default function AboutPage() {
 
                 <div className="md:order-2 order-1">
                   <h2 className="text-2xl md:text-3xl  font-bold mb-4">
-                    A convenient stay in the heart of Sivakasi
+                    A Convenient Stay in the Heart of Sivakasi
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
                     Located just 100 meters from Sivakasi Bus Stop, 2 km from
@@ -196,7 +196,7 @@ export default function AboutPage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-center">
                 <div>
                   <h2 className="text-2xl md:text-3xl  font-bold mb-4">
-                    Comfort meets functionality
+                    Comfort Feets Functionality
                   </h2>
                   <p className="text-gray-700 leading-relaxed">
                     Designed with modern sensibilities and practical layouts,

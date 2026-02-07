@@ -18,7 +18,7 @@ const footerLinks = [
 export default function Footer() {
   return (
     <footer className="w-full text-white">
-      <div className="mx-auto px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[70px]">
+      <div className="mx-auto mt-14 px-4 sm:px-6 md:px-8 lg:px-12 xl:px-[70px]">
         <div className="flex flex-wrap pb-6">
           {/* About – 34% */}
           <div className="w-full md:w-1/2 lg:w-[42%] mb-10 ">

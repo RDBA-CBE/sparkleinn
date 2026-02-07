@@ -51,18 +51,18 @@ ${formData.message}
     <main>
       <Header />
 
-      <section className="w-full pt-10 pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12">
-        <div className="max-w-6xl mx-auto mb-20 px-4">
+      <section className="w-full mt-12pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12">
+        <div className="max-w-6xl mx-auto mb-10 px-4">
           <h1 className="text-4xl md:text-5xl font-bold text-center mb-5">
             Contact Us
           </h1>
         </div>
 
         <div className="bg-white my-8 py-20">
-          <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 px-4">
+          <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 px-4 pt-4">
             {/* LEFT INFO */}
             <div className="space-y-8">
-              <div className="bg-white rounded-lg shadow-lg p-8">
+              <div className="bg-white rounded-lg p-8  shadow-[0_-6px_16px_rgba(0,0,0,0.12),0_6px_16px_rgba(0,0,0,0.12)]">
                 <h3 className="text-xl font-bold text-gray-900 mb-4">
                   We’d love to hear from you.
                 </h3>
@@ -117,7 +117,7 @@ ${formData.message}
             </div>
 
             {/* RIGHT FORM */}
-            <div className="bg-white rounded-lg shadow-lg p-8">
+            <div className="bg-white rounded-lg p-8  shadow-[0_-6px_16px_rgba(0,0,0,0.12),0_6px_16px_rgba(0,0,0,0.12)]">
               <h3 className="text-xl font-bold text-gray-900 mb-6">
                 Contact Form
               </h3>
