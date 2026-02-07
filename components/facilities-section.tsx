@@ -39,7 +39,7 @@ export default function FacilitiesSection() {
           }`}
         >
           <h2 className=' text-3xl sm:text-4xl md:text-5xl text-gray-900 mb-4'>
-            Smooth stress-free stays for all travelers
+            Smooth Stress-free Stays for all Travelers
           </h2>
           <p className='text-sm sm:text-base text-gray-600 max-w-2xl mx-auto'>
             Explore spacious rooms and thoughtfully designed interiors

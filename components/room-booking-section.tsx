@@ -72,7 +72,7 @@ export default function RoomBookingSection() {
             }`}
           >
             <h2 className='text-4xl sm:text-5xl md:text-6xl text-gray-900 leading-tight text-pretty'>
-              Experience ultimate comfort in the heart of the city
+              Experience Ultimate Comfort in the Heart of the City
             </h2>
           </div>
 

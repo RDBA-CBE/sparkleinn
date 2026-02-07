@@ -95,7 +95,7 @@ export default function GallerySection() {
             }`}
           >
             <h2 className='text-3xl sm:text-4xl md:text-5xl text-gray-900 mb-4 !mt-0'>
-              Stay that boosts productivity
+              Stay that Boosts Productivity
             </h2>
             <p className='mx-auto text-sm sm:text-base text-gray-600 leading-relaxed'>
               A productive stay begins with comfort at Sparkle Inn, Sivakasi.

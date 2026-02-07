@@ -16,7 +16,7 @@ export default function AboutSection() {
           }`}
         >
           Explore Sparkle Inn:
-          <br /> The trusted business hotel in Sivakasi
+          <br /> The Trusted Business Hotel in Sivakasi
         </h2>
         <p
           className={`text-sm sm:text-base text-gray-700 leading-relaxed text-pretty transition-all duration-1000 delay-200 ${
