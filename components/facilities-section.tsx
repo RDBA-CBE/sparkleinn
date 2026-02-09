@@ -6,18 +6,18 @@ const facilities = [
   {
     title: 'Spa Experience',
     description: 'Rejuvenate your mind and body in our serene spa sanctuary.',
-    image: '/image-1.png',
+    image: '/homepage/spa-experience.webp',
   },
   {
     title: 'Restaurant',
     description: 'Savor exquisite cuisine crafted by our acclaimed chefs.',
-    image: '/image-2.png',
+    image: '/homepage/restaurant.webp',
   },
   {
     title: 'Explore',
     description:
       'Unwind in elegant surroundings with premium service and refreshments.',
-    image: '/image-3.png',
+    image: '/homepage/explore.webp',
   },
 ];
 

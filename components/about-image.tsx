@@ -28,7 +28,7 @@ export default function AboutImage() {
         }`}
       >
         <Image
-          src='/about-image.jpg'
+          src='/homepage/about.webp'
           alt='Hotel Room Interior'
           width={1600}
           height={900}

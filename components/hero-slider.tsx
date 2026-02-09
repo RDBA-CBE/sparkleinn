@@ -5,22 +5,22 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 const slides = [
   {
-    image: '/banner.png',
+    image: '/homepage/banner1.webp',
     title: 'LIVE',
     subtitle: 'Experience unique stay and sophisticated comfort',
   },
   {
-    image: '/modern-luxury-bedroom-with-king-bed-panoramic-view.jpg',
+    image: '/homepage/banner2.webp',
     title: 'LIVE',
     subtitle: 'Experience unique stay and sophisticated comfort',
   },
   {
-    image: '/five-star-hotel-lobby-grand-chandelier-marble-floo.jpg',
+    image: '/homepage/banner3.webp',
     title: 'LIVE',
     subtitle: 'Experience unique stay and sophisticated comfort',
   },
   {
-    image: '/luxury-spa-resort-pool-sunset-ambient-lighting.jpg',
+    image: '/homepage/banner4.webp',
     title: 'LIVE',
     subtitle: 'Experience unique stay and sophisticated comfort',
   },
@@ -73,7 +73,7 @@ export default function HeroSlider() {
         >
           {/* Background Image */}
           <div
-            className="absolute inset-0 bg-cover bg-center"
+            className="absolute inset-0 bg-cover bg-center opacity-60 z-10"
             style={{
               backgroundImage: `url(${slide.image})`,
             }}

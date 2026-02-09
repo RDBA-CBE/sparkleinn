@@ -30,7 +30,7 @@ export default function AccommodationPage() {
 
         <div
           className="relative py-24 bg-cover bg-center"
-          style={{ backgroundImage: "url('/banner.png')" }}
+          style={{ backgroundImage: "url('/accommodation/room-features.webp')" }}
         >
           {/* Gradient overlay */}
           <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/70 to-black/30"></div>

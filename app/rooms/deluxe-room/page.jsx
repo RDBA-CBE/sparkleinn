@@ -52,9 +52,7 @@ export default function DeluxeRoom() {
                 </Link>
               </li>
               <li>/</li>
-              <li className="text-gold-600 font-medium">
-                Deluxe Room
-              </li>
+              <li className="text-gold-600 font-medium">Deluxe Room</li>
             </ol>
           </nav>
 
@@ -95,6 +93,24 @@ export default function DeluxeRoom() {
               <p className="text-gold-600 text-[17px]">
                 <strong>Tariff: ₹2999 + Taxes | Complimentary breakfast</strong>
               </p>
+              {/* <div className="flex flex-wrap gap-4 mt-4">
+                {[
+                  "/rooms/adult.svg",
+                  "/rooms/child.svg",
+                  "/rooms/breakfast.svg",
+                  "/rooms/wedding-hall.svg",
+                  "/rooms/multicusine.svg",
+                  "/rooms/conference-hall.svg",
+                  "/rooms/pool.svg",
+                ].map((src, i) => (
+                  <div
+                    key={i}
+                    className="w-9 h-9 flex items-center justify-center rounded-full bg-[#FAF8F3]"
+                  >
+                    <img src={src} alt="" className="w-5 h-5" />
+                  </div>
+                ))}
+              </div> */}
 
               <p className="text-gray-700">
                 The Deluxe Room features elegant interiors, additional space and

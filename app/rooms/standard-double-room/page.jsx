@@ -97,7 +97,24 @@ export default function StandardDoubleRoom() {
               <p className='text-gold-600 text-[17px] font-[600]'>
                 <strong>Tariff: ₹2599 + Taxes | Complimentary breakfast</strong>
               </p>
-
+ {/* <div className="flex flex-wrap gap-4 mt-4">
+                {[
+                  "/rooms/adult.svg",
+                  "/rooms/child.svg",
+                  "/rooms/breakfast.svg",
+                  "/rooms/wedding-hall.svg",
+                  "/rooms/multicusine.svg",
+                  "/rooms/conference-hall.svg",
+                  "/rooms/pool.svg",
+                ].map((src, i) => (
+                  <div
+                    key={i}
+                    className="w-9 h-9 flex items-center justify-center rounded-full bg-[#FAF8F3]"
+                  >
+                    <img src={src} alt="" className="w-5 h-5" />
+                  </div>
+                ))}
+              </div> */}
               <p className='text-gray-700'>
                 The Standard Double Room provides enhanced space, privacy and
                 modern comforts. Perfect for couples and individual guests, it
