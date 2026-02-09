@@ -24,10 +24,10 @@ export default function Footer() {
           <div className="w-full md:w-1/2 lg:w-[42%] mb-10 ">
             <h4 className="text-lg font-semibold mb-4">About Sparkle Inn</h4>
             <p className="text-sm text-gray-600 leading-relaxed pr-8">
-              Duis aute hure dolor in reprehenderit in voluptate velit esse
-              cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
-              cupidatat non proident, isent in culpa qui officia deserunt mollit
-              anim id est laborum.
+              At Sparkle Inn, guest comfort is our priority. With a strong focus
+              on cleanliness, safety and attentive service, we create a
+              welcoming environment where guests can unwind and feel well cared
+              for.
             </p>
           </div>
 
