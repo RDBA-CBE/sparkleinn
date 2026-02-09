@@ -55,18 +55,15 @@ ${formData.message}
         {/* Decorative blur */}
         {/* <div className="absolute -top-24 -right-24 w-96 h-96 bg-gold-500/20 rounded-full blur-3xl"></div>
         <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl"></div> */}
-
-        <div className="relative max-w-7xl mx-auto px-4">
+        <div className="text-center mb-16">
+          <h1 className="text-4xl md:text-5xl font-bold mb-4">Contact Us</h1>
+        </div>
+        <div className="relative bg-white">
           {/* Heading */}
-          <div className="text-center mb-16">
-            <h1 className="text-4xl md:text-5xl font-bold mb-4">Contact Us</h1>
-            
-          </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-stretch">
-
+          <div className=" grid grid-cols-1 py-20 mx-auto px-4 max-w-7xl lg:grid-cols-2 gap-16 items-stretch">
             {/* LEFT INFO */}
-            <div className="relative bg-white/80 backdrop-blur rounded-2xl p-10 shadow-xl border border-gray-100">
+            <div className="relative bg-[#faf9f5]/80 backdrop-blur rounded-2xl p-10 shadow-xl border border-gray-100">
               <div className="absolute left-0 top-10 bottom-10 w-1 bg-gold-600 rounded-full"></div>
 
               <h3 className="text-2xl font-bold text-gray-900 mb-6">
@@ -74,7 +71,10 @@ ${formData.message}
               </h3>
 
               <p className="text-gray-700 leading-relaxed mb-8">
-                At Sparkle Inn, we focus on delivering a smooth, comfortable and memorable experience. For directions, reservations or special requests, simply get in touch, we’re here to ensure your stay is comfortable, convenient and unforgettable
+                At Sparkle Inn, we focus on delivering a smooth, comfortable and
+                memorable experience. For directions, reservations or special
+                requests, simply get in touch, we’re here to ensure your stay is
+                comfortable, convenient and unforgettable
               </p>
 
               <div className="space-y-6">
@@ -120,7 +120,7 @@ ${formData.message}
             </div>
 
             {/* RIGHT FORM */}
-            <div className="bg-white rounded-2xl p-10 shadow-xl border border-gray-100">
+            <div className="bg-custom-light rounded-2xl p-10 shadow-xl border border-gray-100">
               <h3 className="text-2xl font-bold text-gray-900 mb-8">
                 Send us a message
               </h3>

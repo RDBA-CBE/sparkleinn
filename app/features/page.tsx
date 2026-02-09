@@ -38,18 +38,18 @@ export default function FacilitiesPage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-x-15 gap-y-10">
               {[
-                { icon: "/features/car-parking.svg", text: "Ample car parking" },
+                { icon: "/features/car-parking.svg", text: "Ample Car Parking" },
                 {
                   icon: "/features/wifi.svg",
                   text: "Complimentary high-speed Wi-Fi",
                 },
                 {
                   icon: "/features/resturant.svg",
-                  text: "Fine dining restaurant serving South Indian, North Indian, Chinese and Continental cuisine",
+                  text: "Fine Dining Restaurant Serving South Indian, North Indian, Chinese and Continental Cuisine",
                 },
                 {
                   icon: "/features/hall.svg",
-                  text: "Spacious banquet hall for weddings, conferences and events",
+                  text: "Spacious Banquet Hall for Weddings, Conferences and Events",
                 },
               ].map((item, index) => (
                 <div key={index} className="flex items-center gap-5">

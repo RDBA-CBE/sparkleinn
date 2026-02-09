@@ -42,17 +42,17 @@ export default function AccommodationPage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-16 gap-y-14">
               {[
-                { icon: '/accommodation/wifi.svg', text: 'High-speed wireless internet access' },
-                { icon: '/accommodation/led-television.svg', text: 'Large LED television in all rooms' },
-                { icon: '/accommodation/international-tv.svg', text: 'International TV & movie channels' },
-                { icon: '/accommodation/tea-coffee.svg', text: 'Complimentary tea & coffee' },
-                { icon: '/accommodation/room-safe.svg', text: 'In-room safe' },
-                { icon: '/accommodation/24hr-security.svg', text: '24-hour security' },
-                { icon: '/accommodation/concierge-service.svg', text: 'Concierge service' },
-                { icon: '/accommodation/laundry.svg', text: 'Laundry & dry cleaning service' },
-                { icon: '/accommodation/pool.svg', text: 'Temperature-controlled pool' },
-                { icon: '/accommodation/non-smoking-rooms.svg', text: 'Non-smoking rooms & suites' },
-                { icon: '/accommodation/car-parking.svg', text: 'Car parking space available' },
+                { icon: '/accommodation/wifi.svg', text: 'High-speed Wireless Internet Access' },
+                { icon: '/accommodation/led-television.svg', text: 'Large LED Television in all Rooms' },
+                { icon: '/accommodation/international-tv.svg', text: 'International TV & Movie Channels' },
+                { icon: '/accommodation/tea-coffee.svg', text: 'Complimentary Tea & Coffee' },
+                { icon: '/accommodation/room-safe.svg', text: 'In-room Safe' },
+                { icon: '/accommodation/24hr-security.svg', text: '24-hour Security' },
+                { icon: '/accommodation/concierge-service.svg', text: 'Concierge Service' },
+                { icon: '/accommodation/laundry.svg', text: 'Laundry & Dry Cleaning Service' },
+                { icon: '/accommodation/pool.svg', text: 'Temperature-controlled Pool' },
+                { icon: '/accommodation/non-smoking-rooms.svg', text: 'Non-smoking Rooms & Suites' },
+                { icon: '/accommodation/car-parking.svg', text: 'Car Parking Space Available' },
               ].map((item, index) => (
                 <div key={index} className="flex items-start gap-5">
                   {/* Icon */}
@@ -80,7 +80,7 @@ export default function AccommodationPage() {
           <div className='max-w-6xl mx-auto bg-cream rounded-2xl shadow-xl p-10 border-l-4 border-gold-600'><h2 className='text-3xl  font-bold text-gray-900 mb-6'> Booking Information </h2>
             <p className='text-gray-700 mb-4 leading-relaxed text-lg'> Each room at Sparkle Inn features soothing interiors, ergonomic layouts and modern amenities to support both short stays and extended visits. Whether travelling solo, as a couple or with family, our rooms offer the right balance of comfort and convenience. </p>
             <p className='text-gray-700 leading-relaxed text-lg'> For special requests or group bookings, please contact our reservation team at
-              <span className='text-gold-600 font-semibold'> {' '} contact@sparkle.com{' '} </span>
+              <span className='text-gold-600 font-semibold'> {' '} sparkleinn35@gmail.com{' '} </span>
               or call our front desk for personalized assistance.
             </p>
           </div>
