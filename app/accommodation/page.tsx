@@ -1,5 +1,6 @@
 import Header from '@/components/header';
 import Footer from '@/components/footer';
+import TestimonialsSection from '@/components/testimonials-section';
 
 export const metadata = {
   title: 'Accommodation - Sparkle Inn',
@@ -76,7 +77,7 @@ export default function AccommodationPage() {
           </div>
         </div>
         {/* Booking Information Panel */}
-        <div className='bg-white mx-auto px-4 sm:px-6 lg:px-8 py-20'>
+        <div className='bg-white mx-auto px-4 sm:px-6 lg:px-8 pt-20'>
           <div className='max-w-6xl mx-auto bg-cream rounded-2xl shadow-xl p-10 border-l-4 border-gold-600'><h2 className='text-3xl  font-bold text-gray-900 mb-6'> Booking Information </h2>
             <p className='text-gray-700 mb-4 leading-relaxed text-lg'> Each room at Sparkle Inn features soothing interiors, ergonomic layouts and modern amenities to support both short stays and extended visits. Whether travelling solo, as a couple or with family, our rooms offer the right balance of comfort and convenience. </p>
             <p className='text-gray-700 leading-relaxed text-lg'> For special requests or group bookings, please contact our reservation team at
@@ -85,7 +86,9 @@ export default function AccommodationPage() {
             </p>
           </div>
         </div>
+        <TestimonialsSection />
       </section>
+      
       <Footer />
     </main>
   );

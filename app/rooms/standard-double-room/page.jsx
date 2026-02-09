@@ -3,8 +3,9 @@
 import { useState } from 'react';
 import Header from '@/components/header';
 import Footer from '@/components/footer';
+import Link from "next/link";
 
-export default function StandardSingleRoom() {
+export default function StandardDoubleRoom() {
   const images = ['/doubleroom.png', '/about-image.jpg', '/doubleroom.png'];
 
   const [activeImage, setActiveImage] = useState(images[0]);
@@ -37,9 +38,25 @@ export default function StandardSingleRoom() {
 
       <section className='bg-white w-full'>
         <div className='max-w-7xl mx-auto px-4 py-16'>
-          <p className='text-sm text-gray-500 mb-4'>
-            Home / Rooms / Standard Double Room
-          </p>
+          <nav aria-label="Breadcrumb" className="mb-4">
+            <ol className="flex items-center text-[21px] text-gray-500 gap-2">
+              <li>
+                <Link href="/" className="hover:text-gray-700 transition">
+                  Home
+                </Link>
+              </li>
+              <li>/</li>
+              <li>
+                <Link href="/rooms" className="hover:text-gray-700 transition">
+                  Rooms
+                </Link>
+              </li>
+              <li>/</li>
+              <li className="text-gold-600 font-medium">
+                Standard Double Room
+              </li>
+            </ol>
+          </nav>
 
           <div className='grid grid-cols-1 md:grid-cols-2 gap-12'>
             {/* LEFT */}

@@ -1,87 +1,104 @@
-'use client';
+"use client";
 
-import { useState } from 'react';
-import Header from '@/components/header';
-import Footer from '@/components/footer';
+import { useState } from "react";
+import Header from "@/components/header";
+import Footer from "@/components/footer";
+import Link from "next/link";
 
 export default function StandardSingleRoom() {
-  const images = ['/doubleroom.png', '/about-image.jpg', '/doubleroom.png'];
+  const images = ["/doubleroom.png", "/about-image.jpg", "/doubleroom.png"];
 
   const [activeImage, setActiveImage] = useState(images[0]);
   const [open, setOpen] = useState(null);
   const roomFacilities = [
-    'Comfortable bed with premium mattress',
-    'Fresh linens & pillows',
-    'Bedside table',
-    'Wardrobe / closet with hangers',
-    'Writing desk & chair',
-    'Luggage rack',
-    'LED / Smart TV with satellite channels',
-    'Complimentary breakfast',
-    'Complimentary bottled water',
-    'Room service menu',
-    '24/7 power supply',
+    "Comfortable bed with premium mattress",
+    "Fresh linens & pillows",
+    "Bedside table",
+    "Wardrobe / closet with hangers",
+    "Writing desk & chair",
+    "Luggage rack",
+    "LED / Smart TV with satellite channels",
+    "Complimentary breakfast",
+    "Complimentary bottled water",
+    "Room service menu",
+    "24/7 power supply",
   ];
 
   const bathroomFacilities = [
-    'Hot & cold running water',
-    'Shower',
-    'Bath towels & hand towels',
-    'Toiletries (soap, shampoo, conditioner)',
-    'Shaving mirror',
+    "Hot & cold running water",
+    "Shower",
+    "Bath towels & hand towels",
+    "Toiletries (soap, shampoo, conditioner)",
+    "Shaving mirror",
   ];
 
   return (
     <main>
       <Header />
 
-      <section className='bg-white w-full'>
-        <div className='max-w-7xl mx-auto px-4 py-16'>
-          <p className='text-sm text-gray-500 mb-4'>
-            Home / Rooms / Standard Single Room
-          </p>
+      <section className="bg-white w-full">
+        <div className="max-w-7xl mx-auto px-4 py-16">
+          <nav aria-label="Breadcrumb" className="mb-4">
+            <ol className="flex items-center text-[21px] gap-2">
+              <li>
+                <Link href="/" className="hover:text-gray-700 transition">
+                  Home
+                </Link>
+              </li>
+              <li>/</li>
+              <li>
+                <Link href="/rooms" className="hover:text-gray-700 transition">
+                  Rooms
+                </Link>
+              </li>
+              <li>/</li>
+              <li className="text-gold-600 font-medium">
+                Standard Single Room
+              </li>
+            </ol>
+          </nav>
 
-          <div className='grid grid-cols-1 md:grid-cols-2 gap-12'>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
             {/* LEFT */}
             <div>
               {/* Main Image */}
-              <div className='bg-gray-50 rounded-lg p-4 mb-4'>
+              <div className="bg-gray-50 rounded-lg p-4 mb-4">
                 <img
                   src={activeImage}
-                  className='w-full h-[420px] rounded-lg object-cover cursor-pointer'
+                  className="w-full h-[420px] rounded-lg object-cover cursor-pointer"
                 />
               </div>
 
               {/* Thumbnails */}
-              <div className='flex gap-4'>
+              <div className="flex gap-4">
                 {images.map((img, i) => (
                   <button
                     key={i}
-                    type='button'
+                    type="button"
                     onClick={() => setActiveImage(img)}
                     className={`border rounded-lg p-1 transition cursor-pointer ${
                       activeImage === img
-                        ? 'border-yellow-600'
-                        : 'border-gray-200'
+                        ? "border-yellow-600"
+                        : "border-gray-200"
                     }`}
                   >
-                    <img src={img} className='w-24 h-24 object-cover rounded' />
+                    <img src={img} className="w-24 h-24 object-cover rounded" />
                   </button>
                 ))}
               </div>
             </div>
 
             {/* RIGHT */}
-            <div className='space-y-6 md:sticky md:top-24'>
-              <h1 className='text-4xl font-serif font-bold'>
+            <div className="space-y-6 md:sticky md:top-24">
+              <h1 className="text-4xl font-serif font-bold">
                 Standard Single Room
               </h1>
 
-              <p className='text-gold-600 text-[17px] font-[600]'>
+              <p className="text-gold-600 text-[17px] font-[600]">
                 <strong>Tariff: ₹1999 + Taxes | Complimentary breakfast</strong>
               </p>
 
-              <p className='text-gray-700'>
+              <p className="text-gray-700">
                 Designed for solo travellers, the Standard Single Room offers a
                 cozy and functional space with warm decor. Ideal for guests
                 seeking simplicity and ease, this room ensures a comfortable and
@@ -92,22 +109,22 @@ export default function StandardSingleRoom() {
                 BOOK NOW
               </button> */}
 
-              <div className='border-t pt-6 space-y-4'>
+              <div className="border-t pt-6 space-y-4">
                 {/* Room Facilities */}
-                <div className='border rounded-lg'>
+                <div className="border rounded-lg">
                   <button
-                    onClick={() => setOpen(open === 'room' ? null : 'room')}
-                    className='w-full flex justify-between items-center px-4 py-3 font-bold accordion-title cursor-pointer'
+                    onClick={() => setOpen(open === "room" ? null : "room")}
+                    className="w-full flex justify-between items-center px-4 py-3 font-bold accordion-title cursor-pointer"
                   >
                     Room Facilities
-                    <span>{open === 'room' ? '−' : '+'}</span>
+                    <span>{open === "room" ? "−" : "+"}</span>
                   </button>
 
-                  {open === 'room' && (
+                  {open === "room" && (
                     <ul className="grid grid-cols-1 lg:grid-cols-1 gap-1 px-4 pb-4">
                       {roomFacilities.map((item) => (
-                        <li key={item} className='flex items-center list-text'>
-                          <span className='text-gold-600 text-xl mr-3'>✓</span>
+                        <li key={item} className="flex items-center list-text">
+                          <span className="text-gold-600 text-xl mr-3">✓</span>
                           {item}
                         </li>
                       ))}
@@ -116,20 +133,20 @@ export default function StandardSingleRoom() {
                 </div>
 
                 {/* Bathroom Facilities */}
-                <div className='border rounded-lg'>
+                <div className="border rounded-lg">
                   <button
-                    onClick={() => setOpen(open === 'bath' ? null : 'bath')}
-                    className='w-full flex justify-between items-center px-4 py-3 font-bold accordion-title cursor-pointer'
+                    onClick={() => setOpen(open === "bath" ? null : "bath")}
+                    className="w-full flex justify-between items-center px-4 py-3 font-bold accordion-title cursor-pointer"
                   >
                     Bathroom Facilities
-                    <span>{open === 'bath' ? '−' : '+'}</span>
+                    <span>{open === "bath" ? "−" : "+"}</span>
                   </button>
 
-                  {open === 'bath' && (
-                    <ul className='grid grid-cols-1 lg:grid-cols-1 gap-1 px-4 pb-4'>
+                  {open === "bath" && (
+                    <ul className="grid grid-cols-1 lg:grid-cols-1 gap-1 px-4 pb-4">
                       {bathroomFacilities.map((item) => (
-                        <li key={item} className='flex items-center list-text'>
-                          <span className='text-gold-600 text-xl mr-3'>✓</span>
+                        <li key={item} className="flex items-center list-text">
+                          <span className="text-gold-600 text-xl mr-3">✓</span>
                           {item}
                         </li>
                       ))}
