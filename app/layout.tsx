@@ -20,6 +20,23 @@ const cormorant = Cormorant({
 export const metadata: Metadata = {
   title: 'Sparkle Inn Hotel',
   description: 'Created with v0',
+  icons: {
+    icon: [
+      {
+        url: "/favicon.svg",
+        media: "(prefers-color-scheme: light)",
+      },
+      {
+        url: "/icon-dark-32x32.png",
+        media: "(prefers-color-scheme: dark)",
+      },
+      {
+        url: "/favicon.svg",
+        type: "image/svg+xml",
+      },
+    ],
+    apple: "/apple-icon.png",
+  },
 }
 
 export default function RootLayout({
