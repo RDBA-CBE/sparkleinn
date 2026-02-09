@@ -9,7 +9,7 @@ const rooms = [
     price: '1999 + Taxes',
     area: '',
     persons: '',
-    image: '/doubleroom.png',
+    image: '/rooms/standard-single.webp',
     description:
       'Comfortable room with warm decor suitable for solo travelers who seek simplicity and convenience.',
   },
@@ -17,9 +17,9 @@ const rooms = [
     id: 2,
     name: 'Standard Double',
     price: '2599 + Taxes',
-    area: '7m2',
+    area: '',
     persons: '',
-    image: '/king-room.png',
+    image: '/rooms/standard-double-room.webp',
     description:
       'Spacious room offering comfort, privacy and modern amenities, perfect for couples and guests.',
   },
@@ -29,7 +29,7 @@ const rooms = [
     price: '2999 + Taxes',
     area: '',
     persons: '',
-    image: '/queen-room.png',
+    image: '/rooms/deluxe-room.webp',
     description:
       'Enhanced space, elegant interiors and premium comforts for relaxation, perfect for 1 - 3 guests.',
   },
@@ -39,7 +39,7 @@ const rooms = [
     price: '3299 + Taxes',
     area: '',
     persons: '',
-    image: '/suite-room.png',
+    image: '/rooms/junior-suite-room.webp',
     description:
       'Accommodates up to four guests, ideal for small families or couples seeking luxury and functionality.',
   },
@@ -49,7 +49,7 @@ const rooms = [
     price: '3699 + Taxes',
     area: '',
     persons: '',
-    image: '/suite-room.png',
+    image: '/rooms/suite-room.webp',
     description:
       'Spacious room with refined decor, premium amenities and exceptional comfort for 1 - 3 guests.',
   },

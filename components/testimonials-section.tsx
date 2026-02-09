@@ -49,7 +49,7 @@ export default function TestimonialsSection() {
         See What Our Guests Say
       </h2>
 
-      <div className='max-w-7xl mx-auto py-[30px] sm:py-[45px] md:py-[60px] text-center relative'>
+      <div className='max-w-7xl mx-auto pt-[30px] sm:pt-[45px] md:pt-[60px] text-center relative'>
         {/* Left Arrow */}
         <button
           onClick={handlePrev}
