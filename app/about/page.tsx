@@ -121,7 +121,7 @@ export default function AboutPage() {
     <main>
       <Header />
 
-     <section className="w-full mt-12pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12">
+     <section className="w-full mt-12pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-8 lg:pb-12">
         {/* Page Intro */}
         <div className="max-w-6xl mx-auto px-4 text-center mb-12 md:mb-20">
           <h1 className="text-3xl md:text-5xl  font-bold mb-6 md:mb-10">

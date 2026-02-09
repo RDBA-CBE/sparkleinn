@@ -7,7 +7,7 @@ export default function RoomsPage() {
     <main>
       <Header />
 
-      <section className="w-full mt-12pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-20 lg:pb-12">
+      <section className="w-full pb-6 sm:pt-6 sm:pb-8 md:pt-14 md:pb-8 lg:pt-8 lg:pb-12">
         <div className='max-w-6xl mx-auto mb-10 px-4'>
           <h1 className='text-4xl md:text-5xl  font-bold text-center mb-10'>
             Our Rooms
@@ -25,7 +25,7 @@ export default function RoomsPage() {
             <Link href='/rooms/standard-single-room'>
               <div className='bg-[#faf7f2] rounded-xl shadow-md overflow-hidden hover:shadow-xl transition cursor-pointer'>
                 <img
-                  src='/luxury-hotel-double-room.jpg'
+                  src='/rooms/standard-single.webp'
                   className='w-full h-[220px] object-cover'
                 />
                 <div className='p-6'>
@@ -48,7 +48,7 @@ export default function RoomsPage() {
             <Link href='/rooms/standard-double-room'>
               <div className='bg-[#faf7f2] rounded-xl shadow-md overflow-hidden hover:shadow-xl transition cursor-pointer'>
                 <img
-                  src='/luxury-hotel-king-suite.jpg'
+                  src='/rooms/standard-double-room.webp'
                   className='w-full h-[220px] object-cover'
                 />
                 <div className='p-6'>
@@ -70,7 +70,7 @@ export default function RoomsPage() {
             <Link href='/rooms/deluxe-room'>
               <div className='bg-[#faf7f2] rounded-xl shadow-md overflow-hidden hover:shadow-xl transition cursor-pointer'>
                 <img
-                  src='/luxury-hotel-queen-suite.jpg'
+                  src='/rooms/deluxe-room.webp'
                   className='w-full h-[220px] object-cover'
                 />
                 <div className='p-6'>
@@ -92,7 +92,7 @@ export default function RoomsPage() {
             <Link href='/rooms/junior-suite-room'>
               <div className='bg-[#faf7f2] rounded-xl shadow-md overflow-hidden hover:shadow-xl transition cursor-pointer'>
                 <img
-                  src='/luxury-hotel-queen-suite.jpg'
+                  src='/rooms/junior-suite-room.webp'
                   className='w-full h-[220px] object-cover'
                 />
                 <div className='p-6'>
@@ -114,7 +114,7 @@ export default function RoomsPage() {
             <Link href='/rooms/suite-room'>
               <div className='bg-[#faf7f2] rounded-xl shadow-md overflow-hidden hover:shadow-xl transition cursor-pointer'>
                 <img
-                  src='/luxury-hotel-queen-suite.jpg'
+                  src='/rooms/suite-room.webp'
                   className='w-full h-[220px] object-cover'
                 />
                 <div className='p-6'>
