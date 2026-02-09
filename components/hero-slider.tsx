@@ -1,28 +1,28 @@
-'use client';
+"use client";
 
-import { useState, useEffect } from 'react';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { useState, useEffect } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const slides = [
   {
-    image: '/homepage/banner1.webp',
-    title: 'LIVE',
-    subtitle: 'Experience unique stay and sophisticated comfort',
+    image: "/homepage/banner1.webp",
+    title: "LIVE",
+    subtitle: "Experience unique stay and sophisticated comfort",
   },
   {
-    image: '/homepage/banner2.webp',
-    title: 'LIVE',
-    subtitle: 'Experience unique stay and sophisticated comfort',
+    image: "/homepage/banner2.webp",
+    title: "LIVE",
+    subtitle: "Experience unique stay and sophisticated comfort",
   },
   {
-    image: '/homepage/banner3.webp',
-    title: 'LIVE',
-    subtitle: 'Experience unique stay and sophisticated comfort',
+    image: "/homepage/banner3.webp",
+    title: "LIVE",
+    subtitle: "Experience unique stay and sophisticated comfort",
   },
   {
-    image: '/homepage/banner4.webp',
-    title: 'LIVE',
-    subtitle: 'Experience unique stay and sophisticated comfort',
+    image: "/homepage/banner4.webp",
+    title: "LIVE",
+    subtitle: "Experience unique stay and sophisticated comfort",
   },
 ];
 
@@ -34,9 +34,7 @@ export default function HeroSlider() {
     if (!isAutoPlay || slides.length === 0) return;
 
     const interval = setInterval(() => {
-      setCurrentSlide((prev) =>
-        prev === slides.length - 1 ? 0 : prev + 1
-      );
+      setCurrentSlide((prev) => (prev === slides.length - 1 ? 0 : prev + 1));
     }, 5000);
 
     return () => clearInterval(interval);
@@ -48,16 +46,12 @@ export default function HeroSlider() {
   };
 
   const nextSlide = () => {
-    setCurrentSlide((prev) =>
-      prev === slides.length - 1 ? 0 : prev + 1
-    );
+    setCurrentSlide((prev) => (prev === slides.length - 1 ? 0 : prev + 1));
     setIsAutoPlay(false);
   };
 
   const prevSlide = () => {
-    setCurrentSlide((prev) =>
-      prev === 0 ? slides.length - 1 : prev - 1
-    );
+    setCurrentSlide((prev) => (prev === 0 ? slides.length - 1 : prev - 1));
     setIsAutoPlay(false);
   };
 
@@ -68,7 +62,7 @@ export default function HeroSlider() {
         <div
           key={index}
           className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
-            index === currentSlide ? 'opacity-100 z-10' : 'opacity-0 z-0'
+            index === currentSlide ? "opacity-100 z-10" : "opacity-0 z-0"
           }`}
         >
           {/* Background Image */}
@@ -99,24 +93,16 @@ export default function HeroSlider() {
       {/* Navigation Arrows */}
       <button
         onClick={prevSlide}
-        className="absolute left-4 top-1/2 -translate-y-1/2 z-20 p-2 transition-colors hero-arrow hero-arrow-left hidden sm:block"
-        aria-label="Previous slide"
+        className="absolute left-2 top-1/2 -translate-y-1/2 z-20 p-1 sm:p-2 hero-arrow hero-arrow-left"
       >
-        <ChevronLeft
-          className="text-white h-26 w-26 cursor-pointer"
-          strokeWidth={0.5}
-        />
+        <ChevronLeft className="text-white w-6 h-6 sm:w-15 sm:h-15" />
       </button>
 
       <button
         onClick={nextSlide}
-        className="absolute right-4 top-1/2 -translate-y-1/2 z-20 p-2 transition-colors hero-arrow hero-arrow-right hidden sm:block"
-        aria-label="Next slide"
+        className="absolute right-2 top-1/2 -translate-y-1/2 z-20 p-1 sm:p-2 hero-arrow hero-arrow-right"
       >
-        <ChevronRight
-          className="text-white h-26 w-26 cursor-pointer"
-          strokeWidth={0.5}
-        />
+        <ChevronRight className="text-white w-6 h-6 sm:w-15 sm:h-15" />
       </button>
 
       {/* Dot Indicators */}
