@@ -37,11 +37,11 @@ export default function ContactPage() {
 
     // Optional: subject and reply-to
     formData.set("_subject", "SparkleINN");
-    formData.set("_replyto", "repute.pragathi@gmail.com");
+    formData.set("_replyto", "rdba.developer@gmail.com");
 
     try {
       const response = await fetch(
-        "https://formsubmit.co/repute.pragathi@gmail.com",
+        "https://formsubmit.co/rdba.developer@gmail.com",
         {
           method: "POST",
           body: formData,
