@@ -114,12 +114,19 @@ export default function ContactPage() {
               <form onSubmit={handleSubmit} className="space-y-10">
                 {/* FormSubmit hidden fields */}
                 <input type="hidden" name="_captcha" value="false" />
+
                 <input
                   type="hidden"
                   name="_subject"
-                  value="New Contact Form Submission"
+                  value="SparkleINN - New Contact Form Submission"
                 />
-                <input type="hidden" name="_template" value="table" />
+                <input
+                  type="hidden"
+                  name="_fromname"
+                  value="SparkleINN Contact Form"
+                />
+
+                <input type="hidden" name="_template" value="raw" />
 
                 {/* Name */}
                 <div className="relative">
