@@ -348,28 +348,43 @@ h6 {
 
 .hero-thin {
   font-family: 'Montserrat', sans-serif;
+  font-weight: 300; /* font-light */
+  text-align: center;
+  color: #ffffff;
+  text-wrap: pretty; /* same as text-pretty */
+  text-shadow: 0 10px 15px rgba(0, 0, 0, 0.3); /* drop-shadow-lg */
+
+  line-height: 1.2;
+  letter-spacing: 0;
   z-index: 5;
-  /* font-family: "Josefin Sans"; */
-  height: auto;
-  width: auto;
-  color: rgb(255, 255, 255);
-  text-decoration: none;
-  white-space: nowrap;
-  min-height: 0px;
-  min-width: 0px;
-  max-height: none;
-  max-width: none;
-  text-align: left;
-  line-height: 150px;
-  letter-spacing: 0px;
-  font-weight: 100 !important;
-  font-size: 150px;
-  backdrop-filter: none;
-  filter: none;
-  transform-origin: 50% 50%;
-  opacity: 1;
-  transform: translate(0px, 0px);
 }
+
+/* Default (text-3xl ≈ 30px) */
+.hero-thin {
+  font-size: 30px;
+}
+
+/* sm:text-4xl (≥640px) */
+@media (min-width: 640px) {
+  .hero-thin {
+    font-size: 36px;
+  }
+}
+
+/* md:text-5xl (≥768px) */
+@media (min-width: 768px) {
+  .hero-thin {
+    font-size: 48px;
+  }
+}
+
+/* lg:text-6xl (≥1024px) */
+@media (min-width: 1024px) {
+  .hero-thin {
+    font-size: 60px;
+  }
+}
+
 
 .banner-subtitle {
   z-index: 12;
@@ -417,7 +432,7 @@ h6 {
 /* 🔽 BELOW 680px */
 @media (max-width: 768px) {
   .hero-thin {
-    font-size: 130px;
+    font-size: 70px;
   }
 
   .banner-subtitle {
@@ -426,10 +441,22 @@ h6 {
   }
 }
 
+@media (max-width: 430px) {
+  .hero-thin {
+    font-size: 40px;
+  }
+
+  .banner-subtitle {
+    font-size: 25px !important;
+    line-height: 40px;
+  }
+}
+
+
 /* 🔼 ABOVE 680px */
 @media (min-width: 768px) {
   .hero-thin {
-    font-size: 200px;
+    font-size: 100px;
   }
 
   .banner-subtitle {
@@ -440,7 +467,7 @@ h6 {
 
 @media (min-width: 1024px) {
   .hero-thin {
-    font-size: 200px;
+    font-size: 170px;
   }
 
   .banner-subtitle {
@@ -450,55 +477,52 @@ h6 {
 }
 
 
-/* 🔽 MOBILE — BELOW 680px */
-@media (max-width: 680px) {
+.hero-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 20;
+  padding: 8px;
+  background: transparent;
+  border: none;
+}
+
+/* Left & Right positioning */
+.hero-arrow-left {
+  left: 4px;
+}
+
+.hero-arrow-right {
+  right: 4px;
+}
+
+/* Icon size */
+.hero-icon {
+  width: 80px;
+  height: 80px;
+  color: white;
+  cursor: pointer;
+}
+
+/* 📱 Mobile: move slightly down */
+@media (max-width: 640px) {
   .hero-arrow {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    padding: 4px;
-    z-index: 20;
-  }
-
-  .hero-arrow-left {
-    left: 8px !important;
-    /* Move more to the left edge */
-  }
-
-  .hero-arrow-right {
-    right: 8px !important;
-    /* Move more to the right edge */
+    top: 58%;   /* move slightly down */
   }
 
   .hero-icon {
-    width: 22px !important;
-    height: 22px !important;
+    width: 50px;
+    height: 50px;
   }
-}
-
-/* 🔼 ABOVE 680px — DESKTOP */
-@media (min-width: 681px) {
-  .hero-arrow {
-    position: absolute;
-    top: 50%;
-    transform: translateY(-50%);
-    padding: 8px;
-    z-index: 20;
-  }
-
   .hero-arrow-left {
-    left: 20px;
-  }
-
-  .hero-arrow-right {
-    right: 20px;
-  }
-
-  .hero-icon {
-    width: 40px !important;
-    height: 40px !important;
-  }
+  left: -15px;
 }
+
+.hero-arrow-right {
+  right: -15px;
+}
+}
+
 
 .text-gold-600 {
   color: lab(52.6563% 38.2178 56.1301);

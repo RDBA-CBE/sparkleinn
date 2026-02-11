@@ -3,48 +3,34 @@
 import Header from "@/components/header";
 import Footer from "@/components/footer";
 import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
 
 export default function ContactPage() {
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    message: "",
-  });
+  const [success, setSuccess] = useState<boolean | null>(null);
 
-  const [status, setStatus] = useState<"success" | "error" | null>(null);
-
-  const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
-  ) => {
-    setFormData({
-      ...formData,
-      [e.target.name]: e.target.value,
-    });
-  };
-
-  const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: any) => {
     e.preventDefault();
 
-    if (!formData.name || !formData.email || !formData.message) {
-      setStatus("error");
-      return;
+    const form = e.currentTarget;
+
+    const formData = new FormData(e.target);
+
+    const response = await fetch(
+      "https://formsubmit.co/repute.pragathi@gmail.com",
+      {
+        method: "POST",
+        body: formData,
+      },
+    );
+
+    if (response.ok) {
+      setSuccess(true);
+      form.reset();
+    } else {
+      setSuccess(false);
     }
-
-    const subject = `Contact from ${formData.name}`;
-    const body = `
-Name: ${formData.name}
-Email: ${formData.email}
-
-Message:
-${formData.message}
-  `;
-
-    window.location.href = `mailto:sparkleinn35@gmail.com?subject=${encodeURIComponent(
-      subject,
-    )}&body=${encodeURIComponent(body)}`;
-
-    setStatus("success");
-    setFormData({ name: "", email: "", message: "" });
   };
 
   return (
@@ -125,70 +111,68 @@ ${formData.message}
                 Send us a message
               </h3>
 
-              <form className="space-y-6" onSubmit={handleSubmit}>
+              <form onSubmit={handleSubmit} className="space-y-10">
+                {/* FormSubmit hidden fields */}
+                <input type="hidden" name="_captcha" value="false" />
+                <input
+                  type="hidden"
+                  name="_subject"
+                  value="New Contact Form Submission"
+                />
+                <input type="hidden" name="_template" value="table" />
+
                 {/* Name */}
                 <div className="relative">
-                  <input
-                    type="text"
-                    name="name"
-                    value={formData.name}
-                    onChange={handleChange}
-                    placeholder=" "
-                    className="peer w-full px-4 pt-5 pb-2 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
+                  <Input
+                    name="name" // ✅ Important
+                    placeholder="Your name"
+                    required
+                    className="peer text-sm w-full px-4 py-6 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
                   />
-                  <label className="absolute left-4 top-2 text-xs text-gray-500 peer-placeholder-shown:top-4 peer-placeholder-shown:text-sm peer-placeholder-shown:text-gray-400 transition-all">
-                    Name
-                  </label>
                 </div>
 
                 {/* Email */}
                 <div className="relative">
-                  <input
+                  <Input
+                    name="email" // ✅ Important
                     type="email"
-                    name="email"
-                    value={formData.email}
-                    onChange={handleChange}
-                    placeholder=" "
-                    className="peer w-full px-4 pt-5 pb-2 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
+                    placeholder="your@email.com"
+                    required
+                    className="peer text-sm w-full px-4 py-6 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
                   />
-                  <label className="absolute left-4 top-2 text-xs text-gray-500 peer-placeholder-shown:top-4 peer-placeholder-shown:text-sm peer-placeholder-shown:text-gray-400 transition-all">
-                    Email
-                  </label>
                 </div>
 
                 {/* Message */}
                 <div className="relative">
-                  <textarea
-                    name="message"
-                    value={formData.message}
-                    onChange={handleChange}
-                    placeholder=" "
-                    rows={4}
-                    className="peer w-full px-4 pt-5 pb-2 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
+                  <Textarea
+                    name="message" // ✅ Important
+                    rows={5}
+                    placeholder="Write your message..."
+                    required
+                    className="peer text-sm w-full px-4 py-6 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
                   />
-                  <label className="absolute left-4 top-2 text-xs text-gray-500 peer-placeholder-shown:top-4 peer-placeholder-shown:text-sm peer-placeholder-shown:text-gray-400 transition-all">
-                    Message
-                  </label>
                 </div>
 
-                {status === "success" && (
-                  <p className="text-green-600 text-sm">
-                    Email app opened successfully!
+                {/* Success / Error Messages */}
+                {success === true && (
+                  <p className="text-green-600 text-sm mt-4">
+                    Message sent successfully!
                   </p>
                 )}
 
-                {status === "error" && (
-                  <p className="text-red-600 text-sm">
-                    Please fill all fields.
+                {success === false && (
+                  <p className="text-red-600 text-sm mt-4">
+                    Something went wrong!
                   </p>
                 )}
 
-                <button
+                {/* Submit Button */}
+                <Button
                   type="submit"
                   className="w-full bg-gold-600 text-white py-3 rounded-lg font-medium hover:bg-gold-700 transition-all shadow-md hover:shadow-lg"
                 >
                   Send Message
-                </button>
+                </Button>
               </form>
             </div>
           </div>

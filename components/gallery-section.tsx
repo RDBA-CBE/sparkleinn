@@ -12,35 +12,35 @@ import 'swiper/css';
 const galleryItems = [
   {
     id: 1,
-    images: '/homepage/img1.webp',
-    title: 'Exquisite Spa & Relaxation',
-    description: 'Experience luxury and comfort in our world-class facilities',
+    images: '/homepage/img2.webp',
+    title: 'Multi-Cuisine Dining',
+    description: 'Enjoy freshly prepared vegetarian and non-vegetarian delicacies in a refined dining space.',
   },
   {
     id: 2,
-    images: '/homepage/img2.webp', // shifted forward
-    title: 'Fine Dining Experience',
-    description: 'Exceptional culinary artistry in an elegant setting',
+    images: '/homepage/img1.webp', // shifted forward
+    title: 'Elegant Lobby Lounge',
+    description: 'A spacious, well-designed reception area offering comfort from the moment you arrive.',
   },
   {
     id: 3,
-    images: '/homepage/img3.webp',
-    title: 'Lobby Elegance',
-    description: 'Welcome to sophistication and refined hospitality',
+    images: '/homepage/img5.webp',
+    title: 'Wellness & Relaxation',
+    description: 'Unwind with rejuvenating spa therapies designed to refresh your body and mind.',
   },
   {
     id: 4,
     images: '/homepage/img4.webp',
-    title: 'Exquisite Spa & Relaxation',
-    description: 'Experience luxury and comfort in our world-class facilities',
+    title: 'Relaxation Zone',
+    description: 'A peaceful escape to recharge after a productive day.',
   },
-  {
-    id: 5,
-    images: '/homepage/img5.webp', // shifted forward
+  // {
+  //   id: 5,
+  //   images: '/homepage/img5.webp', // shifted forward
 
-    title: 'Fine Dining Experience',
-    description: 'Exceptional culinary artistry in an elegant setting',
-  },
+  //   title: 'Fine Dining Experience',
+  //   description: 'Exceptional culinary artistry in an elegant setting',
+  // },
   
 ];
 

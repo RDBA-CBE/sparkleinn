@@ -6,23 +6,23 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 const slides = [
   {
     image: "/homepage/banner1.webp",
-    title: "LIVE",
-    subtitle: "Experience unique stay and sophisticated comfort",
+    title: "ELEVATE",
+    subtitle: "Refined comfort, effortless stays.",
   },
   {
     image: "/homepage/banner2.webp",
-    title: "LIVE",
-    subtitle: "Experience unique stay and sophisticated comfort",
+    title: "SERENITY",
+    subtitle: "Where comfort meets calm.",
   },
   {
     image: "/homepage/banner3.webp",
-    title: "LIVE",
-    subtitle: "Experience unique stay and sophisticated comfort",
+    title: "INDULGE",
+    subtitle: "Premium comfort for every stay.",
   },
   {
     image: "/homepage/banner4.webp",
-    title: "LIVE",
-    subtitle: "Experience unique stay and sophisticated comfort",
+    title: "SPARKLE",
+    subtitle: "Stay that shines.",
   },
 ];
 
@@ -80,9 +80,7 @@ export default function HeroSlider() {
           <div className="relative z-10 h-full flex flex-col items-center justify-center px-4">
             <div className="absolute block pointer-events-auto left-[608px] top-[230px] z-10 visibility-visible perspective-[601px]"></div>
 
-            <h1 className="text-center text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-light text-white drop-shadow-lg text-pretty hero-thin">
-              {slide.title}
-            </h1>
+            <h1 className="hero-thin">{slide.title}</h1>
             <p className="mt-4 text-center text-sm sm:text-base md:text-lg text-gray-100 drop-shadow-md banner-subtitle">
               {slide.subtitle}
             </p>
@@ -91,18 +89,12 @@ export default function HeroSlider() {
       ))}
 
       {/* Navigation Arrows */}
-      <button
-        onClick={prevSlide}
-        className="absolute left-2 top-1/2 -translate-y-1/2 z-20 p-1 sm:p-2 hero-arrow hero-arrow-left"
-      >
-        <ChevronLeft className="text-white w-6 h-6 sm:w-15 sm:h-15" />
+      <button onClick={prevSlide} className="hero-arrow hero-arrow-left">
+        <ChevronLeft className="hero-icon" strokeWidth={0.5} />
       </button>
 
-      <button
-        onClick={nextSlide}
-        className="absolute right-2 top-1/2 -translate-y-1/2 z-20 p-1 sm:p-2 hero-arrow hero-arrow-right"
-      >
-        <ChevronRight className="text-white w-6 h-6 sm:w-15 sm:h-15" />
+      <button onClick={nextSlide} className="hero-arrow hero-arrow-right">
+        <ChevronRight className="hero-icon" strokeWidth={0.5} />
       </button>
 
       {/* Dot Indicators */}
