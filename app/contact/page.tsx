@@ -161,7 +161,7 @@ export default function ContactPage() {
                     name="name" // ✅ Important
                     placeholder="Your name"
                     required
-                    className="!text-[20px] !text-[#4D4D4D] !font-[300] w-full px-4 py-6 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
+                    className="!text-[20px] !text-[#4D4D4D] w-full px-4 py-6 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
                   />
                 </div>
 
@@ -172,7 +172,7 @@ export default function ContactPage() {
                     type="email"
                     placeholder="your@email.com"
                     required
-                    className="!text-[20px] text-[#4D4D4D] !font-[300] w-full px-4 py-6 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
+                    className="!text-[20px] text-[#4D4D4D] w-full px-4 py-6 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
                   />
                 </div>
 
@@ -183,7 +183,7 @@ export default function ContactPage() {
                     rows={5}
                     placeholder="Write your message..."
                     required
-                    className="peer !text-[20px] text-[#4D4D4D] !font-[300] w-full px-4 py-6 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
+                    className="peer !text-[20px] text-[#4D4D4D] w-full px-4 py-6 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
                   />
                 </div>
 
