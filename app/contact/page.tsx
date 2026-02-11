@@ -161,7 +161,7 @@ export default function ContactPage() {
                     name="name" // ✅ Important
                     placeholder="Your name"
                     required
-                    className="peer text-sm w-full px-4 py-6 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
+                    className="!text-[21px] !text-[#4D4D4D] w-full px-4 py-6 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
                   />
                 </div>
 
@@ -172,7 +172,7 @@ export default function ContactPage() {
                     type="email"
                     placeholder="your@email.com"
                     required
-                    className="peer text-sm w-full px-4 py-6 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
+                    className="!text-[21px] text-[#4D4D4D] w-full px-4 py-6 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
                   />
                 </div>
 
@@ -183,19 +183,19 @@ export default function ContactPage() {
                     rows={5}
                     placeholder="Write your message..."
                     required
-                    className="peer text-sm w-full px-4 py-6 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
+                    className="peer !text-[21px] text-[#4D4D4D] w-full px-4 py-6 border border-gray-300 rounded-lg focus:outline-none focus:border-gold-600"
                   />
                 </div>
 
                 {/* Success / Error Messages */}
                 {success === true && (
-                  <p className="text-green-600 text-sm mt-4">
+                  <p className="text-green-600 !text-[21px] mt-4">
                     Message sent successfully!
                   </p>
                 )}
 
                 {success === false && (
-                  <p className="text-red-600 text-sm mt-4">
+                  <p className="text-red-600 !text-[21px] mt-4">
                     Something went wrong!
                   </p>
                 )}
@@ -203,7 +203,7 @@ export default function ContactPage() {
                 {/* Submit Button */}
                 <Button
                   type="submit"
-                  className="w-full bg-gold-600 text-white py-3 rounded-lg font-medium hover:bg-gold-700 transition-all shadow-md hover:shadow-lg"
+                  className="w-full bg-gold-600 text-[20px] text-white py-3 rounded-lg font-medium hover:bg-gold-700 py-7 transition-all shadow-md hover:shadow-lg cursor-pointer"
                 >
                   Send Message
                 </Button>
