@@ -14,21 +14,48 @@ export default function ContactPage() {
     e.preventDefault();
 
     const form = e.currentTarget;
+    const formData = new FormData(form);
 
-    const formData = new FormData(e.target);
+    // Get values
+    const name = formData.get("name");
+    const email = formData.get("email");
+    const message = formData.get("message");
 
-    const response = await fetch(
-      "https://formsubmit.co/repute.pragathi@gmail.com",
-      {
-        method: "POST",
-        body: formData,
-      },
+    // Clear original fields
+    formData.delete("name");
+    formData.delete("email");
+    formData.delete("message");
+
+    // Append a single message with your custom format
+    formData.append(
+      "message",
+      `Name: ${name}\nEmail: ${email}\nMessage: ${message}`,
     );
 
-    if (response.ok) {
-      setSuccess(true);
-      form.reset();
-    } else {
+    // Required for raw template
+    formData.set("_template", "raw");
+
+    // Optional: subject and reply-to
+    formData.set("_subject", "SparkleINN");
+    formData.set("_replyto", "repute.pragathi@gmail.com");
+
+    try {
+      const response = await fetch(
+        "https://formsubmit.co/repute.pragathi@gmail.com",
+        {
+          method: "POST",
+          body: formData,
+        },
+      );
+
+      if (response.ok) {
+        setSuccess(true);
+        form.reset();
+      } else {
+        setSuccess(false);
+      }
+    } catch (error) {
+      console.error("Form submission error:", error);
       setSuccess(false);
     }
   };
@@ -126,7 +153,7 @@ export default function ContactPage() {
                   value="SparkleINN Contact Form"
                 />
 
-                <input type="hidden" name="_template" value="raw" />
+                <input type="hidden" name="_template" value="list" />
 
                 {/* Name */}
                 <div className="relative">
