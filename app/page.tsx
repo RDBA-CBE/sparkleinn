@@ -8,6 +8,7 @@ import GallerySection from "@/components/gallery-section"
 import FacilitiesSection from "@/components/facilities-section"
 import TestimonialsSection from "@/components/testimonials-section"
 import Footer from "@/components/footer"
+import NearbyPlacesSlider from "@/components/NearbyPlacesSlider"
 
 export default function Home() {
   return (
@@ -21,6 +22,7 @@ export default function Home() {
       <GallerySection />
       <FacilitiesSection />
       <TestimonialsSection />
+      <NearbyPlacesSlider />
       <Footer />
     </main>
   )
