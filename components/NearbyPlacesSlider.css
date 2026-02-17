@@ -1,40 +1,43 @@
 /* --------------------- */
 /* WRAPPER */
 /* --------------------- */
+.nearby-wrapper {
+  display: flex;
+  align-items: center;
+  padding: 80px 60px;
+  background: #fff6db;
+}
+
+/* LEFT COLUMN */
 .nearby-left {
   width: 280px;
   min-width: 280px;
+  margin-right: 40px;
 }
 
 .label {
   color: #c46016;
-  font-size: clamp(13px, 1vw, 15px);
-  letter-spacing: 0.08em;
 }
 
 .nearby-left h2 {
   line-height: 1.15;
   margin: 16px 0 20px;
-  font-size: clamp(28px, 2.8vw, 44px);
 }
 
 .nearby-left p {
   color: #666;
   line-height: 1.7;
-  font-size: clamp(14px, 1.1vw, 17px);
   max-width: 240px;
 }
 
-/* BUTTON */
 .explore-btn {
   margin-top: 28px;
   background: #c46016;
   color: #fff;
   border: none;
   border-radius: 50%;
-  width: clamp(85px, 8vw, 110px);
-  height: clamp(85px, 8vw, 110px);
-  font-size: clamp(12px, 1vw, 14px);
+  width: 110px;
+  height: 110px;
   cursor: pointer;
 }
 
