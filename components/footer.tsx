@@ -61,6 +61,15 @@ export default function Footer() {
                   sparkleinn33@gmail.com
                 </a>
               </li>
+              <li className='flex items-center gap-3 text-sm text-gray-600'>
+                <Mail size={16} />
+                <a
+                  href='mailto:info@sparekleinn.com'
+                  className='hover:text-gray-900 transition'
+                >
+                  info@sparekleinn.com
+                </a>
+              </li>
             </ul>
           </div>
 

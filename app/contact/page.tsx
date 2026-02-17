@@ -100,6 +100,12 @@ export default function ContactPage() {
                     className='text-gray-700 text-[21px] !font-[300] leading-relaxed mb-8 hover:text-gold-600 transition'
                   >
                     sparkleinn33@gmail.com
+                  </a><br/>
+                  <a
+                    href='mailto:info@sparekleinn.com'
+                    className='text-gray-700 text-[21px] !font-[300] leading-relaxed mb-8 hover:text-gold-600 transition'
+                  >
+                    info@sparekleinn.com
                   </a>
                 </div>
 
