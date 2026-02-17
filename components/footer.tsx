@@ -116,7 +116,7 @@ export default function Footer() {
               target='_blank'
               className='text-gray-300 hover:text-white underline'
             >
-              Repute
+              repute
             </a>
             .
           </p>

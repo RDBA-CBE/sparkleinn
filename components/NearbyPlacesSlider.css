@@ -1,44 +1,46 @@
-.nearby-wrapper {
-  display: flex;
-  align-items: center;
-  padding: 80px 60px;
-  background: #fff6db;
-}
-
-/* LEFT COLUMN */
+/* --------------------- */
+/* WRAPPER */
+/* --------------------- */
 .nearby-left {
   width: 280px;
   min-width: 280px;
-  margin-right: 40px;
 }
 
 .label {
   color: #c46016;
+  font-size: clamp(13px, 1vw, 15px);
+  letter-spacing: 0.08em;
 }
 
 .nearby-left h2 {
   line-height: 1.15;
   margin: 16px 0 20px;
+  font-size: clamp(28px, 2.8vw, 44px);
 }
 
 .nearby-left p {
   color: #666;
   line-height: 1.7;
+  font-size: clamp(14px, 1.1vw, 17px);
   max-width: 240px;
 }
 
+/* BUTTON */
 .explore-btn {
   margin-top: 28px;
   background: #c46016;
   color: #fff;
   border: none;
   border-radius: 50%;
-  width: 110px;
-  height: 110px;
+  width: clamp(85px, 8vw, 110px);
+  height: clamp(85px, 8vw, 110px);
+  font-size: clamp(12px, 1vw, 14px);
   cursor: pointer;
 }
 
+/* --------------------- */
 /* SLIDER AREA */
+/* --------------------- */
 .slider-area {
   position: relative;
   flex: 1;
@@ -48,10 +50,11 @@
 /* SLIDER */
 .slider {
   display: flex;
-  gap: 24px;
+  gap: clamp(12px, 2vw, 24px);
   overflow-x: auto;
   scroll-behavior: smooth;
-  padding: 10px 40px;
+  padding: 10px clamp(8px, 3vw, 40px);
+  scroll-snap-type: x mandatory;
 }
 
 .slider::-webkit-scrollbar {
@@ -60,14 +63,18 @@
 
 /* CARD */
 .card {
-  min-width: 380px;
+  flex: 0 0 380px;
   height: 420px;
   border-radius: 20px;
   overflow: hidden;
   position: relative;
-  flex-shrink: 0;
+  scroll-snap-align: start;
+  transition: transform 0.4s ease;
 }
-.card h3{color: #fff; font-size:30px;}
+
+.card:hover {
+  transform: scale(1.03);
+}
 
 .card img {
   width: 100%;
@@ -75,7 +82,12 @@
   object-fit: cover;
 }
 
-/* TEXT OVERLAY */
+.card h3 {
+  color: #fff;
+  font-size: clamp(20px, 2vw, 30px);
+}
+
+/* OVERLAY */
 .overlay {
   position: absolute;
   bottom: 0;
@@ -83,10 +95,12 @@
   right: 0;
   padding: 24px;
   color: #fff;
-  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.65), transparent);
 }
 
+/* --------------------- */
 /* ARROWS */
+/* --------------------- */
 .arrow {
   position: absolute;
   top: 50%;
@@ -98,7 +112,7 @@
   background: #fff;
   font-size: 22px;
   cursor: pointer;
-  z-index: 5;
+  z-index: 10;
 }
 
 .arrow.left {
@@ -108,42 +122,47 @@
 .arrow.right {
   right: 10px;
 }
+
+/* --------------------- */
+/* TABLET */
+/* --------------------- */
 @media (max-width: 1024px) {
   .nearby-wrapper {
     flex-direction: column;
-    align-items: center;
     text-align: center;
-    padding: 60px 30px;
+    align-items: center;
   }
 
   .nearby-left {
     width: 100%;
     min-width: unset;
-    margin-right: 0;
+    text-align: center;
     margin-bottom: 32px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .nearby-left h2 {
-    font-size: 34px;
   }
 
   .nearby-left p {
     max-width: 520px;
+    margin: 0 auto;
   }
 
   .explore-btn {
-    width: 90px;
-    height: 90px;
+    margin-top: 22px;
   }
 
   .slider-area {
     width: 100%;
   }
+
+  .card {
+    flex: 0 0 calc(50% - 12px);
+    /* 2 cards */
+    height: 360px;
+  }
 }
 
+/* --------------------- */
+/* MOBILE */
+/* --------------------- */
 @media (max-width: 768px) {
   .nearby-wrapper {
     padding: 40px 20px;
@@ -156,30 +175,36 @@
 
   .nearby-left p {
     font-size: 14px;
+    max-width: 90%;
+  }
+
+  .explore-btn {
+    width: 85px;
+    height: 85px;
+    font-size: 12px;
   }
 
   .slider {
-    padding: 10px 0;
+    padding-left: 4px;
+    padding-right: 4px;
   }
 
   .card {
-    min-width: 260px;
+    flex: 0 0 100%;
+    /* 1 card */
     height: 320px;
   }
 
-  /* Swipe only on mobile */
   .arrow {
     display: none;
   }
 }
 
+/* --------------------- */
+/* SMALL MOBILE */
+/* --------------------- */
 @media (max-width: 480px) {
   .nearby-left h2 {
     font-size: 24px;
-  }
-
-  .card {
-    min-width: 240px;
-    height: 300px;
   }
 }
