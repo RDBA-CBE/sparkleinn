@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import Header from '@/components/header';
 import Footer from '@/components/footer';
-import Link from "next/link";
+import Link from 'next/link';
 
 export default function JuniorSuiteRoom() {
   const images = ['/doubleroom.png', '/about-image.jpg', '/doubleroom.png'];
@@ -21,16 +21,15 @@ export default function JuniorSuiteRoom() {
     'Complimentary breakfast',
     'Complimentary bottled water',
     'Room service menu',
-    '24/7 power supply'
+    '24/7 power supply',
   ];
 
   const bathroomFacilities = [
-    
     'Hot & cold running water',
     'Shower',
     'Bath towels & hand towels',
     'Toiletries (soap, shampoo, conditioner)',
-    'Shaving mirror'
+    'Shaving mirror',
   ];
 
   return (
@@ -39,23 +38,21 @@ export default function JuniorSuiteRoom() {
 
       <section className='bg-white w-full'>
         <div className='max-w-7xl mx-auto px-4 py-16'>
-          <nav aria-label="Breadcrumb" className="mb-4">
-            <ol className="flex items-center text-[21px] text-gray-500 gap-2">
+          <nav aria-label='Breadcrumb' className='mb-4'>
+            <ol className='flex items-center text-[21px] text-gray-500 gap-2'>
               <li>
-                <Link href="/" className="hover:text-gray-700 transition">
+                <Link href='/' className='hover:text-gray-700 transition'>
                   Home
                 </Link>
               </li>
               <li>/</li>
               <li>
-                <Link href="/rooms" className="hover:text-gray-700 transition">
+                <Link href='/rooms' className='hover:text-gray-700 transition'>
                   Rooms
                 </Link>
               </li>
               <li>/</li>
-              <li className="text-gold-600 font-medium">
-                Junior Suite Room
-              </li>
+              <li className='text-gold-600 font-medium'>Junior Suite Room</li>
             </ol>
           </nav>
 
@@ -94,7 +91,7 @@ export default function JuniorSuiteRoom() {
               <h1 className='text-4xl font-serif font-bold'>
                 Junior Suite Room
               </h1>
- {/* <div className="flex flex-wrap gap-4 mt-4">
+              {/* <div className="flex flex-wrap gap-4 mt-4">
                 {[
                   "/rooms/adult.svg",
                   "/rooms/child.svg",
@@ -116,7 +113,7 @@ export default function JuniorSuiteRoom() {
                 <strong>Tariff: ₹3299 + Taxes | Complimentary breakfast</strong>
               </p>
 
-              <p className='text-gray-700'>
+              <p className='text-gray-700 mb-4'>
                 Spacious and thoughtfully designed, the Junior Suite Room
                 accommodates up to four guests. Ideal for small families or
                 couples seeking added luxury, this room combines comfort,
@@ -127,7 +124,7 @@ export default function JuniorSuiteRoom() {
                 BOOK NOW
               </button> */}
 
-             <div className='border-t pt-6 space-y-4'>
+              <div className='py-1 space-y-4'>
                 {/* Room Facilities */}
                 <div className='border rounded-lg'>
                   <button
@@ -139,7 +136,7 @@ export default function JuniorSuiteRoom() {
                   </button>
 
                   {open === 'room' && (
-                    <ul className="grid grid-cols-1 lg:grid-cols-1 gap-1 px-4 pb-4">
+                    <ul className='grid grid-cols-1 lg:grid-cols-1 gap-1 px-4 pb-4'>
                       {roomFacilities.map((item) => (
                         <li key={item} className='flex items-center list-text'>
                           <span className='text-gold-600 text-xl mr-3'>✓</span>
@@ -172,6 +169,16 @@ export default function JuniorSuiteRoom() {
                   )}
                 </div>
               </div>
+              <a
+                href='tel:+914562274233'
+                className='inline-flex items-center justify-center gap-2
+             px-4 pt-3 pb-2 rounded-xl
+             bg-[#c46016] text-[#FFFFFF]
+             text-[18px] font-medium
+             hover:bg-[#b3862f] transition'
+              >
+                Book Now
+              </a>
             </div>
           </div>
         </div>

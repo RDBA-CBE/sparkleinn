@@ -96,10 +96,10 @@ export default function ContactPage() {
                     Email
                   </h5>
                   <a
-                    href='mailto:sparkleinn35@gmail.com'
+                    href='mailto:sparkleinn33@gmail.com'
                     className='text-gray-700 text-[21px] !font-[300] leading-relaxed mb-8 hover:text-gold-600 transition'
                   >
-                    sparkleinn35@gmail.com
+                    sparkleinn33@gmail.com
                   </a>
                 </div>
 

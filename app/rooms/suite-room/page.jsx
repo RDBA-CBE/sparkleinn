@@ -113,7 +113,7 @@ export default function SuiteRoom() {
                   </div>
                 ))}
               </div> */}
-              <p className='text-gray-700'>
+              <p className='text-gray-700 mb-4'>
                 The Suite Room is the most premium category at Sparkle Inn,
                 offering expansive space, refined decor and superior amenities.
                 Perfect for guests seeking a luxurious and relaxing stay, it
@@ -124,7 +124,7 @@ export default function SuiteRoom() {
                 BOOK NOW
               </button> */}
 
-              <div className='border-t pt-6 space-y-4'>
+              <div className='py-1 space-y-4'>
                 {/* Room Facilities */}
                 <div className='border rounded-lg'>
                   <button
@@ -169,6 +169,16 @@ export default function SuiteRoom() {
                   )}
                 </div>
               </div>
+              <a
+                href='tel:+914562274233'
+                className='inline-flex items-center justify-center gap-2
+             px-4 pt-3 pb-2 rounded-xl
+             bg-[#c46016] text-[#FFFFFF]
+             text-[18px] font-medium
+             hover:bg-[#b3862f] transition'
+              >
+                Book Now
+              </a>
             </div>
           </div>
         </div>
