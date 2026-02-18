@@ -75,7 +75,7 @@ export default function TestimonialsSection() {
           <ChevronLeft
             strokeWidth={0.6}
             className="w-10 h-10 sm:w-12 sm:h-12 md:w-16 md:h-16 lg:w-24 lg:h-24 
-             text-gray-700 opacity-70 hover:opacity-100 transition"
+             text-gray-700 opacity-70 hover:opacity-100 transition cursor-pointer"
           />
         </button>
 
@@ -127,7 +127,7 @@ export default function TestimonialsSection() {
           <ChevronRight
             strokeWidth={0.6}
             className="w-10 h-10 sm:w-12 sm:h-12 md:w-16 md:h-16 lg:w-24 lg:h-24 
-             text-gray-700 opacity-70 hover:opacity-100 transition"
+             text-gray-700 opacity-70 hover:opacity-100 transition cursor-pointer"
           />
         </button>
       </div>
