@@ -9,26 +9,32 @@ import { Star } from "lucide-react";
 const testimonials = [
   {
     id: 1,
-    text: "Nice clean and very pleasant hotel with centralised A.c for rooms, for a reasonable price, best hotel for families , ample space for car parking and their is play area for kids also...I liked it...",
-    author: "Shyam Kumar",
+    text: "Stayed at Sparkle Inn recently and had a wonderful experience. The rooms were spacious and clean, and the staff was very welcoming. Great location close to the bus stand, which made travelling easy. Highly recommended for families and business travellers alike.",
+    author: "Rahul Sharma",
     rating: 5,
   },
   {
     id: 2,
-    text: "Such a nice & Cozy place in Sivakasi.Wonderful property, had nice sleep.Buffet Breakfast spread was very good.",
-    author: "Raj Fish Aquarium ",
-    rating: 5,
+    text: "Nice hotel with comfortable rooms and complimentary high-speed Wi-Fi. Check-in was smooth, and the 24-hour room service was really helpful. Would like to see some variety in breakfast, but overall a good stay.",
+    author: "Priya Menon",
+    rating: 4,
   },
   {
     id: 3,
-    text: "Good, clean, comfortable stay in sivakasi with sumptuous food located in close proximity to sivakasi bus stand. Strongly recommend",
-    author: "Aadhavan Numero Uno",
+    text: "Very pleasant stay at Sparkle Inn. The ambience is calm and perfect for relaxing after a long day of travel. The staff were attentive and polite. Close to local attractions and easy to get around from here. Would stay again.",
+    author: "Ankit Verma",
     rating: 4,
   },
   {
     id: 4,
-    text: "siting second time. Clean rooms, prime location, typical South Tamil Nadu breakfast, fair service. They need update phone number in website.. I found it difficult to contact them.",
-    author: "Venkat Subramani",
+    text: "Good hotel for the price. Rooms are modern and comfortable with all basic amenities. Loved the complimentary Wi-Fi and AC. The location near the bus stop made it convenient for us to explore Sivakasi.",
+    author: "Sneha Rao",
+    rating: 5,
+  },
+  {
+    id: 5,
+    text: "Excellent hospitality and very helpful staff. Spacious rooms with cozy beds made our stay memorable. Great choice if you are visiting for business or a short break. Will definitely recommend to friends and family.",
+    author: "Vivek Gupta",
     rating: 5,
   },
 ];
