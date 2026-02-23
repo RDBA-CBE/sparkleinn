@@ -149,17 +149,18 @@
   body {
     @apply bg-background text-foreground;
     overflow-x: hidden;
-     font-family: var(--font-josefin), sans-serif;
+    font-family: var(--font-josefin), sans-serif;
   }
+
   p {
-  font-family: "Josefin Sans", sans-serif;
+    font-family: "Josefin Sans", sans-serif;
 
   }
 
   a {
-  font-family: "Josefin Sans", sans-serif;
+    font-family: "Josefin Sans", sans-serif;
     /* letter-spacing: 0.25em; */
-}
+  }
 
 
 }
@@ -225,10 +226,10 @@ p {
 } */
 
 .header a {
-    font-size: 14px;
-    font-weight: 700;
-    letter-spacing: .25em;
-    text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .25em;
+  text-transform: uppercase;
 }
 
 
@@ -252,7 +253,7 @@ p {
 
 
 h1 {
-  font-family:   "Cormorant", serif;
+  font-family: "Cormorant", serif;
   font-optical-sizing: auto;
   font-weight: 500;
 }
@@ -290,17 +291,17 @@ h4 {
 }
 
 h5 {
-  font-family:"Cormorant", serif ;
+  font-family: "Cormorant", serif;
   font-optical-sizing: auto;
 }
 
 h6 {
-  font-family:"Cormorant", serif ;
+  font-family: "Cormorant", serif;
   font-optical-sizing: auto;
 }
 
 .footer h4 {
-  font-family:"Cormorant", serif ;
+  font-family: "Cormorant", serif;
   color: #1a202c;
   font-size: 25px;
   margin: 10px 0px !important;
@@ -348,13 +349,16 @@ h6 {
 
 .hero-thin {
   font-family: 'Montserrat', sans-serif;
-  font-weight: 300; /* font-light */
+  font-weight: 300;
+  /* font-light */
   text-align: center;
   color: #ffffff;
-  text-wrap: pretty; /* same as text-pretty */
-  text-shadow: 0 10px 15px rgba(0, 0, 0, 0.3); /* drop-shadow-lg */
+  text-wrap: pretty;
+  /* same as text-pretty */
+  text-shadow: 0 10px 15px rgba(0, 0, 0, 0.3);
+  /* drop-shadow-lg */
 
-  line-height: 1.2;
+  line-height: 0.9;
   letter-spacing: 0;
   z-index: 5;
 }
@@ -401,13 +405,15 @@ h6 {
   text-align: center;
   /* line-height: 60px; */
   letter-spacing: 0px;
-  font-weight: 500 !important;
+  font-weight: 300 !important;
   font-size: 75px;
   backdrop-filter: none;
   filter: none;
   transform-origin: 50% 50%;
   opacity: 1;
   transform: translate(0px, 0px);
+  margin-bottom: 2%;
+  margin-top: 1%;
 }
 
 
@@ -507,20 +513,22 @@ h6 {
 /* 📱 Mobile: move slightly down */
 @media (max-width: 640px) {
   .hero-arrow {
-    top: 58%;   /* move slightly down */
+    top: 58%;
+    /* move slightly down */
   }
 
   .hero-icon {
     width: 50px;
     height: 50px;
   }
-  .hero-arrow-left {
-  left: -15px;
-}
 
-.hero-arrow-right {
-  right: -15px;
-}
+  .hero-arrow-left {
+    left: -15px;
+  }
+
+  .hero-arrow-right {
+    right: -15px;
+  }
 }
 
 
@@ -548,7 +556,7 @@ h6 {
 } */
 .list-text {
   color: #4d4d4d;
-  font-family:  var(--font-josefin), sans-serif;
+  font-family: var(--font-josefin), sans-serif;
   font-size: 18px;
   line-height: 31px;
   font-weight: 400 !important;
@@ -585,7 +593,8 @@ h6 {
 
 
 .amenity-text {
-  color: #ffffff; /* white */
+  color: #ffffff;
+  /* white */
   font-size: 22px;
   line-height: 1.6;
   align-items: center;
@@ -596,10 +605,11 @@ h6 {
 .amenities-title {
   color: #ffffff;
   text-align: center;
-  font-size:42px !important;
+  font-size: 42px !important;
   font-weight: 400 !important;
   margin-bottom: 4rem;
-  font-family:"Cormorant", serif !important; ;
+  font-family: "Cormorant", serif !important;
+  ;
 }
 
 .amenities-title-1 {
@@ -607,7 +617,7 @@ h6 {
   text-align: center;
   font-size: 42px !important;
   font-weight: 400;
-  font-family:"Cormorant", serif  !important;
+  font-family: "Cormorant", serif !important;
 }
 
 @keyframes cardReveal {
@@ -615,6 +625,7 @@ h6 {
     opacity: 0;
     transform: translateY(18px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -625,6 +636,6 @@ h6 {
   animation: cardReveal 0.6s ease-out both;
 }
 
-.footer-text-copy{
+.footer-text-copy {
   color: #fff;
 }

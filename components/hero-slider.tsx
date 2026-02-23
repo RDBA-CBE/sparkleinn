@@ -1,28 +1,28 @@
-"use client";
+'use client';
 
-import { useState, useEffect } from "react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { useState, useEffect } from 'react';
+import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 const slides = [
   {
-    image: "/homepage/banner1.webp",
-    title: "ELEVATE",
-    subtitle: "Refined comfort, effortless stays.",
+    image: '/homepage/banner1.webp',
+    title: 'ELEVATE',
+    subtitle: 'Refined comfort, effortless stays.',
   },
   {
-    image: "/homepage/banner2.webp",
-    title: "SERENITY",
-    subtitle: "Where comfort meets calm.",
+    image: '/homepage/banner2.webp',
+    title: 'SERENITY',
+    subtitle: 'Where comfort meets calm.',
   },
   {
-    image: "/homepage/banner3.webp",
-    title: "INDULGE",
-    subtitle: "Premium comfort for every stay.",
+    image: '/homepage/banner3.webp',
+    title: 'INDULGE',
+    subtitle: 'Premium comfort for every stay.',
   },
   {
-    image: "/homepage/banner4.webp",
-    title: "SPARKLE",
-    subtitle: "Stay that shines.",
+    image: '/homepage/banner4.webp',
+    title: 'SPARKLE',
+    subtitle: 'Stay that shines.',
   },
 ];
 
@@ -56,32 +56,37 @@ export default function HeroSlider() {
   };
 
   return (
-    <section className="relative h-[450px] sm:h-[550px] md:h-[700px] overflow-hidden bg-gray-900">
+    <section className='relative h-[300px] sm:h-[300px] md:h-[500px] lg:h-[760px] overflow-hidden bg-gray-900'>
       {/* Slides */}
       {slides.map((slide, index) => (
         <div
           key={index}
           className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
-            index === currentSlide ? "opacity-100 z-10" : "opacity-0 z-0"
+            index === currentSlide ? 'opacity-100 z-10' : 'opacity-0 z-0'
           }`}
         >
           {/* Background Image */}
           <div
-            className="absolute inset-0 bg-cover bg-center opacity-60 z-10"
+            className='absolute inset-0 bg-cover bg-center  z-10'
             style={{
               backgroundImage: `url(${slide.image})`,
             }}
           >
             {/* Overlay */}
-            <div className="absolute inset-0 bg-black/10"></div>
+            {/* <div className="absolute inset-0 bg-black/10"></div> */}
           </div>
 
           {/* Content */}
-          <div className="relative z-10 h-full flex flex-col items-center justify-center px-4">
-            <div className="absolute block pointer-events-auto left-[608px] top-[230px] z-10 visibility-visible perspective-[601px]"></div>
+          <div className='relative z-10 h-full flex flex-col items-center justify-end px-4'>
+            <div className='absolute block pointer-events-auto left-[608px] top-[230px] z-10 visibility-visible perspective-[601px]'></div>
 
-            <h1 className="hero-thin">{slide.title}</h1>
-            <p className="mt-4 text-center text-sm sm:text-base md:text-lg text-gray-100 drop-shadow-md banner-subtitle">
+            <h1 className='hero-thin' style={{ background: 'rgb(0,0,0, 0.3)' }}>
+              {slide.title}
+            </h1>
+            <p
+              className='text-center text-sm sm:text-base md:text-lg text-gray-100 drop-shadow-md banner-subtitle'
+              style={{ background: 'rgb(0,0,0, 0.3)' }}
+            >
               {slide.subtitle}
             </p>
           </div>
@@ -89,12 +94,12 @@ export default function HeroSlider() {
       ))}
 
       {/* Navigation Arrows */}
-      <button onClick={prevSlide} className="hero-arrow hero-arrow-left">
-        <ChevronLeft className="hero-icon" strokeWidth={0.5} />
+      <button onClick={prevSlide} className='hero-arrow hero-arrow-left'>
+        <ChevronLeft className='hero-icon' strokeWidth={0.5} />
       </button>
 
-      <button onClick={nextSlide} className="hero-arrow hero-arrow-right">
-        <ChevronRight className="hero-icon" strokeWidth={0.5} />
+      <button onClick={nextSlide} className='hero-arrow hero-arrow-right'>
+        <ChevronRight className='hero-icon' strokeWidth={0.5} />
       </button>
 
       {/* Dot Indicators */}
