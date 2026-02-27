@@ -639,3 +639,77 @@ h6 {
 .footer-text-copy {
   color: #fff;
 }
+
+/* Form*/
+.form-title {
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 25px;
+  color: #1c1c1c;
+  font-family: Josefin Sans, sans-serif !important;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-size: 15px;
+  background: #ffffff;
+  box-sizing: border-box;
+  outline: none;
+  transition: all 0.3s ease;
+  font-family: Josefin Sans, sans-serif !important;
+}
+
+.form-group textarea {
+  height: 120px;
+  /* reduce size */
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #c96c1a;
+  box-shadow: 0 0 0 2px rgba(201, 108, 26, 0.1);
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: none;
+}
+
+.btn-orange {
+  width: 100%;
+  background-color: #c46010;
+  color: #fff;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-family: Josefin Sans, sans-serif !important;
+}
+
+.btn-orange:hover {
+  background-color: #a94f0b;
+}
+
+.wpcf7-response-output {
+
+  font-size: 14px;
+}
+
+.wpcf7 form .wpcf7-response-output {
+  margin: 0em 0.5em 1em;
+}
+
+[type=submit]:focus {
+  background-color: #a94f0b;
+}
