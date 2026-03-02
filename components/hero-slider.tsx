@@ -77,10 +77,10 @@ export default function HeroSlider() {
           </div>
 
           {/* Content */}
-          <div className='relative z-10 h-full flex flex-col items-center justify-end px-4'>
+          <div className='relative z-10 h-full flex flex-col items-end justify-end px-4'>
             <div className='absolute block pointer-events-auto left-[608px] top-[230px] z-10 visibility-visible perspective-[601px]'></div>
 
-            <h1 className='hero-thin' style={{ background: 'rgb(0,0,0, 0.3)' }}>
+            <h1 className='hero-thin text-center' style={{ background: 'rgb(0,0,0, 0.3)', textAlign: 'center' }}>
               {slide.title}
             </h1>
             <p
