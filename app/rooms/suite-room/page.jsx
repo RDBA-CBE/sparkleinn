@@ -90,7 +90,7 @@ export default function SuiteRoom() {
 
             {/* RIGHT */}
             <div className='space-y-6 md:sticky md:top-24'>
-              <h1 className='text-4xl  font-bold'>Suite Room</h1>
+             <h1 className='font-bold mb-6'>Suite Room</h1>
 
               <p className='text-gold-600 text-[17px] font-[600]'>
                 <strong>Tariff: ₹3699 + Taxes | Complimentary breakfast</strong>

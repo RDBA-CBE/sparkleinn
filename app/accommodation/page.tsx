@@ -15,16 +15,14 @@ export default function AccommodationPage() {
       {/* Hero */}
       <section className='mt-12pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-8 lg:pb-12'>
         <div className='max-w-6xl mx-auto mb-12 px-4'>
-          <h1 className='text-4xl md:text-5xl  font-bold text-center mb-10'>
-            Accommodation
-          </h1>
+          <h1 className='font-bold text-center mb-6'>Accommodation</h1>
 
           <p className='text-gray-700 text-center max-w-3xl mx-auto leading-relaxed mb-16'>
-            Sparkle Inn is a trusted business hotel in Sivakasi, that offers a
-            perfect balance of luxury, comfort and affordability. Ideal for
-            business travellers, families and pilgrims, the hotel delivers warm
-            service and contemporary amenities to ensure every stay is smooth,
-            relaxing and memorable.
+            Each room at Sparkle Inn features soothing interiors, ergonomic
+            layouts and modern amenities to support both short stays and
+            extended visits. Whether travelling solo, as a couple or with
+            family, our rooms offer the right balance of comfort and
+            convenience.
           </p>
         </div>
 
@@ -38,7 +36,7 @@ export default function AccommodationPage() {
           <div className='absolute inset-0 bg-gradient-to-b from-black/50 via-black/70 to-black/30'></div>
 
           <div className='relative max-w-6xl mx-auto px-4'>
-            <h2 className='amenities-title text-3xl md:text-4xl text-center text-white mb-16'>
+            <h2 className='amenities-title text-center text-white mb-16'>
               Room Features & Amenities
             </h2>
 
@@ -110,7 +108,7 @@ export default function AccommodationPage() {
         {/* Booking Information Panel */}
         <div className='bg-white mx-auto px-4 sm:px-6 lg:px-8 pt-20'>
           <div className='max-w-6xl mx-auto bg-cream rounded-2xl shadow-xl p-10 border-l-4 border-gold-600'>
-            <h2 className='text-3xl  font-bold text-gray-900 mb-6'>
+            <h2 className='font-bold mb-6'>
               {' '}
               Booking Information{' '}
             </h2>

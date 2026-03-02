@@ -89,7 +89,7 @@ export default function GallerySection() {
                 : 'opacity-0'
             }`}
           >
-            <h2 className='text-3xl sm:text-4xl md:text-5xl text-gray-900 mb-4 !mt-0'>
+            <h2 className='font-bold mb-4 !mt-0'>
               Stay that Boosts Productivity
             </h2>
             <p className='mx-auto text-sm sm:text-base text-gray-600 leading-relaxed'>
@@ -135,7 +135,7 @@ export default function GallerySection() {
                 </button>
 
                 <div className='flex-1 text-center'>
-                  <h3 className='text-xl sm:text-2xl md:text-3xl text-gray-900 mb-2'>
+                  <h3 className='font-bold mb-2'>
                     {current?.title}
                   </h3>
                   <p className='text-xs sm:text-sm text-gray-600'>
@@ -243,7 +243,7 @@ export default function GallerySection() {
         >
           <div className='flex items-center justify-between '>
             <div className='flex-1 text-center'>
-              <h3 className='text-xl sm:text-2xl md:text-3xl text-gray-900 mb-2'>
+              <h3 className='font-bold mb-2'>
                 {current.title}
               </h3>
               <p className='text-xs sm:text-sm text-gray-600'>

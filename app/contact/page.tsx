@@ -69,7 +69,7 @@ export default function ContactPage() {
         {/* <div className="absolute -top-24 -right-24 w-96 h-96 bg-gold-500/20 rounded-full blur-3xl"></div>
         <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl"></div> */}
         <div className='text-center mb-16'>
-          <h1 className='text-4xl md:text-5xl font-bold mb-4'>Contact Us</h1>
+          <h1 className='font-bold text-center mb-6'>Contact Us</h1>
         </div>
         <div className='relative bg-white'>
           {/* Heading */}
@@ -79,7 +79,7 @@ export default function ContactPage() {
             <div className='relative bg-[#faf9f5]/80 backdrop-blur rounded-2xl p-10 shadow-xl border border-gray-100'>
               <div className='absolute left-0 top-10 bottom-10 w-1 bg-gold-600 rounded-full'></div>
 
-              <h3 className='text-2xl font-bold text-gray-900 mb-6'>
+              <h3 className='font-bold mb-6'>
                 We’d love to hear from you.
               </h3>
 
@@ -141,7 +141,7 @@ export default function ContactPage() {
 
             {/* RIGHT FORM */}
             <div className='bg-custom-light rounded-2xl p-10 shadow-xl border border-gray-100'>
-              <h3 className='text-2xl font-bold text-gray-900 mb-8'>
+              <h3 className='font-bold mb-8'>
                 Send us a message
               </h3>
 

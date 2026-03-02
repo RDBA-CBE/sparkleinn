@@ -88,7 +88,7 @@ export default function DeluxeRoom() {
 
             {/* RIGHT */}
             <div className='space-y-6 md:sticky md:top-24'>
-              <h1 className='text-4xl font-serif font-bold'>Deluxe Room</h1>
+              <h1 className='font-bold mb-6'>Deluxe Room</h1>
 
               <p className='text-gold-600 text-[17px]'>
                 <strong>Tariff: ₹2999 + Taxes | Complimentary breakfast</strong>

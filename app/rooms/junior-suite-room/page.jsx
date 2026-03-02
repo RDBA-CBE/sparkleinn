@@ -88,7 +88,7 @@ export default function JuniorSuiteRoom() {
 
             {/* RIGHT */}
             <div className='space-y-6 md:sticky md:top-24'>
-              <h1 className='text-4xl font-serif font-bold'>
+              <h1 className='font-bold  mb-6'>
                 Junior Suite Room
               </h1>
               {/* <div className="flex flex-wrap gap-4 mt-4">

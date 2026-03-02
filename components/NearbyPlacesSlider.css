@@ -88,6 +88,7 @@
 .card h3 {
   color: #fff;
   font-size: clamp(20px, 2vw, 30px);
+  line-height: 32px;
 }
 
 /* OVERLAY */

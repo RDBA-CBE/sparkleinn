@@ -78,7 +78,7 @@ export default function RoomBookingSection() {
                 : "opacity-0"
             }`}
           >
-            <h2 className="text-4xl sm:text-5xl md:text-6xl text-gray-900 leading-tight text-pretty">
+            <h2 className="font-bold mb-4 leading-tight text-pretty">
               Experience Ultimate Comfort in the Heart of the City
             </h2>
           </div>
@@ -165,7 +165,7 @@ export default function RoomBookingSection() {
                     </div>
                   </div>
                   <Link href={`/rooms/${getRoomSlug(room.slug)}`}>
-                    <h3 className="text-2xl  text-gray-900">{room.name}</h3>
+                    <h3 className="font-bold">{room.name}</h3>
                   </Link>
 
                   <p className="text-sm text-gray-600 mb-2">

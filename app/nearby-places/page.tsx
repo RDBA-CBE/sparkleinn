@@ -124,7 +124,7 @@ export default function AboutPage() {
      <section className="w-full mt-12pb-6 sm:pt-14 sm:pb-8 md:pt-16 md:pb-10 lg:pt-8 lg:pb-12">
         {/* Page Intro */}
         <div className="max-w-6xl mx-auto px-4 text-center mb-12 md:mb-20">
-          <h1 className="text-3xl md:text-5xl  font-bold mb-6 md:mb-10">
+          <h1 className='font-bold text-center mb-6'>
             Places to visit near Sivakasi
           </h1>
 
@@ -140,7 +140,7 @@ export default function AboutPage() {
     <div className="bg-custom-light p-6 md:p-10 rounded-2xl shadow-lg">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-center">
         <div>
-          <h2 className="text-2xl md:text-3xl font-bold mb-2">
+          <h2 className="font-bold mb-2">
             Thiruthangal Nindra Narayana Perumal Temple
           </h2>
           <p className="text-gray-600 mb-3">6.1 Kms from Sivakasi</p>
@@ -181,7 +181,7 @@ export default function AboutPage() {
         </div>
 
         <div className="md:order-2 order-1">
-          <h2 className="text-2xl md:text-3xl font-bold mb-2">
+          <h2 className="font-bold mb-2">
             Vembakottai Dam
           </h2>
           <p className="text-gray-600 mb-3">20 Kms from Sivakasi</p>
@@ -206,7 +206,7 @@ export default function AboutPage() {
     <div className="bg-custom-light p-6 md:p-10 rounded-2xl shadow-lg">
       <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-center">
         <div>
-          <h2 className="text-2xl md:text-3xl font-bold mb-2">
+          <h2 className="font-bold mb-2">
             Srivilliputhur Andal Temple
           </h2>
           <p className="text-gray-600 mb-3">22 Kms from Sivakasi</p>
@@ -247,7 +247,7 @@ export default function AboutPage() {
         </div>
 
         <div className="md:order-2 order-1">
-          <h2 className="text-2xl md:text-3xl font-bold mb-2">
+          <h2 className="font-bold mb-2">
             Shenbaga Thoppu Grizzled Squirrel Sanctuary
           </h2>
           <p className="text-gray-600 mb-3">22.5 Kms from Sivakasi</p>
@@ -272,7 +272,7 @@ export default function AboutPage() {
 <div className="bg-custom-light p-6 md:p-10 rounded-2xl shadow-lg">
   <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 items-center">
     <div>
-      <h2 className="text-2xl md:text-3xl font-bold mb-2">
+      <h2 className="font-bold mb-2">
         Ayyanar Falls
       </h2>
       <p className="text-gray-600 mb-3">35.3 Kms from Sivakasi</p>
@@ -312,7 +312,7 @@ export default function AboutPage() {
     </div>
 
     <div className="md:order-2 order-1">
-      <h2 className="text-2xl md:text-3xl font-bold mb-2">
+      <h2 className="font-bold mb-2">
         Kullur Sandhai Reservoir
       </h2>
       <p className="text-gray-600 mb-3">Approx. 30+ Kms from Sivakasi</p>

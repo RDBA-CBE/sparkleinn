@@ -9,7 +9,7 @@ export default function RoomsPage() {
 
       <section className='w-full pb-6 sm:pt-6 sm:pb-8 md:pt-14 md:pb-8 lg:pt-8 lg:pb-12'>
         <div className='max-w-6xl mx-auto mb-10 px-4'>
-          <h1 className='text-4xl md:text-5xl  font-bold text-center mb-10'>
+          <h1 className='font-bold text-center mb-6'>
             Our Rooms
           </h1>
 
@@ -34,7 +34,7 @@ export default function RoomsPage() {
               <div className='p-6'>
                 <Link href='/rooms/standard-single-room'>
                   {' '}
-                  <h3 className='text-2xl  font-bold mb-2'>Standard Single</h3>
+                  <h3 className='font-bold mb-2'>Standard Single</h3>
                 </Link>
                 <p className='text-sm text-gold-600 font-bold mb-3'>
                   <strong>Tariff: ₹1999 + Taxes</strong>
@@ -76,7 +76,7 @@ export default function RoomsPage() {
 
               <div className='p-6'>
                 <Link href='/rooms/standard-double-room'>
-                  <h3 className='text-2xl  font-bold mb-2'>Standard Double</h3>
+                  <h3 className='font-bold mb-2'>Standard Double</h3>
                 </Link>
                 <p className='text-sm text-gold-600 font-bold mb-3'>
                   <strong>Tariff: ₹2599 + Taxes</strong>
@@ -117,7 +117,7 @@ export default function RoomsPage() {
 
               <div className='p-6'>
                 <Link href='/rooms/deluxe-room'>
-                  <h3 className='text-2xl  font-bold mb-2'>Deluxe Room</h3>
+                  <h3 className='font-bold mb-2'>Deluxe Room</h3>
                 </Link>
                 <p className='text-sm text-gold-600 font-bold mb-3'>
                   <strong>Tariff: ₹2999 + Taxes</strong>
@@ -158,7 +158,7 @@ export default function RoomsPage() {
 
               <div className='p-6'>
                 <Link href='/rooms/junior-suite-room'>
-                  <h3 className='text-2xl  font-bold mb-2'>
+                  <h3 className='font-bold mb-2'>
                     Junior Suite Room
                   </h3>
                 </Link>
@@ -201,7 +201,7 @@ export default function RoomsPage() {
 
               <div className='p-6'>
                 <Link href='/rooms/suite-room'>
-                  <h3 className='text-2xl  font-bold mb-2'>Suite Room</h3>
+                  <h3 className='font-bold mb-2'>Suite Room</h3>
                 </Link>
                 <p className='text-sm text-gold-600 font-bold mb-3'>
                   <strong>Tariff: ₹3699 + Taxes</strong>

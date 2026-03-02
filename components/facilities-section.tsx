@@ -38,7 +38,7 @@ export default function FacilitiesSection() {
               : 'opacity-0'
           }`}
         >
-          <h2 className=' text-3xl sm:text-4xl md:text-5xl text-gray-900 mb-4'>
+          <h2 className='font-bold mb-4'>
             Smooth Stress-free Stays for all Travelers
           </h2>
           <p className='text-sm sm:text-base text-gray-600 max-w-2xl mx-auto'>
@@ -62,7 +62,7 @@ export default function FacilitiesSection() {
 
                 {/* White Box */}
                 <div className='absolute top-1/2 left-0 transform -translate-y-1/2 bg-custom-light px-6 py-4 shadow-md max-w-xs'>
-                  <h3 className='text-xl sm:text-2xl md:text-3xl text-gray-900'>
+                  <h3 className='font-bold'>
                     {facility.title}
                   </h3>
                 </div>

@@ -56,7 +56,7 @@ export default function HeroSlider() {
   };
 
   return (
-    <section className='relative h-[300px] sm:h-[300px] md:h-[500px] lg:h-[760px] overflow-hidden bg-gray-900'>
+    <section className='relative h-[240px] sm:h-[240px] md:h-[440px] lg:h-[600px] overflow-hidden bg-gray-900'>
       {/* Slides */}
       {slides.map((slide, index) => (
         <div
