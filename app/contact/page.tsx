@@ -2,6 +2,7 @@
 
 import Header from '@/components/header';
 import Footer from '@/components/footer';
+import { motion } from 'framer-motion';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -74,55 +75,91 @@ export default function ContactPage() {
         <div className='relative bg-white'>
           {/* Heading */}
 
-          <div className=' grid grid-cols-1 py-20 mx-auto px-4 max-w-7xl lg:grid-cols-2 gap-16 items-stretch'>
+          <div className='grid grid-cols-1 py-20 mx-auto px-4 max-w-7xl lg:grid-cols-2 gap-16 items-stretch'>
             {/* LEFT INFO */}
-            <div className='relative bg-[#faf9f5]/80 backdrop-blur rounded-2xl p-10 shadow-xl border border-gray-100'>
+            <motion.div
+              initial={{ opacity: 0, x: -70 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+              whileHover={{ y: -5 }}
+              className='relative bg-[#faf9f5]/80 backdrop-blur rounded-2xl p-10 shadow-xl border border-gray-100'
+            >
               <div className='absolute left-0 top-10 bottom-10 w-1 bg-gold-600 rounded-full'></div>
 
-              <h3 className='font-bold mb-6'>
+              <motion.h3
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2, duration: 0.6 }}
+                viewport={{ once: true }}
+                className='font-bold mb-6'
+              >
                 We’d love to hear from you.
-              </h3>
+              </motion.h3>
 
-              <p className='text-gray-700 leading-relaxed mb-8'>
+              <motion.p
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.3, duration: 0.6 }}
+                viewport={{ once: true }}
+                className='text-gray-700 leading-relaxed mb-8'
+              >
                 At Sparkle Inn, we focus on delivering a smooth, comfortable and
                 memorable experience. For directions, reservations or special
-                requests, simply get in touch, we’re here to ensure your stay is
-                comfortable, convenient and unforgettable
-              </p>
+                requests, simply get in touch — we’re here to ensure your stay
+                is comfortable, convenient and unforgettable.
+              </motion.p>
 
               <div className='space-y-6'>
-                <div>
+                {/* EMAIL */}
+                <motion.div
+                  initial={{ opacity: 0, y: 40 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.4, duration: 0.6 }}
+                  viewport={{ once: true }}
+                >
                   <h5 className='text-2xl font-bold text-gray-900 mb-2'>
                     Email
                   </h5>
                   <a
                     href='mailto:sparkleinn33@gmail.com'
-                    className='text-gray-700 text-[21px] !font-[300] leading-relaxed mb-8 hover:text-gold-600 transition'
+                    className='block text-gray-700 text-[21px] !font-[300] hover:text-gold-600 transition'
                   >
                     sparkleinn33@gmail.com
                   </a>
-                  <br />
                   <a
                     href='mailto:info@sparekleinn.com'
-                    className='text-gray-700 text-[21px] !font-[300] leading-relaxed mb-8 hover:text-gold-600 transition'
+                    className='block text-gray-700 text-[21px] !font-[300] hover:text-gold-600 transition'
                   >
                     info@sparekleinn.com
                   </a>
-                </div>
+                </motion.div>
 
-                <div>
+                {/* PHONE */}
+                <motion.div
+                  initial={{ opacity: 0, y: 40 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.55, duration: 0.6 }}
+                  viewport={{ once: true }}
+                >
                   <h5 className='text-2xl font-bold text-gray-900 mb-2'>
                     Phone
                   </h5>
                   <a
                     href='tel:+914562274233'
-                    className='text-gray-700 text-[21px] !font-[300] leading-relaxed mb-8 hover:text-gold-600 transition'
+                    className='text-gray-700 text-[21px] !font-[300] hover:text-gold-600 transition'
                   >
                     04562 274 233
                   </a>
-                </div>
+                </motion.div>
 
-                <div>
+                {/* ADDRESS */}
+                <motion.div
+                  initial={{ opacity: 0, y: 40 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.7, duration: 0.6 }}
+                  viewport={{ once: true }}
+                >
                   <h5 className='text-2xl font-bold text-gray-900 mb-2'>
                     Address
                   </h5>
@@ -130,20 +167,33 @@ export default function ContactPage() {
                     href='https://www.google.com/maps/search/?api=1&query=100+Sattur+Rd+near+Bus+Stand+Kaliappa+Nagar+Sivakasi+Tamil+Nadu+626123'
                     target='_blank'
                     rel='noopener noreferrer'
-                    className='text-gray-700 !font-[300] leading-relaxed mb-8 text-[21px] hover:text-gold-600 transition'
+                    className='text-gray-700 text-[21px] !font-[300] hover:text-gold-600 transition'
                   >
                     100, Sattur Rd, near Bus Stand, Kaliappa Nagar, Sivakasi,
                     Tamil Nadu 626123
                   </a>
-                </div>
+                </motion.div>
               </div>
-            </div>
+            </motion.div>
 
             {/* RIGHT FORM */}
-            <div className='bg-custom-light rounded-2xl p-10 shadow-xl border border-gray-100'>
-              <h3 className='font-bold mb-8'>
+            <motion.div
+              initial={{ opacity: 0, x: 70 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.8 }}
+              viewport={{ once: true }}
+              whileHover={{ y: -5 }}
+              className='bg-custom-light rounded-2xl p-10 shadow-xl border border-gray-100'
+            >
+              <motion.h3
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ delay: 0.2, duration: 0.6 }}
+                viewport={{ once: true }}
+                className='font-bold mb-8'
+              >
                 Send us a message
-              </h3>
+              </motion.h3>
 
               <div className='w-full'>
                 <iframe
@@ -153,7 +203,7 @@ export default function ContactPage() {
                   loading='lazy'
                 />
               </div>
-            </div>
+            </motion.div>
           </div>
           <div className='w-full mt-6 contact-form'>
             <iframe
