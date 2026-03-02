@@ -70,7 +70,7 @@ export default function TestimonialsSection() {
         {/* Left Arrow */}
         <button
           onClick={handlePrev}
-          className="absolute left-0 top-1/3 -translate-y-1/2"
+          className="absolute -left-3 md:left-0  top-1/3 -translate-y-1/2"
         >
           <ChevronLeft
             strokeWidth={0.6}
@@ -122,7 +122,7 @@ export default function TestimonialsSection() {
         {/* Right Arrow */}
         <button
           onClick={handleNext}
-          className="absolute right-0 top-1/3 -translate-y-1/2"
+          className="absolute -right-2 sm:-right-3 md:right-0  top-1/3 -translate-y-1/2"
         >
           <ChevronRight
             strokeWidth={0.6}
