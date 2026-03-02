@@ -207,8 +207,8 @@ p {
 /* MOBILE (max 768px) */
 @media (max-width: 768px) {
   h2 {
-    font-size: 32px !important;
-    line-height: 1.2em;
+    font-size: 30px !important;
+    line-height: 35px !important;
   }
 
   h3 {
@@ -366,27 +366,27 @@ h6 {
 
 /* Default (text-3xl ≈ 30px) */
 .hero-thin {
-  font-size: 30px;
+  font-size: 28px;
 }
 
 /* sm:text-4xl (≥640px) */
 @media (min-width: 640px) {
   .hero-thin {
-    font-size: 36px;
+    font-size: 28px;
   }
 }
 
 /* md:text-5xl (≥768px) */
 @media (min-width: 768px) {
   .hero-thin {
-    font-size: 48px;
+    font-size: 38px;
   }
 }
 
 /* lg:text-6xl (≥1024px) */
 @media (min-width: 1024px) {
   .hero-thin {
-    font-size: 60px;
+    font-size: 50px;
   }
 }
 
@@ -439,22 +439,22 @@ h6 {
 /* 🔽 BELOW 680px */
 @media (max-width: 768px) {
   .hero-thin {
-    font-size: 70px;
+    font-size: 38px;
   }
 
   .banner-subtitle {
-    font-size: 30px;
+    font-size: 28px;
     line-height: 40px;
   }
 }
 
 @media (max-width: 430px) {
   .hero-thin {
-    font-size: 40px;
+    font-size: 28px;
   }
 
   .banner-subtitle {
-    font-size: 25px !important;
+    font-size: 25px;
     line-height: 20px;
    
   }
@@ -464,11 +464,11 @@ h6 {
 /* 🔼 ABOVE 680px */
 @media (min-width: 768px) {
   .hero-thin {
-    font-size: 60px;
+    font-size: 38px;;
   }
 
   .banner-subtitle {
-    font-size: 28px;
+    font-size: 25px;
     line-height: 15px;
      padding: 10px 0;
   }
@@ -476,7 +476,7 @@ h6 {
 
 @media (min-width: 1024px) {
   .hero-thin {
-    font-size: 60px;
+    font-size: 50px;
   }
 
   .banner-subtitle {
