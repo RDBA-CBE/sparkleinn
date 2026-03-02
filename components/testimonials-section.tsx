@@ -59,18 +59,18 @@ export default function TestimonialsSection() {
     <section ref={ref} className="w-full bg-white py-12 sm:py-16 md:py-20 px-4">
       {/* Section Header */}
       <h2
-        className={` text-3xl sm:text-4xl md:text-5xl text-gray-900 text-center mb-4 transition-all duration-1000 ${
+        className={` text-gray-900 text-center mb-4 transition-all duration-1000 ${
           isVisible ? "animate-in fade-in slide-in-from-bottom-8" : "opacity-0"
         }`}
       >
         See What Our Guests Say
       </h2>
 
-      <div className="max-w-7xl mx-auto pt-[30px] sm:pt-[45px] md:pt-[60px] text-center relative">
+      <div className="max-w-7xl mx-auto pt-[10px] sm:pt-[10px] md:pt-[20px] text-center relative">
         {/* Left Arrow */}
         <button
           onClick={handlePrev}
-          className="absolute left-0 top-1/2 -translate-y-1/2"
+          className="absolute left-0 top-1/3 -translate-y-1/2"
         >
           <ChevronLeft
             strokeWidth={0.6}
@@ -122,7 +122,7 @@ export default function TestimonialsSection() {
         {/* Right Arrow */}
         <button
           onClick={handleNext}
-          className="absolute right-0 top-1/2 -translate-y-1/2"
+          className="absolute right-0 top-1/3 -translate-y-1/2"
         >
           <ChevronRight
             strokeWidth={0.6}
