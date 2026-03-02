@@ -19,7 +19,7 @@ export default function AboutImage() {
     bg-[linear-gradient(180deg,white_0%,white_50%,var(--custom-light)_50%,var(--custom-light)_100%)]
   '
       style={{
-        ['--custom-light' as any]: '#fbfbf9',
+        ['--custom-light' as any]: '#faf9f5',
       }}
     >
       <div
