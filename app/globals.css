@@ -277,7 +277,6 @@ h3 {
   margin: 10px 0px !important;
   /* line-height: 1.1428571429em; */
   font-weight: 500;
-  margin: 25px 0;
   -ms-word-wrap: break-word;
   word-wrap: break-word;
 }
@@ -560,7 +559,7 @@ h6 {
 .list-text {
   color: #4d4d4d;
   font-family: var(--font-josefin), sans-serif;
-  font-size: 18px;
+  font-size: 16px;
   line-height: 30px;
   font-weight: 400 !important;
 }
@@ -568,7 +567,7 @@ h6 {
 /* Mobile */
 @media (max-width: 640px) {
   .list-text {
-    font-size: 15px;
+    font-size: 16px;
     line-height: 24px;
   }
 }
@@ -577,20 +576,24 @@ h6 {
   font-optical-sizing: auto;
   font-family: 'Cormorant', serif;
   font-weight: 700;
-  font-size: 23px;
+  font-size: 20px;
 }
 
 /* Tablet */
 @media (max-width: 1024px) {
   .accordion-title {
-    font-size: 22px;
+    font-size: 20px;
+  }
+  .list-text {
+    font-size: 16px;
+    line-height: 24px;
   }
 }
 
 /* Mobile */
 @media (max-width: 640px) {
   .accordion-title {
-    font-size: 20px;
+    font-size: 18px;
   }
 }
 

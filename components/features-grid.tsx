@@ -46,7 +46,7 @@ export default function FeaturesGrid() {
           {features.map((feature, index) => (
             <div
               key={index}
-              className={`flex flex-col items-start gap-4 transition-all duration-700 ${
+              className={`flex flex-col items-start transition-all duration-700 ${
                 isVisible ? "animate-in fade-in slide-in-from-bottom-8" : "opacity-0"
               }`}
               style={{
