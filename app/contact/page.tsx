@@ -185,8 +185,8 @@ export default function ContactPage() {
               whileHover={{ y: -5 }}
               className='bg-custom-light rounded-2xl p-10 shadow-xl border border-gray-100'
             >
-              <div className='absolute left-0 top-10 bottom-10 w-1 bg-gold-600 rounded-full'></div>
               <div className='w-full'>
+                
                 <iframe
                   src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3935.6998086018443!2d77.7983626750139!3d9.447700582294408!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b06cee673d17747%3A0x5a6706dcbda2ba4a!2sHotel%20Sparkle%20Inn!5e0!3m2!1sen!2sin!4v1771059092141!5m2!1sen!2sin'
                   className='w-full h-[300px] sm:h-[380px] md:h-[520px] rounded-2xl'
