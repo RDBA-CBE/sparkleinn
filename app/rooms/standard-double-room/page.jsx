@@ -6,7 +6,11 @@ import Footer from '@/components/footer';
 import Link from 'next/link';
 
 export default function StandardDoubleRoom() {
-  const images = ['/doubleroom.png', '/about-image.jpg', '/doubleroom.png'];
+  const images = [
+    '/rooms/standard-double-room/img1.webp',
+    '/rooms/standard-double-room/img2.webp',
+    '/rooms/standard-double-room/img3.webp',
+  ];
 
   const [activeImage, setActiveImage] = useState(images[0]);
   const [open, setOpen] = useState(null);

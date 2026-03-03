@@ -6,7 +6,11 @@ import Footer from '@/components/footer';
 import Link from 'next/link';
 
 export default function DeluxeRoom() {
-  const images = ['/doubleroom.png', '/about-image.jpg', '/doubleroom.png'];
+  const images = [
+    '/rooms/deluxe-room/img1.webp',
+    '/rooms/deluxe-room/img2.webp',
+    '/rooms/deluxe-room/img3.webp',
+  ];
 
   const [activeImage, setActiveImage] = useState(images[0]);
   const [open, setOpen] = useState(null);
@@ -93,8 +97,7 @@ export default function DeluxeRoom() {
               <p className='text-gold-600 text-[17px]'>
                 <strong>Tariff: ₹2999 + Taxes | Complimentary breakfast</strong>
               </p>
-              
-              
+
               {/* <div className="flex flex-wrap gap-4 mt-4">
                 {[
                   "/rooms/adult.svg",
@@ -109,7 +112,7 @@ export default function DeluxeRoom() {
                     key={i}
                     className="w-9 h-9 flex items-center justify-center rounded-full bg-[#FAF8F3]"
                   >
-                    <img src={src} alt="" className="w-5 h-5" />
+                    <img src={src} alt="" className="w-8 h-8" />
                   </div>
                 ))}
               </div> */}
@@ -169,7 +172,6 @@ export default function DeluxeRoom() {
                     </ul>
                   )}
                 </div>
-                
               </div>
               <a
                 href='tel:+914562274233'
