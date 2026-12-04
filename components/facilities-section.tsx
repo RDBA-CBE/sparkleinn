@@ -59,7 +59,6 @@ export default function FacilitiesSection() {
                   alt={facility.title}
                   className='w-full h-full object-cover group-hover:scale-105 transition-transform duration-300'
                 />
-
                 {/* White Box */}
                 <div className='absolute top-1/2 left-0 transform -translate-y-1/2 bg-custom-light px-6 py-4 shadow-md max-w-xs'>
                   <h3 className='font-bold'>
@@ -68,8 +67,7 @@ export default function FacilitiesSection() {
                 </div>
               </div>
             </div>
-          ))}
-          
+          ))}          
         </div>
       </div>
     </section>
