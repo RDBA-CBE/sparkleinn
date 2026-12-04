@@ -114,7 +114,7 @@ export default function JuniorSuiteRoom() {
                 ))}
               </div> */}
               <p className='text-gold-600 text-[17px] font-[600]'>
-                <strong>Tariff: ₹3299 + Taxes | Complimentary breakfast</strong>
+                <strong>Tariff: ₹3299 | Complimentary breakfast</strong>
               </p>
 
               <p className='text-gray-700 mb-4'>

@@ -7,7 +7,7 @@ const rooms = [
   {
     id: 1,
     name: "Standard Single",
-    price: "2199 + Taxes",
+    price: "₹2199",
     slug: "standard-single-room",
     area: "",
     persons: "",
@@ -18,7 +18,7 @@ const rooms = [
   {
     id: 2,
     name: "Standard Double",
-    price: "2599 + Taxes",
+    price: "₹2599",
     slug: "standard-double-room",
     area: "",
     persons: "",
@@ -29,7 +29,7 @@ const rooms = [
   {
     id: 3,
     name: "Deluxe Room",
-    price: "2999 + Taxes",
+    price: "₹2999",
     slug: "deluxe-room",
     area: "",
     persons: "",
@@ -40,7 +40,7 @@ const rooms = [
   {
     id: 4,
     name: "Junior Suite Room",
-    price: "3299 + Taxes",
+    price: "₹3299",
     slug: "junior-suite-room",
     area: "",
     persons: "",
@@ -51,7 +51,7 @@ const rooms = [
   {
     id: 5,
     name: "Suite Room",
-    price: "3699 + Taxes",
+    price: "₹3699",
     slug: "suite-room",
     area: "",
     persons: "",
@@ -159,7 +159,7 @@ export default function RoomBookingSection() {
                       <p className="text-[#5A5A5A] text-sm">
                         from{" "}
                         <span className="text-xl text-gray-900">
-                          ₹{room.price}
+                          {room.price}
                         </span>
                       </p>
                     </div>

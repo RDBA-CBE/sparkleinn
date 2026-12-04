@@ -95,7 +95,7 @@ export default function DeluxeRoom() {
               <h1 className='font-bold mb-6'>Deluxe Room</h1>
 
               <p className='text-gold-600 text-[17px]'>
-                <strong>Tariff: ₹2999 + Taxes | Complimentary breakfast</strong>
+                <strong>Tariff: ₹2999 | Complimentary breakfast</strong>
               </p>
 
               {/* <div className="flex flex-wrap gap-4 mt-4">

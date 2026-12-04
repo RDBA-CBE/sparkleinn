@@ -99,7 +99,7 @@ export default function StandardDoubleRoom() {
               </h1>
 
               <p className='text-gold-600 text-[17px] font-[600]'>
-                <strong>Tariff: ₹2599 + Taxes | Complimentary breakfast</strong>
+                <strong>Tariff: ₹2599 | Complimentary breakfast</strong>
               </p>
               {/* <div className="flex flex-wrap gap-4 mt-4">
                 {[

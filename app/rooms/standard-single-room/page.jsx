@@ -116,7 +116,7 @@ export default function StandardSingleRoom() {
                 ))}
               </div> */}
               <p className='text-gold-600 text-[17px] font-[600]'>
-                <strong>Tariff: ₹2199 + Taxes | Complimentary breakfast</strong>
+                <strong>Tariff: ₹2199 | Complimentary breakfast</strong>
               </p>
 
               <p className='text-gray-700 mb-4'>
