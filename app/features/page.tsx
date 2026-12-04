@@ -114,7 +114,7 @@ export default function FacilitiesPage() {
               <div className='grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 '>
                 <div className='relative w-full aspect-[4/3]'>
                   <img
-                    src='/features/banquet-hall.webp'
+                    src='/features/banquet-hall-new.webp'
                     className='absolute inset-0 w-full h-full object-cover rounded-2xl'
                   />
                 </div>
@@ -197,7 +197,7 @@ export default function FacilitiesPage() {
 
                 <div className='relative w-full aspect-[4/3]'>
                   <img
-                    src='/features/Audio-Visual Technology.webp'
+                    src='/features/Audio-Visual.webp'
                     className='absolute inset-0 w-full h-full object-cover rounded-2xl'
                   />
                 </div>
@@ -216,7 +216,7 @@ export default function FacilitiesPage() {
               <div className='grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 '>
                 <div className='relative w-full aspect-[4/3]'>
                   <img
-                    src='/features/Food & Beverage Services.webp'
+                    src='/features/Food-Beverage.webp'
                     className='absolute inset-0 w-full h-full object-cover rounded-2xl'
                   />
                 </div>
@@ -302,7 +302,7 @@ export default function FacilitiesPage() {
 
                 <div className='relative w-full aspect-[4/3]'>
                   <img
-                    src='/features/Wedding & Event Support.webp'
+                    src='/features/Wedding-Event.webp'
                     className='absolute inset-0 w-full h-full object-cover rounded-2xl'
                   />
                 </div>
@@ -321,7 +321,7 @@ export default function FacilitiesPage() {
               <div className='grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 '>
                 <div className='relative w-full aspect-[4/3]'>
                   <img
-                    src='/features/restaurant.webp'
+                    src='/features/restaurant-new.webp'
                     className='absolute inset-0 w-full h-full object-cover rounded-2xl'
                   />
                 </div>
@@ -418,7 +418,7 @@ export default function FacilitiesPage() {
 
                 <div className='relative w-full aspect-[4/3]'>
                   <img
-                    src='/features/Cuisines Offered.webp'
+                    src='/features/Cuisines.webp'
                     className='absolute inset-0 w-full h-full object-cover rounded-2xl'
                   />
                 </div>
@@ -437,7 +437,7 @@ export default function FacilitiesPage() {
               <div className='grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16'>
                 <div className='relative w-full aspect-[4/3]'>
                   <img
-                    src='/features/Restaurant Timings.webp'
+                    src='/features/timing.webp'
                     className='absolute inset-0 w-full h-full object-cover rounded-2xl'
                   />
                 </div>
@@ -503,7 +503,7 @@ export default function FacilitiesPage() {
 
                 <div className='relative w-full aspect-[4/3]'>
                   <img
-                    src='/features/Additional Services.webp'
+                    src='/features/Additional.webp'
                     className='absolute inset-0 w-full h-full object-cover rounded-2xl'
                   />
                 </div>

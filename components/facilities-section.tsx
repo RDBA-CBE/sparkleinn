@@ -4,9 +4,9 @@ import { useIntersectionObserver } from '@/hooks/use-intersection-observer';
 
 const facilities = [
   {
-    title: 'Spa Experience',
-    description: 'Rejuvenate your mind and body in our serene spa sanctuary.',
-    image: '/homepage/spa-experience.webp',
+    title: 'Banquet Hall',
+    description: 'Host your next event in our elegant banquet hall.',
+    image: '/homepage/banquet-hall.webp',
   },
   {
     title: 'Restaurant',

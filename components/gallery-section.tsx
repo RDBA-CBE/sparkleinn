@@ -24,9 +24,9 @@ const galleryItems = [
   },
   {
     id: 3,
-    images: '/homepage/img5.webp',
-    title: 'Wellness & Relaxation',
-    description: 'Unwind with rejuvenating spa therapies designed to refresh your body and mind.',
+    images: '/homepage/parking.webp',
+    title: 'Parking & Convenience',
+    description: 'Enjoy convenient on-site parking for a hassle-free arrival and a comfortable stay at Sparklein Hotel.',
   },
   {
     id: 4,
@@ -34,13 +34,13 @@ const galleryItems = [
     title: 'Relaxation Zone',
     description: 'A peaceful escape to recharge after a productive day.',
   },
-  // {
-  //   id: 5,
-  //   images: '/homepage/img5.webp', // shifted forward
+  {
+    id: 5,
+    images: '/homepage/img6.webp', // shifted forward
 
-  //   title: 'Fine Dining Experience',
-  //   description: 'Exceptional culinary artistry in an elegant setting',
-  // },
+    title: 'Kids Play Area',
+    description: 'Let your little ones enjoy fun-filled moments in a dedicated play area designed for entertainment and joyful family stays.',
+  },
   
 ];
 

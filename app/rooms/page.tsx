@@ -26,7 +26,7 @@ export default function RoomsPage() {
                 href: '/rooms/standard-single-room',
                 img: '/rooms/standard-single.webp',
                 title: 'Standard Single',
-                tariff: '₹1999 + Taxes',
+                tariff: '₹2199 + Taxes',
                 desc: 'Comfortable room with warm decor suitable for solo travelers who seek simplicity and convenience',
               },
               {

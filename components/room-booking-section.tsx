@@ -7,7 +7,7 @@ const rooms = [
   {
     id: 1,
     name: "Standard Single",
-    price: "1999 + Taxes",
+    price: "2199 + Taxes",
     slug: "standard-single-room",
     area: "",
     persons: "",
