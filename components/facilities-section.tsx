@@ -69,6 +69,7 @@ export default function FacilitiesSection() {
               </div>
             </div>
           ))}
+          
         </div>
       </div>
     </section>
