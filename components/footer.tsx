@@ -38,7 +38,7 @@ export default function Footer() {
               <li className='flex items-start gap-3 text-sm text-gray-600'>
                 <MapPin size={36} />
                 <span>
-                  100, Sattur Rd, near Bus Stand, Kaliappa Nagar, Sivakasi,
+                  100, Sattur Rd, Near Bus Stand, Kaliappa Nagar, Sivakasi,
                   Tamil Nadu 626123
                 </span>
               </li>

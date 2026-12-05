@@ -170,7 +170,7 @@ export default function ContactPage() {
                     rel='noopener noreferrer'
                     className='text-gray-700 text-[21px] !font-[300] hover:text-gold-600 transition'
                   >
-                    100, Sattur Rd, near Bus Stand, Kaliappa Nagar, Sivakasi,
+                    100, Sattur Rd, Near Bus Stand, Kaliappa Nagar, Sivakasi,
                     Tamil Nadu 626123
                   </a>
                 </motion.div>
