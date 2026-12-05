@@ -49,18 +49,14 @@ export default function Footer() {
                   className='hover:text-gray-900 transition'
                 >
                   04562 274 233
-                </a>
-              </li>
-
-              <li className='flex items-center gap-3 text-sm text-gray-600'>
-                <Mail size={16} />
-                <a
-                  href='mailto:sparkleinn33@gmail.com'
+                </a> |  <a
+                  href='tel:+918012574233'
                   className='hover:text-gray-900 transition'
                 >
-                  sparkleinn33@gmail.com
+                  +91 80125 74233
                 </a>
               </li>
+                          
               <li className='flex items-center gap-3 text-sm text-gray-600'>
                 <Mail size={16} />
                 <a

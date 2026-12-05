@@ -121,12 +121,7 @@ export default function ContactPage() {
                   <h5 className='text-2xl font-bold text-gray-900 mb-2'>
                     Email
                   </h5>
-                  <a
-                    href='mailto:sparkleinn33@gmail.com'
-                    className='block text-gray-700 text-[21px] !font-[300] hover:text-gold-600 transition'
-                  >
-                    sparkleinn33@gmail.com
-                  </a>
+                  
                   <a
                     href='mailto:info@sparekleinn.com'
                     className='block text-gray-700 text-[21px] !font-[300] hover:text-gold-600 transition'
@@ -150,6 +145,12 @@ export default function ContactPage() {
                     className='text-gray-700 text-[21px] !font-[300] hover:text-gold-600 transition'
                   >
                     04562 274 233
+                  </a><br />
+                  <a
+                    href='tel:+918012574233'
+                    className='text-gray-700 text-[21px] !font-[300] hover:text-gold-600 transition'
+                  >
+                     +91 80125 74233
                   </a>
                 </motion.div>
 
