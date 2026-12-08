@@ -9,7 +9,7 @@ import { usePathname } from 'next/navigation';
 const BRAND_COLOR = 'lab(52.6563 38.2178 56.1301)';
 const PHONE = '+91 80125 74233';
 const PHONE_HREF = 'tel:+918012574233';
-const EMAIL = 'sparkleinn33@gmail.com';
+const EMAIL = 'info@sparekleinn.com';
 
 const navItems = [
   { label: 'HOME', href: '/' },
@@ -61,8 +61,8 @@ export default function Header() {
       <div className='relative hidden w-full items-center justify-center px-4 py-3 lg:flex 2xl:px-8'>
         <nav aria-label='Main navigation' className='flex items-center justify-center gap-4 xl:gap-5 2xl:gap-6'>
           {renderNav(navItems)}
-          <Link href='/' aria-label='Sparkle Inn home' className='relative mx-2 h-16 w-24 shrink-0 2xl:mx-5'>
-            <Image src='/header-logo.png' alt='Sparkle Inn Logo' fill priority sizes='96px' className='object-contain' />
+          <Link href='/' aria-label='Sparkle Inn home' className='relative mx-2 h-20 w-32 shrink-0 xl:h-24 xl:w-36 2xl:mx-5 2xl:w-40'>
+            <Image src='/logo.webp' alt='Sparkle Inn Logo' fill priority sizes='(min-width: 1536px) 160px, (min-width: 1280px) 144px, 128px' className='object-contain' />
           </Link>
           {renderNav(navItemsRight)}
         </nav>
@@ -74,8 +74,8 @@ export default function Header() {
 
       {/* Mobile and tablet */}
       <div className='flex items-center justify-between px-4 py-2 sm:px-6 lg:hidden'>
-        <Link href='/' aria-label='Sparkle Inn home' className='relative h-16 w-24 shrink-0'>
-          <Image src='/header-logo.png' alt='Sparkle Inn Logo' fill priority sizes='96px' className='object-contain' />
+        <Link href='/' aria-label='Sparkle Inn home' className='relative h-16 w-28 shrink-0 sm:h-20 sm:w-36'>
+          <Image src='/header-logo.png' alt='Sparkle Inn Logo' fill priority sizes='(min-width: 640px) 144px, 112px' className='object-contain' />
         </Link>
         <div className='flex items-center gap-3 sm:gap-5'>
           <a href={PHONE_HREF} aria-label={`Call Sparkle Inn at ${PHONE}`} className='inline-flex min-h-11 items-center gap-2 text-sm font-medium text-gray-700'>

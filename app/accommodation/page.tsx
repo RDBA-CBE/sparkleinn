@@ -64,10 +64,10 @@ export default function AccommodationPage() {
               icon: '/accommodation/international-tv.svg',
               text: 'International TV & Movie Channels',
             },
-            {
-              icon: '/accommodation/tea-coffee.svg',
-              text: 'Complimentary Tea & Coffee',
-            },
+            // {
+            //   icon: '/accommodation/tea-coffee.svg',
+            //   text: 'Complimentary Tea & Coffee',
+            // },
             { icon: '/accommodation/room-safe.svg', text: 'In-room Safe' },
             {
               icon: '/accommodation/24hr-security.svg',
@@ -81,10 +81,10 @@ export default function AccommodationPage() {
               icon: '/accommodation/laundry.svg',
               text: 'Laundry & Dry Cleaning Service',
             },
-            {
-              icon: '/accommodation/pool.svg',
-              text: 'Temperature-controlled Pool',
-            },
+            // {
+            //   icon: '/accommodation/pool.svg',
+            //   text: 'Temperature-controlled Pool',
+            // },
             {
               icon: '/accommodation/non-smoking-rooms.svg',
               text: 'Non-smoking Rooms & Suites',
@@ -148,7 +148,7 @@ export default function AccommodationPage() {
           For special requests or group bookings, please contact our
           reservation team at {' '}
           <span className='text-gold-600 font-semibold'>
-            sparkleinn33@gmail.com
+            <a href='mailto:info@sparekleinn.com'>info@sparekleinn.com</a>
           </span>
           or call our front desk for personalized assistance.
         </p>

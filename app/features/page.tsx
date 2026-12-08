@@ -452,7 +452,7 @@ export default function FacilitiesPage() {
                     <li>
                       {' '}
                       <span className='text-gold-600 text-xl mr-3'>✓</span>
-                      <strong>Breakfast:</strong> 7:00 AM - 10:30 AM
+                      <strong>Breakfast:</strong> 7:35 AM - 10:00 AM
                     </li>
                     <li>
                       {' '}
